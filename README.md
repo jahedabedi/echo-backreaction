@@ -11,6 +11,12 @@ The paper asks what echo signal survives if the backreacted geometry of a merger
 * the input catalogues (or the scripts that download them),
 * the paper source: a template with a marker for every number (`paper/echo_article_v5_template.tex`), the script that fills it from the run outputs, the figures and the compiled PDF.
 
+## Video
+
+A short explainer of the paper (YouTube):
+
+[![Can black holes echo? Video explainer of arXiv:2611.41157](https://img.youtube.com/vi/5_DzBvW3aoQ/hqdefault.jpg)](https://www.youtube.com/watch?v=5_DzBvW3aoQ)
+
 If you use these codes or data, please cite the paper and this repository:
 
 ```bibtex
