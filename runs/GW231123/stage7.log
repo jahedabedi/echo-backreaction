@@ -1,0 +1,17 @@
+[window] ramp -4.0 to +4.0 M, end taper over the last 20 M of data
+E_RD = 8.4016 Msun = 2.701e-02 M_f ; mean M omega of ingoing packet = 0.5408
+
+Survivor SNR (eps_E=1), ground detectors @410 Mpc:
+  M=   30: aLIGO O4=0.032  aLIGO design=0.027  A+=0.059  Adv. Virgo=0.017  KAGRA=0.005  ET-D=0.203  CE=0.326
+  M=   67: aLIGO O4=0.117  aLIGO design=0.101  A+=0.213  Adv. Virgo=0.055  KAGRA=0.052  ET-D=0.827  CE=1.508
+  M=  130: aLIGO O4=0.274  aLIGO design=0.259  A+=0.499  Adv. Virgo=0.134  KAGRA=0.176  ET-D=1.979  CE=4.400
+  M=  300: aLIGO O4=0.612  aLIGO design=0.741  A+=1.197  Adv. Virgo=0.349  KAGRA=0.422  ET-D=4.711  CE=15.170
+  M=  800: aLIGO O4=0.593  aLIGO design=0.850  A+=1.453  Adv. Virgo=0.208  KAGRA=0.154  ET-D=12.028  CE=54.226
+  M= 2000: aLIGO O4=0.000  aLIGO design=0.000  A+=0.000  Adv. Virgo=0.000  KAGRA=0.000  ET-D=35.286  CE=39.385
+Survivor SNR, space detectors @3 Gpc:
+  LISA: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.00, M=1e+05:0.03, M=3e+05:0.47, M=1e+06:5.91, M=3e+06:34.45, M=1e+07:38.05, M=3e+07:17.27, M=1e+08:8.00
+  TianQin: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.01, M=1e+05:0.13, M=3e+05:1.13, M=1e+06:7.43, M=3e+06:21.75, M=1e+07:13.85, M=3e+07:7.49, M=1e+08:3.49
+  DECIGO: M=3e+01:0.00, M=1e+02:0.00, M=3e+02:0.01, M=1e+03:0.26, M=3e+03:2.68, M=1e+04:19.92, M=3e+04:104.02, M=1e+05:467.97, M=3e+05:397.51, M=1e+06:215.57
+  Taiji: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.00, M=1e+05:0.06, M=3e+05:0.88, M=1e+06:12.19, M=3e+06:68.90, M=1e+07:30.45, M=3e+07:19.81, M=1e+08:9.78
+Survivor/first-echo SNR ratio range: 0.0 0.024254391155637062
+done -> ../runs/GW231123/backreaction

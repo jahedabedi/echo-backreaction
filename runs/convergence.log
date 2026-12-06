@@ -1,0 +1,9 @@
+run     L*[M]     peak_B   dpeak  SNR_B O4    dSNR    CE62   CE300  ET1200  LISA3e6  dip B  sep B  node  description
+V0     418.05 1.2174e-04  +0.00%    0.0430  +0.00%   0.580   6.237   6.815   13.641  0.113    532    -2  nominal (dr*=0.05M, r* in [-150,350]M, barrier dw=0.005, dk=0.001, dw_f=1e-4)
+V1     418.05 1.2169e-04  -0.04%    0.0429  -0.04%   0.580   6.234   6.812   13.635  0.113    532    -2  TD grid dr*=0.1M
+V2     418.05 1.2173e-04  -0.01%    0.0430  -0.01%   0.580   6.236   6.814   13.640  0.113    532    -2  TD grid dr*=0.025M
+V3     418.05 1.2175e-04  +0.01%    0.0430  +0.01%   0.580   6.237   6.815   13.641  0.113    532    -2  barrier grid dw=0.0025, dk=5e-4
+V4     418.05 1.2173e-04  -0.01%    0.0430  -0.01%   0.580   6.236   6.814   13.639  0.113    532    -2  barrier grid dw=0.01, dk=2e-3
+V5     418.05 1.2172e-04  -0.02%    0.0429  -0.05%   0.580   6.234   6.812   13.638  0.112    532    -2  boundaries: r* in [-200,450]M, up-solution from 2500M, decomposition at -8M
+V7     418.05 1.2174e-04  +0.00%    0.0430  +0.00%   0.580   6.237   6.815   13.641  0.113    532    -2  spectral step dw_f=5e-5
+numerical spread (V1,V2,V3,V4,V5,V7 vs V0): survivor peak 0.04%, O4 SNR 0.05%, CE300 SNR 0.04%, LISA SNR 0.04%, dip depth 0.0015 (abs), hump separation 0 M, node 0 M

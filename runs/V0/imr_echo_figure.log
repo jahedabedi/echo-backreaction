@@ -1,0 +1,3 @@
+../runs/V0 {'single_B_zero': (-3, 0.113), 'reformed_B_zero': (29, 0.105), 'single_B_causal': (385, 0.16), 'reformed_B_causal': (383, 0.16)} |h|_peak=1.859e-21, survivor peak 1.906e-04, re-formed 1.904e-04, u_e=0.273 s
+../runs/GW231123 {'single_B_zero': (2, 0.06), 'reformed_B_zero': (46, 0.068), 'single_B_causal': (614, 0.086), 'reformed_B_causal': (1624, 0.071)} |h|_peak=1.767e-21, survivor peak 3.541e-04, re-formed 4.031e-04, u_e=1.617 s
+-> ../runs/V0/figs/fig0_imr_echo.png

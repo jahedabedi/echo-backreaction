@@ -1,0 +1,14 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+[0] mode run (4,4) from ../runs/modes/source_modes_NRHybSur3dq8.npz: peak |h_lm|/|h_22| = 0.0558
+[1] M_f=67.210 Msun chi_f=0.7268  Kerr Mw220=1.16741-0.08291j  fit Mw=1.15913-0.09865i  T_H=0.03240/M  mOmH=0.8618
+[1] approximant IMRPhenomT: data end 142.2 M after the peak, |h|/|h|_peak there 8.0e-05
+[window] raised-cosine ramp from -0.5 M to +7.5 M after the |h22| peak (centre +3.5 M)
+[2] injection -5 M inside light ring: E_H=2.042e-04 E_leak=1.660e-12 leak fraction=8.127e-09
+[3] barrier_grid.pkl does not match the frequency grid or the barrier metadata (spin, mode, boundaries, tolerances); recomputing
+[4] spectral J/E = 3.5581 (m/wbar with |I|^2-weighted mean: 3.9569); superradiant share of dE_H = -0.0090; (dE - Om dJ)/dE = 0.2334; net/gross absorbed energy = 0.9823
+[4] settled remnant: progenitor chi_i = 0.68920, M_i/M_f = 0.98228, net/gross on it = +0.9546, eps_E = 1.0000, k_c = 0.00751/M_f, packet amplitude x 0.8076 (roots: 1)
+[4] Delta t_echo=900.0 M=0.298s  max loop gain=1.0000  E_H/E_RD(equal-Phi): net 3.479e-03, gross 3.542e-03  first echo peak=1.303e-04 (eps_E=1, gross)
+[5] SNR convention check (ZDHP, 20 Hz): pycbc sigma(h+)=105.87  direct 4int|h+|^2/S=105.83  snr_of(|H|^2/4)=4.51
+[5] echo SNR at 410 Mpc for M_f=67 Msun: {'aLIGO (design)': np.float64(0.01), 'Einstein Telescope (ET-D)': np.float64(0.09), 'Cosmic Explorer': np.float64(0.15)}
+[7-8] skipped (--skip-stages)
+done; outputs in ./out

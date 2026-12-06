@@ -1,0 +1,116 @@
+{
+ "n_phi": 2048,
+ "run": "../runs/IG",
+ "chi_f": 0.9186494885774219,
+ "M_f_det": 319.3820750223579,
+ "f_H_Hz": 66.6212522020351,
+ "f_c_Hz": 0.49061828765563326,
+ "L_star_M": 647.8376763149622,
+ "h_peak": 1.767241463856615e-21,
+ "D_L_Mpc": 2200.0,
+ "z": 0.39,
+ "eps_equal_psi4_net": -0.008653356801352586,
+ "eps_equal_psi4_gross": 0.008783387144477342,
+ "E_net_over_gross": -0.9851958770590553,
+ "normalisation": "gross absorbed energy = E_RD",
+ "rho_obs_network": 20.7,
+ "hl_W2_opt": 1.8892720837149521,
+ "ligo": "aLIGO O4, aLIGO design, A+ = Hanford-Livingston network (quadrature sum, best sky position); other detectors single interferometer, F+ = 1",
+ "aLIGO O4": {
+  "IMR_h_plus": 86.17558835731323,
+  "survivor_B": 0.10978697007507411,
+  "reformed_B_Ninf": {
+   "median": 0.3232020230746954,
+   "min": 0.24276113522449844,
+   "max": 0.343729634903941,
+   "median_72": 0.3234117633502133,
+   "check_phi0": 6.661338147750939e-16
+  },
+  "ratio_survivor_to_IMR": 0.0012739915348167984,
+  "ratio_reformed_to_IMR": 0.0037505055577292975
+ },
+ "aLIGO design": {
+  "IMR_h_plus": 97.80394643983487,
+  "survivor_B": 0.12022242580581473,
+  "reformed_B_Ninf": {
+   "median": 0.3543474914159647,
+   "min": 0.26577301014324384,
+   "max": 0.37433523173101274,
+   "median_72": 0.3547028257841119,
+   "check_phi0": 7.771561172376096e-16
+  },
+  "ratio_survivor_to_IMR": 0.0012292185559175859,
+  "ratio_reformed_to_IMR": 0.0036230387864148745
+ },
+ "A+": {
+  "IMR_h_plus": 156.56029620566358,
+  "survivor_B": 0.19968756672570845,
+  "reformed_B_Ninf": {
+   "median": 0.588656532073963,
+   "min": 0.44135571496145487,
+   "max": 0.6213690620203686,
+   "median_72": 0.5886295541732587,
+   "check_phi0": 5.551115123125783e-16
+  },
+  "ratio_survivor_to_IMR": 0.0012754674816365399,
+  "ratio_reformed_to_IMR": 0.003759934966529964
+ },
+ "Adv. Virgo": {
+  "IMR_h_plus": 42.5124219310975,
+  "survivor_B": 0.05733384933275756,
+  "reformed_B_Ninf": {
+   "median": 0.16900273849800135,
+   "min": 0.12673545938345837,
+   "max": 0.17846915788492412,
+   "median_72": 0.16909015108196784,
+   "check_phi0": 6.661338147750939e-16
+  },
+  "ratio_survivor_to_IMR": 0.0013486375682308115,
+  "ratio_reformed_to_IMR": 0.003975373098524344
+ },
+ "KAGRA": {
+  "IMR_h_plus": 41.78594988303486,
+  "survivor_B": 0.07571476812237322,
+  "reformed_B_Ninf": {
+   "median": 0.22328312151002536,
+   "min": 0.1672801165178031,
+   "max": 0.23532107055800056,
+   "median_72": 0.22314699517187386,
+   "check_phi0": 5.551115123125783e-16
+  },
+  "ratio_survivor_to_IMR": 0.00181196714049364,
+  "ratio_reformed_to_IMR": 0.0053434975664075676
+ },
+ "ET-D": {
+  "IMR_h_plus": 1022.8366074856621,
+  "survivor_B": 0.7917639813606561,
+  "reformed_B_Ninf": {
+   "median": 2.3341683606904944,
+   "min": 1.749922996288464,
+   "max": 2.4634873057595463,
+   "median_72": 2.333591866011141,
+   "check_phi0": 7.771561172376096e-16
+  },
+  "ratio_survivor_to_IMR": 0.0007740864724298156,
+  "ratio_reformed_to_IMR": 0.002282053989471837
+ },
+ "CE": {
+  "IMR_h_plus": 3404.652564131846,
+  "survivor_B": 2.351874419155768,
+  "reformed_B_Ninf": {
+   "median": 6.9301732293502685,
+   "min": 5.200749253506036,
+   "max": 7.329522603282714,
+   "median_72": 6.943948224303409,
+   "check_phi0": 6.661338147750939e-16
+  },
+  "ratio_survivor_to_IMR": 0.000690782502723732,
+  "ratio_reformed_to_IMR": 0.0020355008620732487
+ },
+ "scaled_to_observed": {
+  "aLIGO O4": {
+   "survivor": 0.026371624770707727,
+   "reformed": 0.07763546504499645
+  }
+ }
+}

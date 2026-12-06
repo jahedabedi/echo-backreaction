@@ -1,0 +1,54 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+[window] ramp -4.0 to +4.0 M, end taper over the last 20 M of data
+E_RD = 1.2488 Msun = 1.892e-02 M_f ; mean M omega of ingoing packet = 0.4857
+
+Survivor SNR (eps_E=1), ground detectors @410 Mpc:
+  M=   30: aLIGO O4=0.010  aLIGO design=0.008  A+=0.019  Adv. Virgo=0.005  KAGRA=0.002  ET-D=0.067  CE=0.112
+  M=   67: aLIGO O4=0.033  aLIGO design=0.029  A+=0.059  Adv. Virgo=0.015  KAGRA=0.018  ET-D=0.233  CE=0.462
+  M=  130: aLIGO O4=0.072  aLIGO design=0.072  A+=0.131  Adv. Virgo=0.036  KAGRA=0.050  ET-D=0.520  CE=1.288
+  M=  300: aLIGO O4=0.157  aLIGO design=0.173  A+=0.269  Adv. Virgo=0.079  KAGRA=0.069  ET-D=0.997  CE=4.295
+  M=  800: aLIGO O4=0.016  aLIGO design=0.127  A+=0.213  Adv. Virgo=0.014  KAGRA=0.013  ET-D=2.789  CE=12.286
+  M= 2000: aLIGO O4=0.000  aLIGO design=0.000  A+=0.000  Adv. Virgo=0.000  KAGRA=0.000  ET-D=7.433  CE=1.676
+Survivor SNR, space detectors @3 Gpc:
+  TianQin: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.00, M=1e+05:0.05, M=3e+05:0.34, M=1e+06:2.10, M=3e+06:3.85, M=1e+07:2.15, M=3e+07:1.14, M=1e+08:0.51
+  LISA: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.00, M=1e+05:0.01, M=3e+05:0.17, M=1e+06:1.86, M=3e+06:9.17, M=1e+07:4.43, M=3e+07:2.95, M=1e+08:0.99
+  Taiji: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.00, M=1e+05:0.02, M=3e+05:0.33, M=1e+06:3.90, M=3e+06:16.02, M=1e+07:4.08, M=3e+07:3.48, M=1e+08:1.21
+  DECIGO: M=3e+01:0.00, M=1e+02:0.00, M=3e+02:0.01, M=1e+03:0.10, M=3e+03:0.86, M=1e+04:5.85, M=3e+04:29.97, M=1e+05:94.38, M=3e+05:62.64, M=1e+06:33.78
+Survivor/first-echo SNR ratio range: 0.0 0.012031956285534896
+done -> ../runs/I0/backreaction
+[R=1] max round-trip gain = 1.00116 at M omega = 0.3599 (k = -0.0397); gain > 1 for M omega in [0.250, 0.400]
+[R=1] ergoregion-instability e-folding time = 751768 M = 244.5 s; amplitude growth over 20 echoes <= 1.0235
+[Boltzmann] max round-trip gain = 0.99953
+[R=1] echo peaks / merger peak: ['40.46%', '18.07%', '11.09%', '7.94%', '6.11%']  Boltzmann: ['4.26%', '0.71%', '0.23%', '0.11%', '0.06%']
+[R=1] first-echo energy / Boltzmann first-echo energy = 100.20 ; train (N=20) energy ratio R=1 / Boltzmann = 146.86
+[R=1 energy budget] first echo / E_in = 0.651 ; 20-echo train / E_in = 0.987 ; greybody bound int dE_in [1-(1-Gamma)^N] / E_in = 0.995
+[R=1 energy budget] first-echo flux / incident flux vs Gamma(omega): Mw=0.45: 0.0324 vs 0.0324, Mw=0.5: 0.2286 vs 0.2292, Mw=0.55: 0.6818 vs 0.6811, Mw=0.6: 0.9348 vs 0.9343
+[Boltzmann energy budget] 20-echo train / E_in = 0.0067
+[info] mean packet frequency M omega = 0.4857: Boltzmann |R_wall|^2 there = 0.076
+[R=1 survivor] k_c = 0.00738/M (unchanged); Boltzmann |R_wall| at k = 0.8 k_c: 0.916
+[R=1 survivor] peak/merger peak = 8.901e-05 (Boltzmann 8.217e-05, ratio 1.083); escaping energy / first-echo energy = 4.70e-07
+
+[R=1] echo-train SNR (N=20 echoes, eps_E=1, face-on) at 410 Mpc, M_f = 62 Msun:
+  aLIGO O4     : train   28.65 (Boltzmann   2.49, IMR   91.4)  first echo  22.28  survivor 0.021 (Boltzmann 0.020)  SNR-8 reach 1468 Mpc
+  aLIGO design : train   24.38 (Boltzmann   2.13, IMR   93.7)  first echo  18.99  survivor 0.019 (Boltzmann 0.017)  SNR-8 reach 1250 Mpc
+  A+           : train   52.07 (Boltzmann   4.53, IMR  164.3)  first echo  40.72  survivor 0.039 (Boltzmann 0.036)  SNR-8 reach 2669 Mpc
+  Adv. Virgo   : train   18.64 (Boltzmann   1.62, IMR   61.0)  first echo  14.58  survivor 0.014 (Boltzmann 0.013)  SNR-8 reach 955 Mpc
+  KAGRA        : train   15.90 (Boltzmann   1.47, IMR   67.7)  first echo  11.78  survivor 0.016 (Boltzmann 0.015)  SNR-8 reach 815 Mpc
+  ET-D         : train  275.53 (Boltzmann  24.08, IMR  944.9)  first echo 214.61  survivor 0.209 (Boltzmann 0.193)  SNR-8 reach 14121 Mpc
+  CE           : train  493.27 (Boltzmann  43.61, IMR 3313.0)  first echo 380.29  survivor 0.405 (Boltzmann 0.374)  SNR-8 reach 25280 Mpc
+[R=1] space @3 Gpc (train / survivor): {'DECIGO': [('3e+02', 5.4, 0.01), ('1e+03', 101.5, 0.1), ('3e+03', 1065.4, 0.85), ('1e+04', 8084.5, 5.79), ('3e+04', 42945.6, 29.64), ('1e+05', 197509.0, 93.25), ('3e+05', 177739.3, 61.84), ('1e+06', 98298.0, 33.32)], 'LISA': [('1e+05', 13.9, 0.01), ('3e+05', 200.4, 0.17), ('1e+06', 2563.3, 1.83), ('3e+06', 15189.1, 9.03), ('1e+07', 18983.6, 4.36), ('3e+07', 8155.8, 2.9), ('1e+08', 4006.8, 0.97)], 'TianQin': [('3e+04', 3.3, 0.0), ('1e+05', 56.5, 0.05), ('3e+05', 481.9, 0.34), ('1e+06', 3227.7, 2.07), ('3e+06', 9773.2, 3.8), ('1e+07', 6529.5, 2.12), ('3e+07', 3596.8, 1.13), ('1e+08', 1709.6, 0.5)]}
+done -> ../runs/I0/perfect
+[1] M_f=66.019 Msun chi_f=0.6892  Kerr Mw220=0.52787-0.08119j  fit Mw=0.53358-0.07770i  T_H=0.03343/M  mOmH=0.3996
+[1] approximant IMRPhenomT: data end 536.3 M after the peak, |h|/|h|_peak there 1.4e-18
+[window] raised-cosine ramp from -4.0 M to +4.0 M after the |h22| peak (centre +0.0 M)
+[2] injection -1 M inside light ring: E_H=2.073e-03 E_leak=2.301e-06 leak fraction=1.110e-03
+[2] injection -2 M inside light ring: E_H=1.856e-03 E_leak=2.403e-07 leak fraction=1.295e-04
+[2] injection -5 M inside light ring: E_H=1.635e-03 E_leak=1.985e-10 leak fraction=1.215e-07
+[2] injection -10 M inside light ring: E_H=1.567e-03 E_leak=8.274e-16 leak fraction=5.280e-13
+[2] injection -20 M inside light ring: E_H=1.558e-03 E_leak=9.643e-27 leak fraction=6.190e-24
+[2] naive flat-space ansatz at -5 M: leak fraction=3.369e-06
+[4] spectral J/E = 3.5533 (m/wbar with |I|^2-weighted mean: 4.1178); superradiant share of dE_H = -0.0230; (dE - Om dJ)/dE = 0.2900; net/gross absorbed energy = 0.9560
+[4] Delta t_echo=872.1 M=0.284s  max loop gain=0.9995  E_H/E_RD(equal-Phi): net 2.190e-02, gross 2.291e-02  first echo peak=4.257e-02 (eps_E=1, gross)
+[5] SNR convention check (ZDHP, 20 Hz): pycbc sigma(h+)=105.87  direct 4int|h+|^2/S=105.83  snr_of(|H|^2/4)=105.59
+[5] echo SNR at 410 Mpc for M_f=67 Msun: {'aLIGO (design)': np.float64(2.61), 'Einstein Telescope (ET-D)': np.float64(29.44), 'Cosmic Explorer': np.float64(54.19)}
+done; outputs in ./out

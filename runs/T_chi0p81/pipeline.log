@@ -1,0 +1,18 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+WARNING:matplotlib.font_manager:Matplotlib is building the font cache; this may take a moment.
+[1] M_f=60.930 Msun chi_f=0.8099  Kerr Mw220=0.59255-0.07492j  fit Mw=0.58988-0.07413i  T_H=0.02942/M  mOmH=0.5104
+[1] approximant IMRPhenomT: data end 533.0 M after the peak, |h|/|h|_peak there 1.2e-17
+[window] raised-cosine ramp from -4.0 M to +4.0 M after the |h22| peak (centre +0.0 M)
+[2] injection -1 M inside light ring: E_H=7.585e-04 E_leak=6.600e-07 leak fraction=8.702e-04
+[2] injection -2 M inside light ring: E_H=6.539e-04 E_leak=7.961e-08 leak fraction=1.217e-04
+[2] injection -5 M inside light ring: E_H=5.105e-04 E_leak=1.221e-10 leak fraction=2.391e-07
+[2] injection -10 M inside light ring: E_H=4.521e-04 E_leak=2.022e-15 leak fraction=4.472e-12
+[2] injection -20 M inside light ring: E_H=4.413e-04 E_leak=4.770e-25 leak fraction=1.081e-21
+[2] naive flat-space ansatz at -5 M: leak fraction=1.479e-05
+[4] spectral J/E = 2.1217 (m/wbar with |I|^2-weighted mean: 3.8008); superradiant share of dE_H = -0.5575; (dE - Om dJ)/dE = 0.4585; net/gross absorbed energy = 0.4728
+[4] settled remnant: progenitor chi_i = 0.79923, M_i/M_f = 0.98693, net/gross on it = +0.5400, eps_E = 1.0000, k_c = 0.00668/M_f, packet amplitude x 0.9807 (roots: 3)
+[4] Delta t_echo=990.1 M=0.297s  max loop gain=0.9995  E_H/E_RD(equal-Phi): net 3.857e-03, gross 8.157e-03  first echo peak=5.688e-02 (eps_E=1, gross)
+[5] SNR convention check (ZDHP, 20 Hz): pycbc sigma(h+)=106.70  direct 4int|h+|^2/S=106.68  snr_of(|H|^2/4)=106.51
+[5] echo SNR at 410 Mpc for M_f=62 Msun: {'aLIGO (design)': np.float64(3.74), 'Einstein Telescope (ET-D)': np.float64(42.29), 'Cosmic Explorer': np.float64(74.68)}
+[7-8] skipped (--skip-stages)
+done; outputs in ./out

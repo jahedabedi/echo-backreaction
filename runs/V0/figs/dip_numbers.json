@@ -1,0 +1,49 @@
+{
+ "approximant": "IMRPhenomT",
+ "k_c": 0.007506565599429399,
+ "L_star": 418.5126489574136,
+ "f_c_Hz": 3.6089062029860437,
+ "f_H_Hz": 207.15529397346137,
+ "u_echo_M": 900.0268609018433,
+ "u_echo_s": 0.2979485609051901,
+ "analytic_hump_sep_M": 529.5148202547418,
+ "analytic_hump_sep_s": 0.17529274461295982,
+ "analytic_x_hump": 1.9874188670561435,
+ "survivor": {
+  "Boltzmann": {
+   "node_time_minus_echo_M": -2.0000000000002274,
+   "node_time_s": 0.2972864727523839,
+   "hump_sep_M": 533.0,
+   "hump_sep_s": 0.17644649272282745,
+   "dip_depth": 0.11298310341767075,
+   "hump_ratio": 0.9997863320335608,
+   "peak": 0.00012091921152159913,
+   "lobe_energy_below_above": [
+    0.38842030583045767,
+    0.6115796941695424
+   ]
+  },
+  "perfect": {
+   "node_time_minus_echo_M": -2.0000000000002274,
+   "node_time_s": 0.2972864727523839,
+   "hump_sep_M": 529.0,
+   "hump_sep_s": 0.17512231641721523,
+   "dip_depth": 0.11376897099980136,
+   "hump_ratio": 0.9997899991956639,
+   "peak": 0.0001315038840895215,
+   "lobe_energy_below_above": [
+    0.3869390434916845,
+    0.6130609565083155
+   ]
+  }
+ },
+ "envelope_corr_with_analytic": {
+  "Boltzmann": 0.999056810250594,
+  "perfect": 0.9993906679121931
+ },
+ "RB_min_in_escape_band": 0.86078487164038,
+ "RB_at_08kc": 0.9114947555598822,
+ "tau1_abs": 0.036396824039684035,
+ "survivor_peak_ratio_P_over_B": 1.08753507763348,
+ "first_peak_ratio_P_over_B": 8.144181992733873
+}

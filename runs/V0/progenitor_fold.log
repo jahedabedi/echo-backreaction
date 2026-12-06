@@ -1,0 +1,33 @@
+T_chi0p73 chi_f 0.7269 roots [0.6889] adopted 0.6889 stored 0.6889
+T_chi0p78 chi_f 0.7799 roots [0.7478] adopted 0.7478 stored 0.7478
+T_chi0p795 chi_f 0.7949 roots [0.7678] adopted 0.7678 stored 0.7678
+T_chi0p81 chi_f 0.8099 roots [0.7992, 0.8266, 0.875] adopted 0.7992 stored 0.7992
+T_chi0p825 chi_f 0.8248 roots [0.9006] adopted 0.9006 stored 0.9006
+T_chi0p84 chi_f 0.8398 roots [0.9197] adopted 0.9197 stored 0.9197
+T_chi0p90 chi_f 0.9000 roots [0.9888] adopted 0.9888 stored 0.9888
+scan 0.7800 (T_chi0p78) roots [0.7478] adopted 0.7478 net/gross +0.855 amp 0.856
+scan 0.7825 (T_chi0p78) roots [0.7517] adopted 0.7517 net/gross +0.838 amp 0.863
+scan 0.7850 (T_chi0p78) roots [0.7557] adopted 0.7557 net/gross +0.818 amp 0.870
+scan 0.7875 (T_chi0p795) roots [0.7551] adopted 0.7551 net/gross +0.846 amp 0.853
+scan 0.7900 (T_chi0p795) roots [0.7591] adopted 0.7591 net/gross +0.827 amp 0.861
+scan 0.7925 (T_chi0p795) roots [0.7634] adopted 0.7634 net/gross +0.804 amp 0.871
+scan 0.7950 (T_chi0p795) roots [0.7681] adopted 0.7681 net/gross +0.776 amp 0.882
+scan 0.7975 (T_chi0p795) roots [0.7732] adopted 0.7732 net/gross +0.741 amp 0.897
+scan 0.8000 (T_chi0p795) roots [0.779] adopted 0.7790 net/gross +0.695 amp 0.917
+scan 0.8025 (T_chi0p81) roots [0.7762] adopted 0.7762 net/gross +0.757 amp 0.886
+scan 0.8050 (T_chi0p81) roots [0.782] adopted 0.7820 net/gross +0.713 amp 0.905
+scan 0.8075 (T_chi0p81) roots [0.7892, 0.842, 0.8677] adopted 0.7892 net/gross +0.649 amp 0.934
+scan 0.8100 (T_chi0p81) roots [0.8001, 0.8255, 0.8753] adopted 0.8001 net/gross +0.529 amp 0.985
+scan 0.8125 (T_chi0p81) roots [0.8804] adopted 0.8804 net/gross -0.825 amp 1.131
+scan 0.8150 (T_chi0p81) roots [0.8845] adopted 0.8845 net/gross -0.865 amp 1.091
+scan 0.8175 (T_chi0p825) roots [0.8915] adopted 0.8915 net/gross -0.887 amp 1.110
+scan 0.8200 (T_chi0p825) roots [0.8949] adopted 0.8949 net/gross -0.912 amp 1.070
+scan 0.8225 (T_chi0p825) roots [0.898] adopted 0.8980 net/gross -0.931 amp 1.032
+scan 0.8250 (T_chi0p825) roots [0.9008] adopted 0.9008 net/gross -0.946 amp 0.996
+scan 0.8275 (T_chi0p825) roots [0.9036] adopted 0.9036 net/gross -0.958 amp 0.962
+scan 0.8300 (T_chi0p825) roots [0.9062] adopted 0.9062 net/gross -0.967 amp 0.931
+scan 0.8325 (T_chi0p84) roots [0.9127] adopted 0.9127 net/gross -0.974 amp 0.945
+scan 0.8350 (T_chi0p84) roots [0.9152] adopted 0.9152 net/gross -0.980 amp 0.913
+scan 0.8375 (T_chi0p84) roots [0.9175] adopted 0.9175 net/gross -0.984 amp 0.882
+scan 0.8400 (T_chi0p84) roots [0.9199] adopted 0.9199 net/gross -0.988 amp 0.854
+three roots for chi_f in [0.8075, 0.81]

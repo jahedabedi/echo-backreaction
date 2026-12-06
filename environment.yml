@@ -1,0 +1,26 @@
+# Tested Python environment of the echo-backreaction codes: the versions with which the results stored in runs/ were produced.
+#   conda env create -f environment.yml && conda activate gwecho
+# NumPy >= 2.0 is required (the codes call np.trapezoid).
+# mpmath is installed as a dependency of sympy and is not called by the codes.
+name: gwecho
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==2.3.5
+      - scipy==1.16.3
+      - matplotlib==3.11.2
+      - sympy==1.14.0
+      - h5py==3.16.0
+      - astropy==8.0.2
+      - numba==0.68.1
+      - requests
+      - qnm==0.4.4
+      - pycbc==2.11.0
+      - lalsuite==7.26.16      # lal 7.7.1, lalsimulation 6.2.1, lalinference 4.1.10
+# Optional, multipole study of Sec. VII only (make_modes.py):
+#   pip install --no-build-isolation gwsurrogate gwtools scikit-learn
+#   python -c "import gwsurrogate; gwsurrogate.catalog.pull('NRHybSur3dq8')"
+# LaTeX: REVTeX 4.2 with latexmk, or tectonic.

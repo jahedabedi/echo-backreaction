@@ -1,0 +1,12 @@
+phase beta (k/kc)^1, beta=1.000: match B-P 0.999717 (dist. SNR 42); match to const-phase 1.0000 (dist. SNR 934.7); SNR ratio 1.000000; dip 0.113 node +131 M humps 1.00 sep 532 M
+phase beta (k/kc)^1, beta=3.142: match B-P 0.999717 (dist. SNR 42); match to const-phase 1.0000 (dist. SNR 4824.5); SNR ratio 1.000000; dip 0.113 node +416 M humps 1.00 sep 532 M
+phase beta (k/kc)^2, beta=0.500: match B-P 0.999717 (dist. SNR 42); match to const-phase 0.9902 (dist. SNR 7.2); SNR ratio 1.000000; dip 0.114 node -2 M humps 0.98 sep 533 M
+phase beta (k/kc)^2, beta=1.000: match B-P 0.999717 (dist. SNR 42); match to const-phase 0.9615 (dist. SNR 3.6); SNR ratio 1.000000; dip 0.114 node -2 M humps 0.97 sep 538 M
+phase beta (k/kc)^2, beta=1.571: match B-P 0.999717 (dist. SNR 42); match to const-phase 0.9072 (dist. SNR 2.3); SNR ratio 1.000000; dip 0.114 node -2 M humps 0.95 sep 547 M
+phase beta (k/kc)^2, beta=3.142: match B-P 0.999717 (dist. SNR 42); match to const-phase 0.6711 (dist. SNR 1.2); SNR ratio 1.000000; dip 0.995 node +501 M humps 1.02 sep 241 M
+phase beta (k/kc)^2, beta=6.283: match B-P 0.999717 (dist. SNR 42); match to const-phase 0.5786 (dist. SNR 1.1); SNR ratio 1.000000; dip 0.014 node -2 M humps 0.83 sep 2001 M
+phase beta (k/kc)^3, beta=1.000: match B-P 0.999717 (dist. SNR 42); match to const-phase 0.9811 (dist. SNR 5.1); SNR ratio 1.000000; dip 0.125 node +85 M humps 0.80 sep 537 M
+phase beta (k/kc)^3, beta=3.142: match B-P 0.999717 (dist. SNR 42); match to const-phase 0.8996 (dist. SNR 2.2); SNR ratio 1.000000; dip 0.141 node +246 M humps 0.49 sep 588 M
+constant phase: {'match_B_P': 0.9997167149903633, 'peak': 0.00012173891927007218, 'dip_depth': 0.1130698857771638, 'node_minus_echo_M': -2.0, 'hump_ratio': 0.9997833753026013, 'hump_sep_M': 532.0}
+absorption at horizon probe: 10-90% of |dPhi/dt|^2 between 102.4 and 124.5 M -> 22.1 M (|Phi|^2: 21.1 M); 1/k_c = 133 M; echo delay 899 M
+backreaction keys: ['dM', 'dJ', 'chi_new', 'dA_rel', 'r_eq', 'dr_eq', 'rs_new', 'rs_wall', 'Lstar', 'kc', 'mOmH', 'mOmH_new', 'Lstar_pre_units', 'kc_pre_units', 'rs_wall_pre']

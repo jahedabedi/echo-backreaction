@@ -1,0 +1,23 @@
+aLIGO O4     : max SNR 86.9; SNR-8 reach z = 0.00325 (D_L 14.4 Mpc) at M_src ~ 416; window at z=0.0003: [46.41588833612777, 803.0857221391512]
+aLIGO design : max SNR 90.6; SNR-8 reach z = 0.00339 (D_L 15.1 Mpc) at M_src ~ 416; window at z=0.0003: [51.7947467923121, 1389.4954943731375]
+A+           : max SNR 144; SNR-8 reach z = 0.00539 (D_L 24 Mpc) at M_src ~ 464; window at z=0.0003: [29.935772947204903, 1389.4954943731375]
+Adv. Virgo   : max SNR 39.8; SNR-8 reach z = 0.00149 (D_L 6.61 Mpc) at M_src ~ 373; window at z=0.0003: [80.30857221391513, 719.6856730011514]
+KAGRA        : max SNR 38.5; SNR-8 reach z = 0.00144 (D_L 6.41 Mpc) at M_src ~ 240; window at z=0.0003: [71.96856730011521, 803.0857221391512]
+ET-D         : max SNR 1.16e+03; SNR-8 reach z = 0.133 (D_L 646 Mpc) at M_src ~ 1.73e+03; window at z=0.001: [29.935772947204903, 4641.588833612777]
+CE           : max SNR 1.84e+03; SNR-8 reach z = 0.201 (D_L 1.02e+03 Mpc) at M_src ~ 720; window at z=0.001: [24.040991835099717, 2682.6957952797247]
+LISA         : max SNR 1.25e+03; SNR-8 reach z = 1.03 (D_L 7.07e+03 Mpc) at M_src ~ 2.4e+06; window at z=0.01: [223463.37269165923, 577969288.4153326]
+Taiji        : max SNR 1.76e+03; SNR-8 reach z = 1.35 (D_L 9.82e+03 Mpc) at M_src ~ 1.39e+06; window at z=0.01: [186140.66873551212, 693856787.8737196]
+TianQin      : max SNR 433; SNR-8 reach z = 0.428 (D_L 2.43e+03 Mpc) at M_src ~ 1.67e+06; window at z=0.01: [155051.57798326254, 1000000000.0]
+DECIGO       : max SNR 1.02e+04; SNR-8 reach z = 5.97 (D_L 5.86e+04 Mpc) at M_src ~ 1.67e+04; window at z=0.01: [1075.8358985421785, 10000000.0]
+aLIGO O4      re-formed reach z8: B 0.00819-0.00949
+aLIGO design  re-formed reach z8: B 0.00857-0.00993
+A+            re-formed reach z8: B 0.0136-0.0157
+Adv. Virgo    re-formed reach z8: B 0.00377-0.00437
+KAGRA         re-formed reach z8: B 0.00365-0.00424
+ET-D          re-formed reach z8: B 0.307-0.346
+CE            re-formed reach z8: B 0.455-0.515
+LISA          re-formed reach z8: B 2.28-2.59
+Taiji         re-formed reach z8: B 2.99-3.43
+TianQin       re-formed reach z8: B 0.955-1.08
+DECIGO        re-formed reach z8: B 13.8-15.8
+figures -> ../runs/V0/figs/fig5_waterfall_ground.png ../runs/V0/figs/fig6_waterfall_space.png

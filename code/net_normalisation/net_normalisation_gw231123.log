@@ -1,0 +1,10 @@
+net/gross on the remnant 0.0966; gross-normalised progenitor chi_i 0.9186; net normalisation: eps = 1 allowed: False, eps_max = 0.0034, chi_i 0.8411, net/gross on it 0.0693, gross flux 0.1% of M_f, amplitude x 0.258 of the default, k_c 0.00614 (default 0.00472)
+gross (paper default): chi 0.840, f_thr 56.6 Hz, f_c 0.49 Hz, amp x1.000, survivor peak 2.23e-04 of merger
+    H-L network, projected O4                    IMR   86.2 | survivor 0.127 re-formed 0.403 [0.086, 0.542] | echo/IMR 0.15% / 0.47% | scaled to 20.7: 0.031 / 0.097
+    H-L network, noise measured at the event     IMR   62.4 | survivor 0.098 re-formed 0.314 [0.067, 0.422] | echo/IMR 0.16% / 0.50% | scaled to 20.7: 0.033 / 0.104
+gross, hole before absorption (bracket): chi 0.919, f_thr 66.6 Hz, f_c 0.49 Hz, amp x1.000, survivor peak 1.75e-04 of merger
+    H-L network, projected O4                    IMR   86.2 | survivor 0.110 re-formed 0.323 [0.243, 0.344] | echo/IMR 0.13% / 0.38% | scaled to 20.7: 0.026 / 0.078
+    H-L network, noise measured at the event     IMR   62.4 | survivor 0.086 re-formed 0.256 [0.190, 0.268] | echo/IMR 0.14% / 0.41% | scaled to 20.7: 0.029 / 0.085
+net, largest consistent net energy: chi 0.840, f_thr 56.6 Hz, f_c 0.64 Hz, amp x0.258, survivor peak 9.57e-05 of merger
+    H-L network, projected O4                    IMR   86.2 | survivor 0.048 re-formed 0.136 [0.111, 0.145] | echo/IMR 0.06% / 0.16% | scaled to 20.7: 0.012 / 0.033
+    H-L network, noise measured at the event     IMR   62.4 | survivor 0.037 re-formed 0.104 [0.085, 0.114] | echo/IMR 0.06% / 0.17% | scaled to 20.7: 0.012 / 0.035

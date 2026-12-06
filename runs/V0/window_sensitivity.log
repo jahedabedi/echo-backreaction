@@ -1,0 +1,6 @@
+V0         E_RD=1.148 band share=5.15e-02 L*=439.08 | eqE: peak 1.107e-04 (1.000) SNR CE300 5.81 P/B 1.073-1.081 | eqPsi4: peak rel 0.151, SNR rel 0.151
+W_start0   E_RD=0.916 band share=4.37e-02 L*=438.83 | eqE: peak 8.457e-05 (0.764) SNR CE300 4.44 P/B 1.073-1.081 | eqPsi4: peak rel 0.129, SNR rel 0.129
+W_start10  E_RD=0.349 band share=3.30e-02 L*=436.83 | eqE: peak 4.005e-05 (0.362) SNR CE300 2.10 P/B 1.074-1.082 | eqPsi4: peak rel 0.074, SNR rel 0.074
+W_len4     E_RD=1.176 band share=5.12e-02 L*=439.14 | eqE: peak 1.108e-04 (1.000) SNR CE300 5.81 P/B 1.073-1.081 | eqPsi4: peak rel 0.151, SNR rel 0.151
+W_len16    E_RD=1.086 band share=5.26e-02 L*=438.95 | eqE: peak 1.104e-04 (0.997) SNR CE300 5.79 P/B 1.073-1.081 | eqPsi4: peak rel 0.150, SNR rel 0.150
+-> ../runs/V0/figs/figA3_threshold_spectrum.png

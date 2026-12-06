@@ -1,0 +1,29 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+modes: [(2, 0), (2, 1), (2, 2), (3, 0), (3, 1), (3, 2), (3, 3), (4, 2), (4, 3), (4, 4), (5, 5)]
+(2,0): threshold Mw = 0.0000; CE 300 Msun fo-equiv SNR: survivor B 0 P 0; re-formed B 0 (median), P100 0
+(2,1): threshold Mw = 0.2154; CE 300 Msun fo-equiv SNR: survivor B 0.000679 P 0.000737; re-formed B 0.00186 (median), P100 0.00716
+(2,2): threshold Mw = 0.4309; CE 300 Msun fo-equiv SNR: survivor B 6.23 P 6.76; re-formed B 17 (median), P100 65.5
+(3,0): threshold Mw = 0.0000; CE 300 Msun fo-equiv SNR: survivor B 0 P 0; re-formed B 0 (median), P100 0
+(3,1): threshold Mw = 0.2154; CE 300 Msun fo-equiv SNR: survivor B 5.43e-07 P 5.89e-07; re-formed B 1.48e-06 (median), P100 5.75e-06
+(3,2): threshold Mw = 0.4309; CE 300 Msun fo-equiv SNR: survivor B 0.000753 P 0.000817; re-formed B 0.00206 (median), P100 0.00798
+(3,3): threshold Mw = 0.6463; CE 300 Msun fo-equiv SNR: survivor B 0.0146 P 0.0158; re-formed B 0.0401 (median), P100 0.152
+(4,2): threshold Mw = 0.4309; CE 300 Msun fo-equiv SNR: survivor B 1.55e-07 P 1.68e-07; re-formed B 4.25e-07 (median), P100 1.64e-06
+(4,3): threshold Mw = 0.6463; CE 300 Msun fo-equiv SNR: survivor B 4.65e-06 P 5.04e-06; re-formed B 1.28e-05 (median), P100 4.95e-05
+(4,4): threshold Mw = 0.8618; CE 300 Msun fo-equiv SNR: survivor B 0.00262 P 0.00285; re-formed B 0.00718 (median), P100 0.0289
+(5,5): threshold Mw = 1.0772; CE 300 Msun fo-equiv SNR: survivor B 3.01e-05 P 3.27e-05; re-formed B 8.42e-05 (median), P100 0.000321
+(2,0): band edge 4.7 Hz at 67.2 Msun; energy / (2,2): survivor B 4.139e-22, re-formed B 2.203e-22, re-formed P100 2.682e-22
+(2,1): band edge 108.3 Hz at 67.2 Msun; energy / (2,2): survivor B 3.950e-09, re-formed B 3.964e-09, re-formed P100 4.024e-09
+(2,2): band edge 211.8 Hz at 67.2 Msun; energy / (2,2): survivor B 1.000e+00, re-formed B 1.000e+00, re-formed P100 1.000e+00
+(3,0): band edge 4.7 Hz at 67.2 Msun; energy / (2,2): survivor B 2.171e-31, re-formed B 1.051e-31, re-formed P100 1.220e-31
+(3,1): band edge 108.3 Hz at 67.2 Msun; energy / (2,2): survivor B 2.525e-15, re-formed B 2.525e-15, re-formed P100 2.567e-15
+(3,2): band edge 211.8 Hz at 67.2 Msun; energy / (2,2): survivor B 1.459e-08, re-formed B 1.457e-08, re-formed P100 1.493e-08
+(3,3): band edge 315.4 Hz at 67.2 Msun; energy / (2,2): survivor B 1.172e-05, re-formed B 1.180e-05, re-formed P100 1.164e-05
+(4,2): band edge 211.8 Hz at 67.2 Msun; energy / (2,2): survivor B 6.161e-16, re-formed B 6.159e-16, re-formed P100 6.301e-16
+(4,3): band edge 315.4 Hz at 67.2 Msun; energy / (2,2): survivor B 1.189e-12, re-formed B 1.200e-12, re-formed P100 1.223e-12
+(4,4): band edge 419.0 Hz at 67.2 Msun; energy / (2,2): survivor B 6.646e-07, re-formed B 6.729e-07, re-formed P100 7.203e-07
+(5,5): band edge 522.6 Hz at 67.2 Msun; energy / (2,2): survivor B 1.377e-10, re-formed B 1.442e-10, re-formed P100 1.432e-10
+CE|300         re-formed B: orientation-avg total 6.81 vs (2,2) alone 6.81; shares (2,2) 100%, (3,3) 0.000555%, (4,4) 1.77e-05%, (3,2) 1.47e-06%, (2,1) 1.19e-06%; face-on m=2 coherent 17 vs (2,2) 17
+ET-D|1200      re-formed B: orientation-avg total 7.49 vs (2,2) alone 7.49; shares (2,2) 100%, (3,3) 0.000667%, (4,4) 3.27e-05%, (3,2) 1.47e-06%, (2,1) 4.67e-07%; face-on m=2 coherent 18.7 vs (2,2) 18.7
+LISA|3e+06     re-formed B: orientation-avg total 24.6 vs (2,2) alone 24.6; shares (2,2) 100%, (3,3) 0.000601%, (4,4) 1.9e-05%, (3,2) 1.47e-06%, (2,1) 3.15e-07%; face-on m=2 coherent 39 vs (2,2) 39
+DECIGO|100000  re-formed B: orientation-avg total 269 vs (2,2) alone 269; shares (2,2) 100%, (3,3) 0.00113%, (4,4) 4.43e-05%, (3,2) 1.46e-06%, (2,1) 1.45e-07%; face-on m=2 coherent 425 vs (2,2) 425
+-> ../runs/modes/NRHybSur3dq8/modes_survivor.json

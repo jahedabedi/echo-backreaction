@@ -1,0 +1,18 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+[1] M_f=311.097 Msun chi_f=0.8400  Kerr Mw220=0.61454-0.07238j  fit Mw=0.61095-0.07146i  T_H=0.02799/M  mOmH=0.5445
+[1] approximant IMRPhenomT: data end 536.1 M after the peak, |h|/|h|_peak there 3.8e-17
+[window] raised-cosine ramp from -4.0 M to +4.0 M after the |h22| peak (centre +0.0 M)
+[2] injection -1 M inside light ring: E_H=4.459e-04 E_leak=4.384e-07 leak fraction=9.833e-04
+[2] injection -2 M inside light ring: E_H=3.589e-04 E_leak=5.653e-08 leak fraction=1.575e-04
+[2] injection -5 M inside light ring: E_H=2.313e-04 E_leak=1.115e-10 leak fraction=4.820e-07
+[2] injection -10 M inside light ring: E_H=1.750e-04 E_leak=3.060e-15 leak fraction=1.748e-11
+[2] injection -20 M inside light ring: E_H=1.635e-04 E_leak=2.112e-24 leak fraction=1.292e-20
+[2] naive flat-space ansatz at -5 M: leak fraction=2.859e-05
+[3] reusing ../runs/GW231123/barrier_grid.pkl (144 pts; metadata match)
+[4] spectral J/E = -6.0440 (m/wbar with |I|^2-weighted mean: 3.6984); superradiant share of dE_H = -4.6751; (dE - Om dJ)/dE = 2.6456; net/gross absorbed energy = 0.0966
+[4] settled remnant: progenitor chi_i = 0.91865, M_i/M_f = 1.02663, net/gross on it = -0.9862, eps_E = 1.0000, k_c = 0.00472/M_f, packet amplitude x 0.8645 (roots: 1)
+[4] Delta t_echo=1059.3 M=1.623s  max loop gain=0.9994  E_H/E_RD(equal-Phi): net 6.322e-04, gross 6.543e-03  first echo peak=4.914e-02 (eps_E=1, gross)
+[5] SNR convention check (ZDHP, 20 Hz): pycbc sigma(h+)=69.76  direct 4int|h+|^2/S=69.72  snr_of(|H|^2/4)=372.17
+[5] echo SNR at 410 Mpc for M_f=62 Msun: {'aLIGO (design)': np.float64(3.92), 'Einstein Telescope (ET-D)': np.float64(44.3), 'Cosmic Explorer': np.float64(77.64)}
+[7-8] skipped (--skip-stages)
+done; outputs in ./out

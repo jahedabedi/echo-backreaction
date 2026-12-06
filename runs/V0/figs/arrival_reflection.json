@@ -1,0 +1,102 @@
+{
+ "GW150914-like": {
+  "M_f_msun": 66.01933529365115,
+  "t1": 11.43495368350112,
+  "t99": 62.110173075851165,
+  "t_thr": 26.973520244625742,
+  "absorbed_at_thr": 0.27724557812427353,
+  "layer": 426.0629108611453,
+  "packet_len": 50.675219392350044,
+  "layer_over_packet": 8.407717144002419,
+  "front": {
+   "dt_BL": 375.38769146879525,
+   "drstar": 426.0629108611453,
+   "spacelike": true,
+   "lead_in_advanced_time": 50.675219392350044,
+   "meets_tail_within": 25.337609696175022,
+   "layer_left_settled": 400.7253011649703
+  },
+  "threshold": {
+   "dt_BL": 390.92625802991984,
+   "drstar": 426.0629108611453,
+   "spacelike": true,
+   "lead_in_advanced_time": 35.13665283122542,
+   "meets_tail_within": 17.56832641561271,
+   "layer_left_settled": 408.4945844455326
+  },
+  "variant": {
+   "peak_variant": 9.662181640546436e-05,
+   "peak_default": 0.00012091921152159905,
+   "peak_ratio": 0.7990609200110886,
+   "dip_variant": 0.08701071902736643,
+   "dip_default": 0.11298310341767072,
+   "snr_ratio": {
+    "aLIGO O4": 0.7964010533126528,
+    "aLIGO design": 0.7964728616858877,
+    "A+": 0.7964096651370333,
+    "Adv. Virgo": 0.7964282487192537,
+    "KAGRA": 0.7965870052053828,
+    "ET-D": 0.7964278596171308,
+    "CE": 0.7965633611448346
+   },
+   "snr_ratio_min": 0.7964010533126528,
+   "snr_ratio_max": 0.7965870052053828,
+   "boltzmann_arrival_min": 0.7106241992677499,
+   "boltzmann_arrival_max": 0.7907069604975829,
+   "boltzmann_arrival_k0": 0.7266280872969294,
+   "boltzmann_settled_edge": 0.86078487164038,
+   "kc": 0.007506565599429399,
+   "threshold_shift_kc": 3.2270986321629054
+  }
+ },
+ "GW231123-like": {
+  "M_f_msun": 319.3820750223579,
+  "t1": 7.239291716806322,
+  "t99": 60.168111280538525,
+  "t_thr": 36.81859712473056,
+  "absorbed_at_thr": 0.9293152983813797,
+  "layer": 647.7530436169636,
+  "packet_len": 52.928819563732205,
+  "layer_over_packet": 12.238191763128151,
+  "front": {
+   "dt_BL": 594.8242240532313,
+   "drstar": 647.7530436169636,
+   "spacelike": true,
+   "lead_in_advanced_time": 52.928819563732205,
+   "meets_tail_within": 26.464409781866102,
+   "layer_left_settled": 621.2886338350975
+  },
+  "threshold": {
+   "dt_BL": 624.4035294611556,
+   "drstar": 647.7530436169636,
+   "spacelike": true,
+   "lead_in_advanced_time": 23.349514155807967,
+   "meets_tail_within": 11.674757077903983,
+   "layer_left_settled": 636.0782865390596
+  },
+  "variant": {
+   "peak_variant": 0.00010778251731875351,
+   "peak_default": 0.00022342981028036766,
+   "peak_ratio": 0.4823998963410665,
+   "dip_variant": 0.029902451835128456,
+   "dip_default": 0.05989336953856767,
+   "snr_ratio": {
+    "aLIGO O4": 0.48124587271503894,
+    "aLIGO design": 0.4816280712044477,
+    "A+": 0.48159535541789006,
+    "Adv. Virgo": 0.48161501583189426,
+    "KAGRA": 0.4814516545538418,
+    "ET-D": 0.48157495375365206,
+    "CE": 0.4817090002666285
+   },
+   "snr_ratio_min": 0.48124587271503894,
+   "snr_ratio_max": 0.4817090002666285,
+   "boltzmann_arrival_min": 0.39527615579714154,
+   "boltzmann_arrival_max": 0.47234284403884097,
+   "boltzmann_arrival_k0": 0.47015547993277396,
+   "boltzmann_settled_edge": 0.8961583624579444,
+   "kc": 0.004724167904728408,
+   "threshold_shift_kc": -20.506293433018044
+  }
+ }
+}

@@ -1,0 +1,16 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+[1] M_f=59.283 Msun chi_f=0.9550  Kerr Mw220=0.75652-0.05139j  fit Mw=0.28164-0.75192i  T_H=0.01821/M  mOmH=0.7365
+[1] approximant IMRPhenomT: data end 547.9 M after the peak, |h|/|h|_peak there 5.5e-13
+[window] raised-cosine ramp from -4.0 M to +4.0 M after the |h22| peak (centre +0.0 M)
+[2] injection -1 M inside light ring: E_H=-1.323e-03 E_leak=2.321e-08 leak fraction=-1.755e-05
+[2] injection -2 M inside light ring: E_H=-1.381e-03 E_leak=5.596e-09 leak fraction=-4.051e-06
+[2] injection -5 M inside light ring: E_H=-1.501e-03 E_leak=8.259e-11 leak fraction=-5.501e-08
+[2] injection -10 M inside light ring: E_H=-1.592e-03 E_leak=7.996e-14 leak fraction=-5.024e-11
+[2] injection -20 M inside light ring: E_H=-1.632e-03 E_leak=8.559e-20 leak fraction=-5.246e-17
+[2] naive flat-space ansatz at -5 M: leak fraction=-5.660e-05
+[4] spectral J/E = 4.4478 (m/wbar with |I|^2-weighted mean: 3.0819); superradiant share of dE_H = +1.0156; (dE - Om dJ)/dE = -0.6379; net/gross absorbed energy = -0.9698
+[4] Delta t_echo=1599.4 M=0.467s  max loop gain=0.9989  E_H/E_RD(equal-Phi): net -8.862e-03, gross 9.137e-03  first echo peak=2.045e-02 (eps_E=1, gross)
+[5] SNR convention check (ZDHP, 20 Hz): pycbc sigma(h+)=114.63  direct 4int|h+|^2/S=114.62  snr_of(|H|^2/4)=114.49
+[5] echo SNR at 410 Mpc for M_f=62 Msun: {'aLIGO (design)': np.float64(1.38), 'Einstein Telescope (ET-D)': np.float64(15.33), 'Cosmic Explorer': np.float64(25.97)}
+[7-8] skipped (--skip-stages)
+done; outputs in ./out

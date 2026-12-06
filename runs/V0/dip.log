@@ -1,0 +1,87 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+{
+"approximant": "IMRPhenomT",
+"k_c": 0.007514914168908405,
+"L_star": 418.04770925895116,
+"f_c_Hz": 3.938082709041488,
+"f_H_Hz": 225.7992704310729,
+"u_echo_M": 899.1802570044231,
+"u_echo_s": 0.27309018137604535,
+"analytic_hump_sep_M": 528.926564531829,
+"analytic_hump_sep_s": 0.1606403725142012,
+"analytic_x_hump": 1.9874188670561435,
+"envelope_corr_with_analytic": {
+"Boltzmann": 0.999058336334295,
+"perfect": 0.9993927689974376
+},
+"RB_min_in_escape_band": 0.86078487164038,
+"RB_at_08kc": 0.9114008180361668,
+"tau1_abs": 0.036396824039684035,
+"survivor_peak_ratio_P_over_B": 1.0876363731229708,
+"first_peak_ratio_P_over_B": 8.120922615432907
+}
+{
+"Boltzmann": {
+"node_time_minus_echo_M": -2.0000000000002274,
+"node_time_s": 0.27248276105236996,
+"hump_sep_M": 532.0,
+"hump_sep_s": 0.16157380609763708,
+"dip_depth": 0.11306988577716376,
+"hump_ratio": 0.9997833753026008,
+"peak": 0.00012173891927007225,
+"lobe_energy_below_above": [
+0.38833112455159885,
+0.6116688754484012
+]
+},
+"perfect": {
+"node_time_minus_echo_M": -2.0000000000002274,
+"node_time_s": 0.27248276105236996,
+"hump_sep_M": 528.0,
+"hump_sep_s": 0.1603589654502864,
+"dip_depth": 0.113857283279492,
+"hump_ratio": 0.9997865574648501,
+"peak": 0.0001324076766228115,
+"lobe_energy_below_above": [
+0.3868470845747301,
+0.6131529154252701
+]
+}
+}
+event 2: {
+"M_f_det": 311.09673455322945,
+"M_f_src": 223.81060039800678,
+"z": 0.39,
+"chi_f": 0.8399980393359652,
+"k_c": 0.004724167904728408,
+"L_star": 665.0044445806807,
+"f_c_Hz": 0.4906823897849569,
+"f_H_Hz": 56.559175134690236,
+"u_echo_M": 1059.2844959249396,
+"u_echo_s": 1.623146054684101,
+"analytic_hump_sep_M": 841.3836710024386,
+"analytic_hump_sep_s": 1.2892557111116314,
+"RB_min_in_escape_band": 0.8961583624579444,
+"RB_at_08kc": 0.9347174882041948,
+"survivor": {
+"node_time_minus_echo_M": 3.484443967617608,
+"hump_sep_M": 846.0,
+"hump_sep_s": 1.2963293313036959,
+"dip_depth": 0.05988229070705971,
+"hump_ratio": 1.0001178485906037,
+"peak": 0.00022343008032543434
+},
+"E_net_over_gross": 0.09661651385267528,
+"chi_after": 0.8399980393359621,
+"mOmH_after": 0.5445376590880218,
+"threshold_shift_over_kc": -20.506293433018044,
+"w220": [
+0.6145375397243918,
+-0.07237822351811905
+],
+"J_over_E": -6.043979037500385,
+"A_over_E": 2.645587098328766,
+"peak_first_reflection": 0.0491290025366996
+}
+Fig 3(a) check: Boltzmann re-formed gain at M_f, phi0=0 (flat weight): 2.771 | h_c peaks: {'62 $M_\\odot$, 410 Mpc': {'f_peak_Hz': 226.39673632519947, 'hc_peak': 1.4494065470196224e-22}, 'GW231123-like, 2.2 Gpc': {'f_peak_Hz': 56.86910975036874, 'hc_peak': 6.443501176586034e-22}, '$10^6M_\\odot$, 3 Gpc ($\\chi_f=0.73$)': {'f_peak_Hz': 0.014025661056441483, 'hc_peak': 4.49653878714613e-19}}
+figures -> ../runs/V0/figs

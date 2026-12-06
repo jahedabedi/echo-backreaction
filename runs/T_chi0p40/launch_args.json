@@ -1,0 +1,1 @@
+{"args": ["--approximant", "IMRPhenomT", "--ramp-centre", "0", "--ramp-length", "8", "--source", "36.1111", "28.8889", "-0.8379", "-0.8379", "410", "--skip-stages"]}

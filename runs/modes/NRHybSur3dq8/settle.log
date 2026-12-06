@@ -1,0 +1,11 @@
+../runs/modes/NRHybSur3dq8/L2M0: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 1.0043 (applied x 1.0043), roots 1
+../runs/modes/NRHybSur3dq8/L2M1: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.9502 (applied x 0.9502), roots 1
+../runs/modes/NRHybSur3dq8/L2M2: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.8517 (applied x 0.8517), roots 1
+../runs/modes/NRHybSur3dq8/L3M0: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 1.0183 (applied x 1.0183), roots 1
+../runs/modes/NRHybSur3dq8/L3M1: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.9752 (applied x 0.9752), roots 1
+../runs/modes/NRHybSur3dq8/L3M2: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.9207 (applied x 0.9207), roots 1
+../runs/modes/NRHybSur3dq8/L3M3: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.8456 (applied x 0.8456), roots 1
+../runs/modes/NRHybSur3dq8/L4M2: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.9490 (applied x 0.9490), roots 1
+../runs/modes/NRHybSur3dq8/L4M3: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.9006 (applied x 0.9006), roots 1
+../runs/modes/NRHybSur3dq8/L4M4: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.8069 (applied x 0.8069), roots 1
+../runs/modes/NRHybSur3dq8/L5M5: chi_f 0.7268 <- chi_i 0.68905, M_i/M_f 0.98223, net/gross on progenitor +0.9545, eps_E 1.0000, k_c 0.007515/M_f, L* 418.05 M_f, amplitude x 0.8003 (applied x 0.8003), roots 1

@@ -1,0 +1,182 @@
+{
+  "first_pass": {
+    "V0": {
+      "first_peak": 0.04009619567805392,
+      "first_time_M": 915.7146250183965,
+      "full_train_peak": 0.04009488840623984,
+      "filtered_first_peak": 0.00012091921152159906,
+      "filtered_lobe_separation_M": 533.0,
+      "linear_kernel_prediction_M": 529.5148012654375
+    },
+    "GW231123": {
+      "first_peak": 0.04913057342900244,
+      "first_time_M": 1082.654877950032,
+      "full_train_peak": 0.049143725259030296,
+      "filtered_first_peak": 0.00022342981028036766,
+      "filtered_lobe_separation_M": 846.0,
+      "linear_kernel_prediction_M": 841.3836408289856
+    }
+  },
+  "common_grid_modes": [
+    {
+      "det": "CE",
+      "dw": 2e-06,
+      "phi_over_pi": 0.0,
+      "ordinary_lines": 2,
+      "incoherent_over_signal": 1.0142405619292003,
+      "coherent_over_signal": 1.0187167863363862,
+      "interference_over_signal": 0.004476224407185786,
+      "residual_norm_over_signal": 0.23712357471810053
+    },
+    {
+      "det": "CE",
+      "dw": 2e-06,
+      "phi_over_pi": 0.5,
+      "ordinary_lines": 3,
+      "incoherent_over_signal": 1.0223872629497028,
+      "coherent_over_signal": 1.0268565303820227,
+      "interference_over_signal": 0.004469267432319919,
+      "residual_norm_over_signal": 0.2680282237549163
+    },
+    {
+      "det": "CE",
+      "dw": 2e-06,
+      "phi_over_pi": 1.0,
+      "ordinary_lines": 2,
+      "incoherent_over_signal": 1.0272924604204314,
+      "coherent_over_signal": 1.0383997898793864,
+      "interference_over_signal": 0.011107329458954898,
+      "residual_norm_over_signal": 0.3489218924948418
+    },
+    {
+      "det": "CE",
+      "dw": 2e-06,
+      "phi_over_pi": 1.5,
+      "ordinary_lines": 3,
+      "incoherent_over_signal": 1.046780152589671,
+      "coherent_over_signal": 1.0506254694798574,
+      "interference_over_signal": 0.0038453168901863427,
+      "residual_norm_over_signal": 0.24605635665930406
+    },
+    {
+      "det": "CE",
+      "dw": 5e-07,
+      "phi_over_pi": 0.0,
+      "ordinary_lines": 2,
+      "incoherent_over_signal": 1.014126230291039,
+      "coherent_over_signal": 1.0186019342079522,
+      "interference_over_signal": 0.004475703916913232,
+      "residual_norm_over_signal": 0.23710849884371352
+    },
+    {
+      "det": "CE",
+      "dw": 5e-07,
+      "phi_over_pi": 0.5,
+      "ordinary_lines": 3,
+      "incoherent_over_signal": 1.022628090610655,
+      "coherent_over_signal": 1.0270991130157219,
+      "interference_over_signal": 0.004471022405066792,
+      "residual_norm_over_signal": 0.2680299202810645
+    },
+    {
+      "det": "CE",
+      "dw": 5e-07,
+      "phi_over_pi": 1.0,
+      "ordinary_lines": 2,
+      "incoherent_over_signal": 1.02672124436112,
+      "coherent_over_signal": 1.037826462880386,
+      "interference_over_signal": 0.011105218519266016,
+      "residual_norm_over_signal": 0.3488262121152367
+    },
+    {
+      "det": "CE",
+      "dw": 5e-07,
+      "phi_over_pi": 1.5,
+      "ordinary_lines": 3,
+      "incoherent_over_signal": 1.0468990742444924,
+      "coherent_over_signal": 1.0507463959915613,
+      "interference_over_signal": 0.003847321747068804,
+      "residual_norm_over_signal": 0.2460803443817376
+    },
+    {
+      "det": "DECIGO",
+      "dw": 2e-06,
+      "phi_over_pi": 0.0,
+      "ordinary_lines": 2,
+      "incoherent_over_signal": 1.0129273666541154,
+      "coherent_over_signal": 1.017141513199865,
+      "interference_over_signal": 0.004214146545749454,
+      "residual_norm_over_signal": 0.2297758979749031
+    },
+    {
+      "det": "DECIGO",
+      "dw": 2e-06,
+      "phi_over_pi": 0.5,
+      "ordinary_lines": 3,
+      "incoherent_over_signal": 1.0197145488753396,
+      "coherent_over_signal": 1.023879493726641,
+      "interference_over_signal": 0.004164944851301409,
+      "residual_norm_over_signal": 0.26130031414009713
+    },
+    {
+      "det": "DECIGO",
+      "dw": 2e-06,
+      "phi_over_pi": 1.0,
+      "ordinary_lines": 2,
+      "incoherent_over_signal": 1.0246243712943777,
+      "coherent_over_signal": 1.0349682168375107,
+      "interference_over_signal": 0.010343845543133003,
+      "residual_norm_over_signal": 0.33807300241564076
+    },
+    {
+      "det": "DECIGO",
+      "dw": 2e-06,
+      "phi_over_pi": 1.5,
+      "ordinary_lines": 3,
+      "incoherent_over_signal": 1.0450536670614237,
+      "coherent_over_signal": 1.0486704132733402,
+      "interference_over_signal": 0.00361674621191664,
+      "residual_norm_over_signal": 0.23672431574006797
+    },
+    {
+      "det": "DECIGO",
+      "dw": 5e-07,
+      "phi_over_pi": 0.0,
+      "ordinary_lines": 2,
+      "incoherent_over_signal": 1.0129292699485843,
+      "coherent_over_signal": 1.017143296994951,
+      "interference_over_signal": 0.004214027046366622,
+      "residual_norm_over_signal": 0.22977496529160998
+    },
+    {
+      "det": "DECIGO",
+      "dw": 5e-07,
+      "phi_over_pi": 0.5,
+      "ordinary_lines": 3,
+      "incoherent_over_signal": 1.0201434040830795,
+      "coherent_over_signal": 1.0243080501262976,
+      "interference_over_signal": 0.004164646043218117,
+      "residual_norm_over_signal": 0.26132332365367844
+    },
+    {
+      "det": "DECIGO",
+      "dw": 5e-07,
+      "phi_over_pi": 1.0,
+      "ordinary_lines": 2,
+      "incoherent_over_signal": 1.0248287167993197,
+      "coherent_over_signal": 1.0351766814432266,
+      "interference_over_signal": 0.010347964643906866,
+      "residual_norm_over_signal": 0.33810311012625177
+    },
+    {
+      "det": "DECIGO",
+      "dw": 5e-07,
+      "phi_over_pi": 1.5,
+      "ordinary_lines": 3,
+      "incoherent_over_signal": 1.0449070434612386,
+      "coherent_over_signal": 1.0485220962193658,
+      "interference_over_signal": 0.0036150527581271983,
+      "residual_norm_over_signal": 0.2367391193270669
+    }
+  ]
+}

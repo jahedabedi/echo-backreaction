@@ -1,0 +1,3 @@
+<project>/code/checks/coherent_modes.py:45: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  peak_x = minimize_scalar(lambda x: -abs(np.trapz(q*sx*np.sin(x*q),q)),bounds=(1,3),method="bounded").x
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1

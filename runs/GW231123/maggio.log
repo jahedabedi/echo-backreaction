@@ -1,0 +1,15 @@
+mOmega_H=0.54454/M  r*_wall=-529.6 M  k_c=0.00472/M  L*=665.0 M  T_H=0.0280/M
+q  parity  k_q/k_c   in band?  M omega_R    M omega_I(Eq.45)   tau_Eq45 [M]
+1  polar  -1.256    yes      0.53861   +9.653e-09        1.04e+08
+2  axial  -1.883    no       0.53564   +1.408e-08        7.10e+07
+3  polar  -2.511    no       0.53267   +1.827e-08        5.47e+07
+4  axial  -3.139    no       0.52971   +2.220e-08        4.50e+07
+5  polar  -3.767    no       0.52674   +2.591e-08        3.86e+07
+
+exact barrier data at the mode frequencies:
+q  |R_BH|^2-1 (=-Gamma)   round-trip delay [M]   M omega_I perfect   M omega_I Boltzmann   |T|/|T|(k=1.3k_c)
+1  +7.813e-03            1052                 +3.699e-06          -9.701e-05            0.773
+2  +1.091e-02            1052                 +5.158e-06          -1.460e-04            1.101
+3  +1.344e-02            1052                 +6.350e-06          -1.952e-04            1.384
+4  +1.567e-02            1051                 +7.395e-06          -2.446e-04            1.643
+5  +1.749e-02            1051                 +8.248e-06          -2.942e-04            1.870

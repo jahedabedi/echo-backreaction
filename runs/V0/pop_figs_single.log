@@ -1,0 +1,42 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+templates remnant chi_f (settled chi): [('T_chi0p40', 0.4004, 0.4004), ('T_chi0p55', 0.5496, 0.5496), ('T_chi0p65', 0.65, 0.65), ('V0', 0.7268, 0.7268), ('T_chi0p78', 0.7799, 0.7799), ('T_chi0p795', 0.7949, 0.7949), ('T_chi0p81', 0.8099, 0.8099), ('T_chi0p825', 0.8248, 0.8248), ('GW231123', 0.84, 0.84), ('T_chi0p90', 0.9, 0.9), ('T_chi0p95', 0.955, 0.955)]
+massive-BH templates: [('T_chi0p40', 0.4004), ('T_chi0p55', 0.5496), ('T_chi0p65', 0.65), ('T_chi0p73', 0.7269), ('T_chi0p78', 0.7799), ('T_chi0p795', 0.7949), ('T_chi0p81', 0.8099), ('T_chi0p825', 0.8248), ('T_chi0p84', 0.8398), ('T_chi0p90', 0.9), ('T_chi0p95', 0.955)]
+ET-D         T=10.0 yr | BBH 4.87e-05 | 190521 3.01e-05 | 231123 1.95e-03 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0.000932 | R1(300,1000) 412, 12.3
+ET-D         SNR > 5: BBH 2.01e-04 | 190521 1.23e-04 | 231123 7.87e-03 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0.00123
+CE           T=10.0 yr | BBH 8.65e-04 | 190521 4.88e-04 | 231123 4.39e-02 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0 | R1(300,1000) 7.37, 0.484
+CE           SNR > 5: BBH 3.86e-03 | 190521 2.01e-03 | 231123 1.85e-01 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+LISA         T= 4.0 yr | BBH 0.00e+00 | 190521 0.00e+00 | 231123 0.00e+00 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0.00492 | R1(300,1000) inf, inf
+LISA         SNR > 5: BBH 0.00e+00 | 190521 0.00e+00 | 231123 0.00e+00 | pop3 0 | Q3_nodelays 0.0189 | Q3_delays 0.0101 | HS_nod_SN_high_accr 0.0241
+Taiji        T= 4.0 yr | BBH 0.00e+00 | 190521 0.00e+00 | 231123 0.00e+00 | pop3 0 | Q3_nodelays 0.00869 | Q3_delays 0.0186 | HS_nod_SN_high_accr 0.0349 | R1(300,1000) inf, inf
+Taiji        SNR > 5: BBH 0.00e+00 | 190521 0.00e+00 | 231123 0.00e+00 | pop3 0 | Q3_nodelays 0.256 | Q3_delays 0.221 | HS_nod_SN_high_accr 0.16
+TianQin      T= 2.5 yr | BBH 0.00e+00 | 190521 0.00e+00 | 231123 0.00e+00 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0.00116 | R1(300,1000) inf, inf
+TianQin      SNR > 5: BBH 0.00e+00 | 190521 0.00e+00 | 231123 0.00e+00 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0.00488
+DECIGO       T= 4.0 yr | BBH 5.62e-10 | 190521 0.00e+00 | 231123 7.45e-09 | pop3 0.486 | Q3_nodelays 24.8 | Q3_delays 2.49 | HS_nod_SN_high_accr 103 | R1(300,1000) 1.06e+07, 1.76e+03
+DECIGO       SNR > 5: BBH 2.34e-09 | 190521 6.87e-11 | 231123 3.09e-08 | pop3 0.823 | Q3_nodelays 44.3 | Q3_delays 4.66 | HS_nod_SN_high_accr 216
+aLIGO design T=10.0 yr | BBH 1.17e-07 | 190521 8.77e-08 | 231123 6.70e-06 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0 | R1(300,1000) 8.21e+04, 1.74e+05
+aLIGO design SNR > 5: BBH 4.91e-07 | 190521 3.61e-07 | 231123 2.74e-05 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+A+           T=10.0 yr | BBH 8.49e-07 | 190521 5.14e-07 | 231123 3.37e-05 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0 | R1(300,1000) 2.1e+04, 4.16e+04
+A+           SNR > 5: BBH 3.52e-06 | 190521 2.11e-06 | 231123 1.38e-04 | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+histogram counts against the exact threshold counts (statistic gain, 55 entries above 1e-3): largest deviation +5.21% (Taiji, Q3_nodelays, SNR > 8)
+display ET-D {'T_yr': 10.0, 'z_max_rho_fo_gt1': 0.2037856375100143, 'expected_rho_fo_gt1': 0.0713160221869424, 'expected_rho_fo_gt8': 0.00013281742796689283, 'drawn_rho_fo_gt1': 0, 'drawn_rho_fo_gt8': 0}
+display CE {'T_yr': 10.0, 'z_max_rho_fo_gt1': 0.7835212181775897, 'expected_rho_fo_gt1': 1.9168823575834968, 'expected_rho_fo_gt8': 0.0024946006121414625, 'drawn_rho_fo_gt1': 3, 'drawn_rho_fo_gt8': 0}
+display aLIGO design {'T_yr': 10.0, 'z_max_rho_fo_gt1': 0.017051721200466666, 'expected_rho_fo_gt1': 0.0001626686261024684, 'expected_rho_fo_gt8': 3.025685596923779e-07, 'drawn_rho_fo_gt1': 0, 'drawn_rho_fo_gt8': 0}
+display A+ {'T_yr': 10.0, 'z_max_rho_fo_gt1': 0.02703073084121106, 'expected_rho_fo_gt1': 0.0011168901341018628, 'expected_rho_fo_gt8': 2.125909812641207e-06, 'drawn_rho_fo_gt1': 0, 'drawn_rho_fo_gt8': 0}
+display LISA|pop3 {'T_yr': 4.0, 'n_events': 673, 'n_rho_fo_gt1': 0, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display LISA|Q3_nodelays {'T_yr': 4.0, 'n_events': 522, 'n_rho_fo_gt1': 18, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display LISA|Q3_delays {'T_yr': 4.0, 'n_events': 27, 'n_rho_fo_gt1': 4, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display LISA|HS_nod_SN_high_accr {'T_yr': 4.0, 'n_events': 9515, 'n_rho_fo_gt1': 26, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display TianQin|pop3 {'T_yr': 2.5, 'n_events': 418, 'n_rho_fo_gt1': 0, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display TianQin|Q3_nodelays {'T_yr': 2.5, 'n_events': 325, 'n_rho_fo_gt1': 5, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display TianQin|Q3_delays {'T_yr': 2.5, 'n_events': 20, 'n_rho_fo_gt1': 2, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display TianQin|HS_nod_SN_high_accr {'T_yr': 2.5, 'n_events': 5980, 'n_rho_fo_gt1': 0, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display DECIGO|pop3 {'T_yr': 4.0, 'n_events': 673, 'n_rho_fo_gt1': 9, 'n_rho_fo_gt8': 1, 'n_pdet_gt05': 1}
+display DECIGO|Q3_nodelays {'T_yr': 4.0, 'n_events': 522, 'n_rho_fo_gt1': 247, 'n_rho_fo_gt8': 49, 'n_pdet_gt05': 27}
+display DECIGO|Q3_delays {'T_yr': 4.0, 'n_events': 27, 'n_rho_fo_gt1': 14, 'n_rho_fo_gt8': 2, 'n_pdet_gt05': 0}
+display DECIGO|HS_nod_SN_high_accr {'T_yr': 4.0, 'n_events': 9406, 'n_rho_fo_gt1': 1902, 'n_rho_fo_gt8': 224, 'n_pdet_gt05': 79}
+display Taiji|pop3 {'T_yr': 4.0, 'n_events': 673, 'n_rho_fo_gt1': 0, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display Taiji|Q3_nodelays {'T_yr': 4.0, 'n_events': 522, 'n_rho_fo_gt1': 46, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display Taiji|Q3_delays {'T_yr': 4.0, 'n_events': 27, 'n_rho_fo_gt1': 8, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+display Taiji|HS_nod_SN_high_accr {'T_yr': 4.0, 'n_events': 9457, 'n_rho_fo_gt1': 93, 'n_rho_fo_gt8': 0, 'n_pdet_gt05': 0}
+-> ../runs/V0/figs_single/fig5_waterfall_population.png ../runs/V0/figs_single/population_rates.json
+peak RSS [GB]: 1.59

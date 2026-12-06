@@ -1,0 +1,2 @@
+bracket factors: {"figs_kc05": {"amp_scale": 0.364861954279936, "spread": [0.36417223344026933, 0.3655104963516735]}, "figs_kc2": {"amp_scale": 2.6958456396698747, "spread": [2.688843241198858, 2.7037736892336]}, "wideband": {"amp_scale": 0.8228759199534863}}
+exit codes: {'figs': 0, 'figs_reformed_min': 0, 'figs_reformed_max': 0, 'figs_single': 0, 'figs_fixedspin': 0, 'figs_kc05': 0, 'figs_kc2': 0, 'figs_seed2': 0, 'figs_seed3': 0, 'figs_wideband': 0, 'figs_drop90': 0}

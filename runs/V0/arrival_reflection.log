@@ -1,0 +1,9 @@
+GW150914-like: M_f = 66.02 Msun; layer L* = 426.1 M_f; packet 1%..99% at t = 11.4..62.1 M_f (length 50.7 M_f, layer/packet 8.4); threshold component at t = 27.0 M_f (28% absorbed)
+  front: reaches the surface 375.4 M_f of Boyer-Lindquist time after E_tail, at tortoise separation 426.1 M_f -> spacelike: True; leads the tail by 50.7 M_f in advanced time; its reflection meets the tail within 25.3 M_f of the surface, 401 M_f of the layer are left
+  threshold: reaches the surface 390.9 M_f of Boyer-Lindquist time after E_tail, at tortoise separation 426.1 M_f -> spacelike: True; leads the tail by 35.1 M_f in advanced time; its reflection meets the tail within 17.6 M_f of the surface, 408 M_f of the layer are left
+  arrival variant / default: peak 9.662e-05 / 1.209e-04 = 0.799; dip 0.087 / 0.113; SNR ratio 0.796..0.797; Boltzmann factor in the band: arrival 0.711..0.791, settled 0.861..1
+GW231123-like: M_f = 319.38 Msun; layer L* = 647.8 M_f; packet 1%..99% at t = 7.2..60.2 M_f (length 52.9 M_f, layer/packet 12.2); threshold component at t = 36.8 M_f (93% absorbed)
+  front: reaches the surface 594.8 M_f of Boyer-Lindquist time after E_tail, at tortoise separation 647.8 M_f -> spacelike: True; leads the tail by 52.9 M_f in advanced time; its reflection meets the tail within 26.5 M_f of the surface, 621 M_f of the layer are left
+  threshold: reaches the surface 624.4 M_f of Boyer-Lindquist time after E_tail, at tortoise separation 647.8 M_f -> spacelike: True; leads the tail by 23.3 M_f in advanced time; its reflection meets the tail within 11.7 M_f of the surface, 636 M_f of the layer are left
+  arrival variant / default: peak 1.078e-04 / 2.234e-04 = 0.482; dip 0.030 / 0.060; SNR ratio 0.481..0.482; Boltzmann factor in the band: arrival 0.395..0.472, settled 0.896..1
+wrote ../runs/V0/figs/arrival_reflection.json

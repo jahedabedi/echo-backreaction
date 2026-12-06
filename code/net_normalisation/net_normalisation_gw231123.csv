@@ -1,0 +1,7 @@
+case,chi,f_thr_Hz,amp_factor,noise,IMR_network,survivor_network,reformed_network_median,reformed_network_min,reformed_network_max,survivor_scaled,reformed_scaled
+gross (paper default),0.84,56.56,1.0,"H-L network, projected O4",86.18,0.127,0.4025,0.0865,0.5416,0.0305,0.0967
+gross (paper default),0.84,56.56,1.0,"H-L network, noise measured at the event",62.43,0.0983,0.3143,0.0669,0.4222,0.0326,0.1042
+"gross, hole before absorption (bracket)",0.9186,66.62,1.0,"H-L network, projected O4",86.18,0.1098,0.3232,0.2428,0.3437,0.0264,0.0776
+"gross, hole before absorption (bracket)",0.9186,66.62,1.0,"H-L network, noise measured at the event",62.43,0.0863,0.2557,0.1901,0.2683,0.0286,0.0848
+"net, largest consistent net energy",0.84,56.56,0.258,"H-L network, projected O4",86.18,0.0479,0.136,0.1114,0.1449,0.0115,0.0327
+"net, largest consistent net energy",0.84,56.56,0.258,"H-L network, noise measured at the event",62.43,0.0368,0.1044,0.0845,0.1144,0.0122,0.0346

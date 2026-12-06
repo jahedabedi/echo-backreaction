@@ -1,0 +1,16 @@
+Boltzmann re-formed gain rho_C/rho_B over M = 2..3e9 Msun and phi0: 0.67 - 4.64 (median 3.24); at the native mass median 3.1356 (2048 phases; 16 phases: 3.1373)
+detector vs flat gain: aLIGO O4 67 phi0=0.00: 4.251/4.238, aLIGO O4 67 phi0=3.14: 0.674/0.673, CE 300 phi0=0.00: 4.272/4.272, CE 300 phi0=3.14: 0.673/0.673, ET-D 1200 phi0=0.00: 4.320/4.303, ET-D 1200 phi0=3.14: 0.670/0.672, LISA 3e+06 phi0=0.00: 4.477/4.477, LISA 3e+06 phi0=3.14: 0.670/0.670, DECIGO 100000 phi0=0.00: 4.401/4.402, DECIGO 100000 phi0=3.14: 0.671/0.671
+perfect re-formed gain, N=100: 0.94 - 14.00 over M and phi0
+perfect re-formed gain, N=1000: 6.18 - 252.06 over M and phi0
+B-P match (CE 300): single 0.99985-0.99985; re-formed (B N=inf vs P N=100) 0.536-0.690
+Boltzmann rho_N/rho_survivor vs N (range over phi0): N=1: 1.00-1.00, N=2: 0.94-1.70, N=3: 0.88-2.13, N=5: 0.84-2.68, N=10: 0.78-3.43, N=20: 0.72-4.00, N=50: 0.69-4.24, N=100: 0.68-4.26, N=200: 0.68-4.26, N=500: 0.67-4.26, N=1000: 0.67-4.26, N=2000: 0.67-4.26
+perfect   rho_N/rho_survivor vs N (range over phi0): N=1: 1.00-1.00, N=2: 0.98-1.74, N=3: 0.93-2.24, N=5: 0.93-2.96, N=10: 0.93-4.24, N=20: 0.93-6.04, N=50: 0.93-9.56, N=100: 0.95-13.95, N=200: 1.05-21.86, N=500: 2.03-53.59, N=1000: 10.31-231.85, N=2000: 133.63-5064.29
+   perfect: max in-band |loop| = 1.004165 -> instability e-fold after 241 round trips (2.5e+05 M)
+   CE 300: N=    1  Boltzmann 15.1-15.1   perfect 16-16
+   CE 300: N=   10  Boltzmann 11.7-51.6   perfect 14.8-67.9
+   CE 300: N=  100  Boltzmann 10.2-64.3   perfect 15.2-217
+   CE 300: N= 1000  Boltzmann 10.1-64.3   perfect 156-3.57e+03
+   DECIGO 100000: N=    1  Boltzmann 464-464   perfect 492-492
+   DECIGO 100000: N=   10  Boltzmann 362-1.61e+03   perfect 455-2.09e+03
+   DECIGO 100000: N=  100  Boltzmann 315-2.04e+03   perfect 465-6.68e+03
+   DECIGO 100000: N= 1000  Boltzmann 312-2.04e+03   perfect 3.98e+03-9.57e+04

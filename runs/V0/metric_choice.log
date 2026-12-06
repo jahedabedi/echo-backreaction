@@ -1,0 +1,4 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+V0: M'/M_f = 1.0181, shift +3.21 k_c; peak/|h|pk pre 8.255e-05 post 1.217e-04 (x1.47); dip pre 0.114 post 0.113; O4 SNR pre 0.0287 post 0.0427; zero of T_new at +3.21 k_c of the old frame (old zero +0.00)
+GW231123: M'/M_f = 0.9741, shift -20.43 k_c; peak/|h|pk pre 1.766e-04 post 2.250e-04 (x1.27); dip pre 0.015 post 0.060; O4 SNR pre 0.1104 post 0.1276; zero of T_new at -4.50 k_c of the old frame (old zero +0.00)
+saved ../runs/V0/figs/fig_metric_choice.png

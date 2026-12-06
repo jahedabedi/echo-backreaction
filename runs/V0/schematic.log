@@ -1,0 +1,5 @@
+<python-env>/lib/python3.11/site-packages/matplotlib/cbook.py:1811: ComplexWarning: Casting complex values to real discards the imaginary part
+  return math.isfinite(val)
+<python-env>/lib/python3.11/site-packages/matplotlib/cbook.py:1408: ComplexWarning: Casting complex values to real discards the imaginary part
+  return np.asanyarray(x, float)
+-> fig_filter_schematic.png; k_c = 0.00751/M; text overlaps: [('tortoise coordinate $r_*$ (not', '$r_*(r_{\\rm eq})$'), ('tortoise coordinate $r_*$ (not', '$r_*^{\\rm max}$'), ('threshold $\\omega=m\\Omega_H$', '$k/k_c=(\\omega-m\\Omega_H)/k_c$'), ('c', '1.2')]

@@ -1,0 +1,23 @@
+{
+ "W2_opt": 1.8892720837149521,
+ "W_opt": 1.3745079423979158,
+ "g_opt_H_L": [
+  0.9446336805211974,
+  0.9446384031937547
+ ],
+ "colatitude_deg": 50.622524751527656,
+ "longitude_deg": 256.5225183563136,
+ "HL_separation_deg": 27.25668712230017,
+ "max_abs_diff_response_vs_pycbc": 8.092302396928153e-08,
+ "max_abs_diff_patterns_vs_pycbc": 5.652037652556507e-07,
+ "mean_w2_network": 0.16979024168507253,
+ "mean_w2_single": 0.15987793279060458,
+ "expected_mean_w2_single": 0.16,
+ "expected_mean_w2_network": 0.16937740347635427,
+ "median_w_network": 0.34197200885371304,
+ "median_w_single": 0.32676008019009484,
+ "frac_w_gt_half_network": 0.221885,
+ "frac_w_gt_half_single": 0.203625,
+ "hl_combine_equal": 1.3745050470311977,
+ "hl_combine_H_only": 0.9999996916740013
+}

@@ -1,0 +1,29 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+templates remnant chi_f (settled chi): [('T_chi0p40', 0.4004, 0.4004), ('T_chi0p55', 0.5496, 0.5496), ('T_chi0p65', 0.65, 0.65), ('V0', 0.7268, 0.7268), ('T_chi0p78', 0.7799, 0.7799), ('T_chi0p795', 0.7949, 0.7949), ('T_chi0p81', 0.8099, 0.8099), ('T_chi0p825', 0.8248, 0.8248), ('GW231123', 0.84, 0.84), ('T_chi0p90', 0.9, 0.9), ('T_chi0p95', 0.955, 0.955)]
+massive-BH templates: [('T_chi0p40', 0.4004), ('T_chi0p55', 0.5496), ('T_chi0p65', 0.65), ('V0', 0.7268), ('T_chi0p78', 0.7799), ('T_chi0p795', 0.7949), ('T_chi0p81', 0.8099), ('T_chi0p825', 0.8248), ('GW231123', 0.84), ('T_chi0p90', 0.9), ('T_chi0p95', 0.955)]
+ET-D         T=10.0 yr | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0.00181
+ET-D         SNR > 5: pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0.00273
+CE           T=10.0 yr | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+CE           SNR > 5: pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+LISA         T= 4.0 yr | pop3 0.0687 | Q3_nodelays 0.442 | Q3_delays 0.29 | HS_nod_SN_high_accr 0.237
+LISA         SNR > 5: pop3 0.15 | Q3_nodelays 1.87 | Q3_delays 1.18 | HS_nod_SN_high_accr 1.1
+Taiji        T= 4.0 yr | pop3 0.0504 | Q3_nodelays 2.07 | Q3_delays 1.49 | HS_nod_SN_high_accr 1.29
+Taiji        SNR > 5: pop3 0.144 | Q3_nodelays 6.37 | Q3_delays 3.22 | HS_nod_SN_high_accr 5.97
+TianQin      T= 2.5 yr | pop3 0 | Q3_nodelays 0.00329 | Q3_delays 0.0299 | HS_nod_SN_high_accr 0.0421
+TianQin      SNR > 5: pop3 0.00898 | Q3_nodelays 0.18 | Q3_delays 0.249 | HS_nod_SN_high_accr 0.144
+DECIGO       T= 4.0 yr | pop3 2.51 | Q3_nodelays 91.5 | Q3_delays 9.59 | HS_nod_SN_high_accr 505
+DECIGO       SNR > 5: pop3 4.69 | Q3_nodelays 131 | Q3_delays 13 | HS_nod_SN_high_accr 827
+aLIGO design T=10.0 yr | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+aLIGO design SNR > 5: pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+A+           T=10.0 yr | pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+A+           SNR > 5: pop3 0 | Q3_nodelays 0 | Q3_delays 0 | HS_nod_SN_high_accr 0
+ET-D         loudest expected SNR (N = 1): stellar BBH None, pop3 1.0954530711199366, Q3_nodelays None, Q3_delays None, HS_nod_SN_high_accr None | check hist/exact at 8: HS_nod_SN_high_accr 0.00182/0.00181
+CE           loudest expected SNR (N = 1): stellar BBH None, pop3 1.0714786100967637, Q3_nodelays None, Q3_delays None, HS_nod_SN_high_accr None | check hist/exact at 8: 
+LISA         loudest expected SNR (N = 1): stellar BBH None, pop3 0.5772397603645492, Q3_nodelays 6.364616716427127, Q3_delays 5.3672639773742565, HS_nod_SN_high_accr 5.13464399833263 | check hist/exact at 8: pop3 0.0686/0.0687, Q3_nodelays 0.442/0.442, Q3_delays 0.291/0.29, HS_nod_SN_high_accr 0.236/0.237
+Taiji        loudest expected SNR (N = 1): stellar BBH None, pop3 0.9534105737352624, Q3_nodelays 10.736450958928302, Q3_delays 9.818691701335725, HS_nod_SN_high_accr 8.714522725206963 | check hist/exact at 8: pop3 0.0515/0.0504, Q3_nodelays 2.07/2.07, Q3_delays 1.49/1.49, HS_nod_SN_high_accr 1.3/1.29
+TianQin      loudest expected SNR (N = 1): stellar BBH None, pop3 0.2213703390701508, Q3_nodelays 3.0332551266123837, Q3_delays 2.8484237151563327, HS_nod_SN_high_accr 2.644842195835662 | check hist/exact at 8: Q3_nodelays 0.00389/0.00329, Q3_delays 0.0293/0.0299, HS_nod_SN_high_accr 0.0421/0.0421
+DECIGO       loudest expected SNR (N = 1): stellar BBH None, pop3 16.578465213680317, Q3_nodelays 159.82206934884397, Q3_delays 47.28470877572554, HS_nod_SN_high_accr 235.70958968816458 | check hist/exact at 8: pop3 2.5/2.51, Q3_nodelays 91.6/91.5, Q3_delays 9.6/9.59, HS_nod_SN_high_accr 505/505
+aLIGO design loudest expected SNR (N = 1): stellar BBH None, pop3 None, Q3_nodelays None, Q3_delays None, HS_nod_SN_high_accr None | check hist/exact at 8: 
+A+           loudest expected SNR (N = 1): stellar BBH None, pop3 None, Q3_nodelays None, Q3_delays None, HS_nod_SN_high_accr None | check hist/exact at 8: 
+histogram counts against the exact threshold counts (statistic gain, 74 entries above 1e-3): largest deviation +18.32% (TianQin, Q3_nodelays, SNR > 8)
+-> ../runs/V0/figs_mbh_oldgrid/population_rates.json (catalogues only)

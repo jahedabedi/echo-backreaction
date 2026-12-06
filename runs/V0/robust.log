@@ -1,0 +1,49 @@
+== A: escape-window shape (k_c from the equal-area prescription) ==
+raised cosine 0.7-1.3 (paper)      peak B 1.209e-04 P/B 1.088 | SNR B: O4 0.0474 CE62 0.656 CE300 6.21 ET1200 6.78 LISA 13.57 | P/B SNR 1.077-1.087 | dip B/P 0.113/0.114 sep B/P 533/529 M node B -2 M, humps early/late 1.00
+raised cosine 0.8-1.2              peak B 1.210e-04 P/B 1.086 | SNR B: O4 0.0488 CE62 0.675 CE300 6.38 ET1200 6.98 LISA 13.96 | P/B SNR 1.078-1.087 | dip B/P 0.110/0.111 sep B/P 546/543 M node B -2 M, humps early/late 1.00
+raised cosine 0.6-1.4              peak B 1.210e-04 P/B 1.090 | SNR B: O4 0.0463 CE62 0.640 CE300 6.06 ET1200 6.62 LISA 13.25 | P/B SNR 1.078-1.087 | dip B/P 0.117/0.118 sep B/P 516/512 M node B -2 M, humps early/late 1.00
+raised cosine 0.5-1.5              peak B 1.213e-04 P/B 1.093 | SNR B: O4 0.0454 CE62 0.628 CE300 5.94 ET1200 6.49 LISA 12.99 | P/B SNR 1.079-1.089 | dip B/P 0.122/0.123 sep B/P 497/492 M node B -2 M, humps early/late 1.00
+top-hat |k|<k_c                    peak B 1.209e-04 P/B 1.085 | SNR B: O4 0.0520 CE62 0.719 CE300 6.78 ET1200 7.43 LISA 14.88 | P/B SNR 1.080-1.090 | dip B/P 0.097/0.097 sep B/P 558/555 M node B -2 M, humps early/late 1.00
+Gaussian (same integral)           peak B 1.305e-04 P/B 1.128 | SNR B: O4 0.0424 CE62 0.587 CE300 5.55 ET1200 6.07 LISA 12.15 | P/B SNR 1.097-1.109 | dip B/P 0.181/0.186 sep B/P 341/332 M node B -2 M, humps early/late 1.00
+Butterworth n=4, zero phase        peak B 1.702e-04 P/B 1.120 | SNR B: O4 0.0582 CE62 0.805 CE300 7.62 ET1200 8.32 LISA 16.67 | P/B SNR 1.100-1.113 | dip B/P 0.238/0.272 sep B/P 325/309 M node B -3 M, humps early/late 1.00
+Butterworth n=4, causal            peak B 1.899e-04 P/B 1.139 | SNR B: O4 0.0582 CE62 0.805 CE300 7.62 ET1200 8.32 LISA 16.67 | P/B SNR 1.100-1.113 | dip B/P 0.162/0.165 sep B/P 398/395 M node B +384 M, humps early/late 1.16
+== B: escape threshold k_c -> f k_c (raised cosine 0.7-1.3) ==
+f = 0.5                            peak B 3.137e-05 P/B 1.043 | SNR B: O4 0.0173 CE62 0.240 CE300 2.27 ET1200 2.48 LISA 4.94 | P/B SNR 1.038-1.043 | dip B/P 0.057/0.057 sep B/P 1063/1059 M node B -2 M, humps early/late 1.00
+f = 0.75                           peak B 6.927e-05 P/B 1.065 | SNR B: O4 0.0313 CE62 0.433 CE300 4.09 ET1200 4.47 LISA 8.94 | P/B SNR 1.057-1.064 | dip B/P 0.085/0.085 sep B/P 709/705 M node B -2 M, humps early/late 1.00
+f = 1.0                            peak B 1.209e-04 P/B 1.088 | SNR B: O4 0.0474 CE62 0.656 CE300 6.21 ET1200 6.78 LISA 13.57 | P/B SNR 1.077-1.087 | dip B/P 0.113/0.114 sep B/P 533/529 M node B -2 M, humps early/late 1.00
+f = 1.5                            peak B 2.630e-04 P/B 1.134 | SNR B: O4 0.0848 CE62 1.172 CE300 11.10 ET1200 12.13 LISA 24.32 | P/B SNR 1.118-1.133 | dip B/P 0.168/0.170 sep B/P 356/352 M node B -2 M, humps early/late 1.00
+f = 2.0                            peak B 4.536e-04 P/B 1.183 | SNR B: O4 0.1279 CE62 1.765 CE300 16.73 ET1200 18.27 LISA 36.70 | P/B SNR 1.161-1.182 | dip B/P 0.222/0.225 sep B/P 268/264 M node B -2 M, humps early/late 1.00
+== C: Boltzmann vs perfect survivor: match (max over t, phase) and distinguishability SNR 1/sqrt(2(1-M)) ==
+raised cosine 0.7-1.3 (paper)      aLIGO O4         67 Msun: match = 0.999717, 1-match = 2.83e-04, distinguishable at SNR ~ 42.1
+raised cosine 0.7-1.3 (paper)      CE               67 Msun: match = 0.999717, 1-match = 2.83e-04, distinguishable at SNR ~ 42.1
+raised cosine 0.7-1.3 (paper)      CE              300 Msun: match = 0.999727, 1-match = 2.73e-04, distinguishable at SNR ~ 42.8
+raised cosine 0.7-1.3 (paper)      ET-D           1200 Msun: match = 0.999735, 1-match = 2.65e-04, distinguishable at SNR ~ 43.4
+raised cosine 0.7-1.3 (paper)      LISA          3e+06 Msun: match = 0.999775, 1-match = 2.25e-04, distinguishable at SNR ~ 47.1
+top-hat |k|<k_c                    aLIGO O4         67 Msun: match = 0.999747, 1-match = 2.53e-04, distinguishable at SNR ~ 44.4
+top-hat |k|<k_c                    CE               67 Msun: match = 0.999746, 1-match = 2.54e-04, distinguishable at SNR ~ 44.4
+top-hat |k|<k_c                    CE              300 Msun: match = 0.999756, 1-match = 2.44e-04, distinguishable at SNR ~ 45.2
+top-hat |k|<k_c                    ET-D           1200 Msun: match = 0.999762, 1-match = 2.38e-04, distinguishable at SNR ~ 45.9
+top-hat |k|<k_c                    LISA          3e+06 Msun: match = 0.999798, 1-match = 2.02e-04, distinguishable at SNR ~ 49.7
+Butterworth n=4, causal            aLIGO O4         67 Msun: match = 0.998960, 1-match = 1.04e-03, distinguishable at SNR ~ 21.9
+Butterworth n=4, causal            CE               67 Msun: match = 0.998972, 1-match = 1.03e-03, distinguishable at SNR ~ 22.1
+Butterworth n=4, causal            CE              300 Msun: match = 0.998999, 1-match = 1.00e-03, distinguishable at SNR ~ 22.3
+Butterworth n=4, causal            ET-D           1200 Msun: match = 0.999032, 1-match = 9.68e-04, distinguishable at SNR ~ 22.7
+Butterworth n=4, causal            LISA          3e+06 Msun: match = 0.999180, 1-match = 8.20e-04, distinguishable at SNR ~ 24.7
+first reflection (no filter)       aLIGO O4         67 Msun: match = 0.8306, distinguishable at SNR ~ 1.7
+first reflection (no filter)       LISA          3e+06 Msun: match = 0.8293, distinguishable at SNR ~ 1.7
+== D: fixed source-frame remnant, Planck18: SNR(z) and the SNR=8 horizon (Boltzmann; perfect in brackets) ==
+CE      M_src=300     : SNR at z=0.1: 6.1 [6.62], z=1.0: 0.911 [0.988]; horizon z = 0.0752 [0.0819], D_L = 351.7 [385] Mpc
+CE      M_src=600     : SNR at z=0.1: 14.3 [15.5], z=1.0: 0.997 [1.08]; horizon z = 0.181 [0.197], D_L = 905.9 [992.8] Mpc
+ET-D    M_src=1200    : SNR at z=0.1: 6.77 [7.34], z=1.0: 0.619 [0.671]; horizon z = 0.0836 [0.0911], D_L = 393.2 [430.9] Mpc
+LISA    M_src=3e+06   : SNR at z=0.1: 94.6 [102], z=1.0: 7.46 [8.03]; horizon z = 0.959 [1], D_L = 6452 [6810] Mpc
+LISA    M_src=1e+07   : SNR at z=0.1: 43.9 [47.2], z=1.0: 2.31 [2.49]; horizon z = 0.392 [0.414], D_L = 2185 [2333] Mpc
+Taiji   M_src=3e+06   : SNR at z=0.1: 163 [176], z=1.0: 6.29 [6.78]; horizon z = 0.893 [0.925], D_L = 5909 [6171] Mpc
+DECIGO  M_src=100000  : SNR at z=0.1: 955 [1.03e+03], z=1.0: 56.1 [60.6]; horizon z = 3.54 [3.71], D_L = 3.17e+04 [3.355e+04] Mpc
+wall log with M_src vs M_det at z=1, M_src=62: L* = 418.14 vs 421.38 M; first-echo delay 899.2 vs 906.0 M
+wall log with M_src vs M_det at z=1, M_src=3e+06: L* = 468.57 vs 471.82 M; first-echo delay 1005.2 vs 1012.0 M
+== E: bookkeeping and first law ==
+L* (hole before absorption = M_f) = 418.513 M;  (= M_f - E_in, i.e. M_f after absorption) = 418.554 M
+eps_E=0.0001: (kappa/8pi) dA = 5.2339e-07,  dM - Omega_H dJ = 5.2340e-07 (ratio 0.99999), dA/A = 1.445e-06 > 0: True
+eps_E=0.01: (kappa/8pi) dA = 5.2313e-05,  dM - Omega_H dJ = 5.2340e-05 (ratio 0.99950), dA/A = 1.444e-04 > 0: True
+eps_E=1: (kappa/8pi) dA = 4.9698e-03,  dM - Omega_H dJ = 5.2340e-03 (ratio 0.94953), dA/A = 1.372e-02 > 0: True
+figure -> ../runs/V0/figs/fig4_robustness.png

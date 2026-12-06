@@ -1,0 +1,51 @@
+remnant: M_f = 60.565 Msun, chi_f = 0.6891;  Kerr M*w220 = 0.52781-0.08120i;  fit M*w = 0.53355-0.07769i (30-120 M)
+window: ramp -4.0 M .. +4.0 M (centre +0.0 M), data end 535.8 M;  E_RD = 1.149 Msun = 1.90% of M_f;  E_H/E_RD (equal-Phi injection) = 0.0218
+leak scan  E_leak/E_H: {'-1': '1.12e-03', '-2': '1.31e-04', '-5': '1.22e-07', '-10': '5.31e-13', '-20': '6.21e-24', 'naive-5': '3.39e-06'}
+Delta t_echo = 871.1 M = 0.2599 s;  max loop gain: see pipeline log
+echo peaks (eps_E=1)  fraction of merger peak: ['4.27%', '0.71%', '0.23%', '0.11%']  times [s]: ['0.265', '0.525', '0.785', '1.045']  strain: ['7.95e-23', '1.32e-23', '4.35e-24', '2.00e-24']
+echo SNR M_f=  30: {'aLIGO': '0.707 (1.4% of IMR)', 'Einstein': '7.37 (1.5% of IMR)', 'Cosmic': '11.9 (0.9% of IMR)'}
+echo SNR M_f=  62: {'aLIGO': '2.33 (2.3% of IMR)', 'Einstein': '26.3 (2.5% of IMR)', 'Cosmic': '47.7 (1.3% of IMR)'}
+echo SNR M_f= 130: {'aLIGO': '6.78 (3.7% of IMR)', 'Einstein': '70.7 (3.1% of IMR)', 'Cosmic': '160 (2.0% of IMR)'}
+echo SNR M_f= 300: {'aLIGO': '19.3 (6.1% of IMR)', 'Einstein': '166 (3.4% of IMR)', 'Cosmic': '555 (3.6% of IMR)'}
+echo SNR M_f= 800: {'aLIGO': '21.4 (8.5% of IMR)', 'Einstein': '415 (4.2% of IMR)', 'Cosmic': '1.97e+03 (6.8% of IMR)'}
+SNR-8 reach at 62 Msun [Mpc]: {'aLIGO': '119', 'Einstein': '1349', 'Cosmic': '2444'}
+LISA @3 Gpc echo SNR: {300000.0: '20', 1000000.0: '249', 3000000.0: '1439', 10000000.0: '1490'}
+backreaction: L* = 425.7 M, k_c = 0.00738/M, f_c = 3.85 Hz  (L* at 1e6 Msun = 471.8 M)
+survivor SNR M_f=  62: {'aLIGO O4': '0.0296', 'aLIGO design': '0.026', 'A+': '0.0536', 'Adv. Virgo': '0.014', 'KAGRA': '0.016', 'ET-D': '0.211', 'CE': '0.409'}
+survivor SNR M_f= 130: {'aLIGO O4': '0.0719', 'aLIGO design': '0.0723', 'A+': '0.131', 'Adv. Virgo': '0.0361', 'KAGRA': '0.0505', 'ET-D': '0.521', 'CE': '1.29'}
+survivor SNR M_f= 300: {'aLIGO O4': '0.158', 'aLIGO design': '0.173', 'A+': '0.269', 'Adv. Virgo': '0.0795', 'KAGRA': '0.0692', 'ET-D': '1', 'CE': '4.31'}
+survivor SNR M_f= 800: {'aLIGO O4': '0.0158', 'aLIGO design': '0.128', 'A+': '0.214', 'Adv. Virgo': '0.0137', 'KAGRA': '0.0134', 'ET-D': '2.8', 'CE': '12.3'}
+survivor SNR M_f=2000: {'aLIGO O4': '0', 'aLIGO design': '0', 'A+': '0', 'Adv. Virgo': '0', 'KAGRA': '0', 'ET-D': '7.45', 'CE': '1.68'}
+survivor SNR space @3 Gpc: {'LISA': ['1.87', '9.2', '4.45', '2.96'], 'TianQin': ['2.11', '3.87', '2.16'], 'DECIGO': ['5.87', '30.1', '94.7', '62.8', '33.9']}
+
+---- extra diagnostics (recomputed from the stored outputs) ----
+time-domain run (injection 5 M inside light ring): max|Phi| at r*=+150: 4.85e-06;  max|Phi| at r*=-100: 0.083
+zero of T: |T(k=+1.3e-08)| = 3.10e-10
+phase jump of T across k=0 (k=-0.001 -> +0.001): 3.14 rad
+|T| ~ |k|^p:  p(k>0) = 1.14,  p(k<0) = 0.86
+greybody factor near threshold: Gamma = g1*k + g2*k^2 with g1 = 0.168 M, g2 = 4.35 M^2 (fit |k|<=0.012);  Gamma/k at k=+0.004, +0.02: 0.181, 0.279
+f_out/f_in at k=+1.3e-08: 1.0000;  at k=+-0.02: 1.066, 0.941
+E_H/E_RD (equal-Phi) check: 0.0228 (= 1/scaleE^2 = 0.0228);  total echo energy / E_in = 0.0067
+echo 2: energy fraction below / above m*Omega_H = 1.3% / 98.7%
+echo 3: energy fraction below / above m*Omega_H = 4.8% / 95.2%
+echo 4: energy fraction below / above m*Omega_H = 9.7% / 90.3%
+echo 1: envelope dip depth = 0.00 (single hump)
+echo 2: envelope dip depth = 0.00 (single hump)
+echo 3: envelope dip depth = 0.01, hump separation 46 M
+echo 4: envelope dip depth = 0.15, hump separation 64 M
+echo 3 instantaneous frequency: M(w_inst - m*OmH) = +0.059 at the dip, +0.036 and +0.051 at the two humps
+echo-3 dip depth: reference 0.01 | notch removed (|T| smoothed over |k|<0.06, phase kept) 0.43 | phases of T and R_BH flattened (|.| kept) 0.00 | both 0.00
+mean frequency of the ingoing packet: M*omega_bar = 0.4855;  spectral J/E = 3.5559 (m/omega_bar = 4.1198); (dE - Omega_H dJ)/dE = 0.2897   [flux weights of the hole of this run]
+equal-psi4 eps_E (gross) = 0.022807
+eps_E=1: dM=1.813e-02 M, chi'=0.7269, dr+=-7.41e-03 M, dA/A=1.38e-02, r_eq-r+=1.40e-02 M, r*(r_eq)=-9.96 M, L*=425.6 M, L_proper=0.339 M, k_c=0.00738/M, m*Omega_H: 0.39952 -> 0.42330/M (shift 3.22 k_c)
+eps_E=0.0228: dM=4.135e-04 M, chi'=0.6900, dr+=-1.44e-04 M, dA/A=3.30e-04, r_eq-r+=3.37e-04 M, r*(r_eq)=-18.83 M, L*=416.7 M, L_proper=0.053 M, k_c=0.00754/M, m*Omega_H: 0.39952 -> 0.40007/M (shift 0.07 k_c)
+eps_E=0.001: dM=1.813e-05 M, chi'=0.6891, dr+=-6.27e-06 M, dA/A=1.45e-05, r_eq-r+=1.48e-05 M, r*(r_eq)=-26.27 M, L*=409.3 M, L_proper=0.011 M, k_c=0.00768/M, m*Omega_H: 0.39952 -> 0.39954/M (shift 0.00 k_c)
+survivor spectral lobes at k = -0.77 k_c and +0.80 k_c  (beat period 2pi/dk = 0.162 s)
+survivor: |h|>10% of peak from t = 0.00 to 0.64 s; envelope peak at 0.340 s
+echo/IMR SNR ratio over all detectors and masses (ratio>0.1%): 0.16% .. 11.0%;  ground-only min/max: 0.38% .. 11.0%
+survivor SNR>=8 mass windows (eps_E=1): {'ET-D': [], 'CE': ['5e+02', '8e+02', '1e+03'], 'LISA': ['3e+06'], 'TianQin': [], 'DECIGO': ['3e+04', '1e+05', '3e+05', '1e+06']}
+phi_0 sensitivity of the peak of echoes 1-4 (relative change vs phi_0=0): {'phi0=1.57': ['+0.00%', '+0.03%', '+0.07%', '+0.15%'], 'phi0=3.14': ['-0.00%', '-0.01%', '-0.05%', '-0.12%']}
+Boltzmann first echo / E_in(gross) = 0.00622; net/gross = 0.9558
+Boltzmann first echo peak / merger peak = 0.04269
+escaping energy / first echo = 4.025e-05
+survivor/train SNR ratio (train SNR>0.1): 0.0008 .. 0.0117

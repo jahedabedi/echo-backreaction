@@ -1,0 +1,1664 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{127}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Cardoso}\ \emph
+  {et~al.}(2016{\natexlab{a}})\citenamefont {Cardoso}, \citenamefont
+  {Franzin},\ and\ \citenamefont {Pani}}]{Cardoso2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Cardoso}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Franzin}},\
+  and\ \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\ }\bibfield
+  {title} {\bibinfo {title} {{Is the gravitational-wave ringdown a probe of the
+  event horizon?}},\ }\href {https://doi.org/10.1103/PhysRevLett.116.171101}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf
+  {\bibinfo {volume} {116}},\ \bibinfo {pages} {171101} (\bibinfo {year}
+  {2016}{\natexlab{a}})},\ \Eprint {https://arxiv.org/abs/1602.07309}
+  {arXiv:1602.07309 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cardoso}\ \emph
+  {et~al.}(2016{\natexlab{b}})\citenamefont {Cardoso}, \citenamefont {Hopper},
+  \citenamefont {Macedo}, \citenamefont {Palenzuela},\ and\ \citenamefont
+  {Pani}}]{Cardoso2016b}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Cardoso}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Hopper}},
+  \bibinfo {author} {\bibfnamefont {C.~F.~B.}\ \bibnamefont {Macedo}}, \bibinfo
+  {author} {\bibfnamefont {C.}~\bibnamefont {Palenzuela}},\ and\ \bibinfo
+  {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Gravitational-wave signatures of exotic compact objects
+  and of quantum corrections at the horizon scale}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.94.084031} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {94}},\ \bibinfo
+  {pages} {084031} (\bibinfo {year} {2016}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/1608.08637} {arXiv:1608.08637 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ \emph
+  {et~al.}(2017{\natexlab{a}})\citenamefont {Abedi}, \citenamefont {Dykaar},\
+  and\ \citenamefont {Afshordi}}]{Abedi2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Dykaar}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield
+  {title} {\bibinfo {title} {{Echoes from the Abyss: Tentative evidence for
+  Planck-scale structure at black hole horizons}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.96.082004} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {96}},\ \bibinfo
+  {pages} {082004} (\bibinfo {year} {2017}{\natexlab{a}})},\ \Eprint
+  {https://arxiv.org/abs/1612.00266} {arXiv:1612.00266 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Hayden}\ and\ \citenamefont
+  {Preskill}(2007)}]{HaydenPreskill2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Hayden}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Preskill}},\ }\bibfield  {title} {\bibinfo {title} {{Black holes as mirrors:
+  Quantum information in random subsystems}},\ }\href
+  {https://doi.org/10.1088/1126-6708/2007/09/120} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume}
+  {2007}}\bibfield  {number} {\bibinfo  {number} { (09)},\ \bibinfo {pages}
+  {120}},\ }\Eprint {https://arxiv.org/abs/0708.4025} {arXiv:0708.4025
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Saraswat}\ and\ \citenamefont
+  {Afshordi}(2020)}]{Saraswat2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Saraswat}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\bibfield  {title} {\bibinfo {title} {{Quantum Nature of Black
+  Holes: Fast Scrambling versus Echoes}},\ }\href
+  {https://doi.org/10.1007/JHEP04(2020)136} {\bibfield  {journal} {\bibinfo
+  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume}
+  {2020}}\bibfield  {number} {\bibinfo  {number} { (04)},\ \bibinfo {pages}
+  {136}},\ }\Eprint {https://arxiv.org/abs/1906.02653} {arXiv:1906.02653
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Oshita}\ and\ \citenamefont
+  {Afshordi}(2023)}]{OshitaAfshordi2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Oshita}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\bibfield  {title} {\bibinfo {title} {{From entropy to echoes:
+  Counting the quasi-normal modes and the quantum limit of silence}},\ }\href
+  {https://doi.org/10.1016/j.physletb.2023.137901} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Lett. B}\ }\textbf {\bibinfo {volume} {841}},\
+  \bibinfo {pages} {137901} (\bibinfo {year} {2023})},\ \Eprint
+  {https://arxiv.org/abs/2302.08964} {arXiv:2302.08964 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Cardoso}\ and\ \citenamefont
+  {Pani}(2019)}]{CardosoPani2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Cardoso}}\ and\ \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\
+  }\bibfield  {title} {\bibinfo {title} {{Testing the nature of dark compact
+  objects: a status report}},\ }\href
+  {https://doi.org/10.1007/s41114-019-0020-4} {\bibfield  {journal} {\bibinfo
+  {journal} {Living Rev. Relativ.}\ }\textbf {\bibinfo {volume} {22}},\
+  \bibinfo {pages} {4} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1904.05363} {arXiv:1904.05363 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ and\ \citenamefont
+  {Afshordi}(2020)}]{AbediStatus2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\bibfield  {title} {\bibinfo {title} {{Echoes from the Abyss:
+  A Status Update}},\ }\href@noop {} {\  (\bibinfo {year} {2020})},\ \Eprint
+  {https://arxiv.org/abs/2001.00821} {arXiv:2001.00821 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ \emph {et~al.}(2020)\citenamefont {Abedi},
+  \citenamefont {Afshordi}, \citenamefont {Oshita},\ and\ \citenamefont
+  {Wang}}]{AbediUniverse2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Oshita}},\ and\ \bibinfo
+  {author} {\bibfnamefont {Q.}~\bibnamefont {Wang}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Quantum Black Holes in the Sky}},\ }\href
+  {https://doi.org/10.3390/universe6030043} {\bibfield  {journal} {\bibinfo
+  {journal} {Universe}\ }\textbf {\bibinfo {volume} {6}},\ \bibinfo {pages}
+  {43} (\bibinfo {year} {2020})},\ \Eprint {https://arxiv.org/abs/2001.09553}
+  {arXiv:2001.09553 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Berti}\ \emph {et~al.}(2026)\citenamefont {Berti}
+  \emph {et~al.}}]{BertiReview2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Berti}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{Black hole
+  spectroscopy: from theory to experiment}},\ }\href
+  {https://doi.org/10.1088/1361-6382/ae59e2} {\bibfield  {journal} {\bibinfo
+  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume} {43}},\
+  \bibinfo {pages} {123001} (\bibinfo {year} {2026})},\ \Eprint
+  {https://arxiv.org/abs/2505.23895} {arXiv:2505.23895 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Holdom}\ and\ \citenamefont
+  {Ren}(2017)}]{HoldomRen2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Holdom}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Ren}},\
+  }\bibfield  {title} {\bibinfo {title} {{Not quite a black hole}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.95.084034} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {95}},\ \bibinfo
+  {pages} {084034} (\bibinfo {year} {2017})},\ \Eprint
+  {https://arxiv.org/abs/1612.04889} {arXiv:1612.04889 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Conklin}\ \emph {et~al.}(2018)\citenamefont
+  {Conklin}, \citenamefont {Holdom},\ and\ \citenamefont
+  {Ren}}]{ConklinHoldomRen2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~S.}\ \bibnamefont
+  {Conklin}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Holdom}},\
+  and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Ren}},\ }\bibfield
+  {title} {\bibinfo {title} {{Gravitational wave echoes through new windows}},\
+  }\href {https://doi.org/10.1103/PhysRevD.98.044021} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {98}},\
+  \bibinfo {pages} {044021} (\bibinfo {year} {2018})},\ \Eprint
+  {https://arxiv.org/abs/1712.06517} {arXiv:1712.06517 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Ren}(2019)}]{Ren2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Ren}},\ }\bibfield  {title} {\bibinfo {title} {{Anatomy of a thermal black
+  hole mimicker}},\ }\href {https://doi.org/10.1103/PhysRevD.100.124012}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {100}},\ \bibinfo {pages} {124012} (\bibinfo {year} {2019})},\
+  \Eprint {https://arxiv.org/abs/1905.09973} {arXiv:1905.09973 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2023)}]{AbediAction2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\bibfield  {title} {\bibinfo {title} {{Firewall black holes and
+  echoes from an action principle}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.107.064004} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {107}},\ \bibinfo
+  {pages} {064004} (\bibinfo {year} {2023})},\ \Eprint
+  {https://arxiv.org/abs/2209.07363} {arXiv:2209.07363 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Cardoso}\ \emph {et~al.}(2019)\citenamefont
+  {Cardoso}, \citenamefont {Foit},\ and\ \citenamefont
+  {Kleban}}]{CardosoFoitKleban2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Cardoso}}, \bibinfo {author} {\bibfnamefont {V.~F.}\ \bibnamefont {Foit}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Kleban}},\
+  }\bibfield  {title} {\bibinfo {title} {{Gravitational wave echoes from black
+  hole area quantization}},\ }\href
+  {https://doi.org/10.1088/1475-7516/2019/08/006} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Cosmol. Astropart. Phys.}\ }\textbf {\bibinfo
+  {volume} {2019}}\bibfield  {number} {\bibinfo  {number} { (08)},\ \bibinfo
+  {pages} {006}},\ }\Eprint {https://arxiv.org/abs/1902.10164}
+  {arXiv:1902.10164 [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Agullo}\ \emph {et~al.}(2021)\citenamefont {Agullo},
+  \citenamefont {Cardoso}, \citenamefont {Rio}, \citenamefont {Maggiore},\ and\
+  \citenamefont {Pullin}}]{Agullo2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
+  {Agullo}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Cardoso}},
+  \bibinfo {author} {\bibfnamefont {A.~D.}\ \bibnamefont {Rio}}, \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Maggiore}},\ and\ \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Pullin}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Potential Gravitational Wave Signatures of Quantum
+  Gravity}},\ }\href {https://doi.org/10.1103/PhysRevLett.126.041302}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf
+  {\bibinfo {volume} {126}},\ \bibinfo {pages} {041302} (\bibinfo {year}
+  {2021})},\ \Eprint {https://arxiv.org/abs/2007.13761} {arXiv:2007.13761
+  [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Deppe}\ \emph {et~al.}(2025)\citenamefont {Deppe},
+  \citenamefont {Heisenberg}, \citenamefont {Inchausp{\'e}}, \citenamefont
+  {Kidder}, \citenamefont {Maibach}, \citenamefont {Ma}, \citenamefont {Moxon},
+  \citenamefont {Nelli}, \citenamefont {Throwe},\ and\ \citenamefont
+  {Vu}}]{Deppe2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Deppe}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Heisenberg}},
+  \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Inchausp{\'e}}}, \bibinfo
+  {author} {\bibfnamefont {L.~E.}\ \bibnamefont {Kidder}}, \bibinfo {author}
+  {\bibfnamefont {D.}~\bibnamefont {Maibach}}, \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Ma}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Moxon}}, \bibinfo {author} {\bibfnamefont {K.~C.}\ \bibnamefont {Nelli}},
+  \bibinfo {author} {\bibfnamefont {W.}~\bibnamefont {Throwe}},\ and\ \bibinfo
+  {author} {\bibfnamefont {N.~L.}\ \bibnamefont {Vu}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Echoes from beyond: Detecting gravitational-wave quantum
+  imprints with LISA}},\ }\href {https://doi.org/10.1103/k7jh-rhgw} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {111}},\ \bibinfo {pages} {124035} (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2411.05645} {arXiv:2411.05645 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Lai}\ \emph {et~al.}(2026)\citenamefont {Lai},
+  \citenamefont {Lan}, \citenamefont {Liu}, \citenamefont {Wang},\ and\
+  \citenamefont {Piao}}]{Lai2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Lai}}, \bibinfo {author} {\bibfnamefont {Q.-Y.}\ \bibnamefont {Lan}},
+  \bibinfo {author} {\bibfnamefont {H.-Y.}\ \bibnamefont {Liu}}, \bibinfo
+  {author} {\bibfnamefont {Y.-T.}\ \bibnamefont {Wang}},\ and\ \bibinfo
+  {author} {\bibfnamefont {Y.-S.}\ \bibnamefont {Piao}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Is GW190521 a gravitational wave echo of wormhole remnant
+  from another universe?}},\ }\href
+  {https://doi.org/10.1088/1475-7516/2026/03/008} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Cosmol. Astropart. Phys.}\ }\textbf {\bibinfo
+  {volume} {2026}}\bibfield  {number} {\bibinfo  {number} { (03)},\ \bibinfo
+  {pages} {008}},\ }\Eprint {https://arxiv.org/abs/2509.07831}
+  {arXiv:2509.07831 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2026{\natexlab{a}})}]{AbediThroat2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\bibfield  {title} {\bibinfo {title} {{Gravitational-Wave Echoes
+  and Greybody Cutoff from Logarithmic Throats at a Marginal-Trapping
+  Threshold}},\ }\href@noop {} {\  (\bibinfo {year} {2026}{\natexlab{a}})},\
+  \Eprint {https://arxiv.org/abs/2610.40631} {arXiv:2610.40631 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mark}\ \emph {et~al.}(2017)\citenamefont {Mark},
+  \citenamefont {Zimmerman}, \citenamefont {Du},\ and\ \citenamefont
+  {Chen}}]{Mark2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Mark}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Zimmerman}},
+  \bibinfo {author} {\bibfnamefont {S.~M.}\ \bibnamefont {Du}},\ and\ \bibinfo
+  {author} {\bibfnamefont {Y.}~\bibnamefont {Chen}},\ }\bibfield  {title}
+  {\bibinfo {title} {{A recipe for echoes from exotic compact objects}},\
+  }\href {https://doi.org/10.1103/PhysRevD.96.084002} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {96}},\
+  \bibinfo {pages} {084002} (\bibinfo {year} {2017})},\ \Eprint
+  {https://arxiv.org/abs/1706.06155} {arXiv:1706.06155 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Nakano}\ \emph {et~al.}(2017)\citenamefont {Nakano},
+  \citenamefont {Sago}, \citenamefont {Tagoshi},\ and\ \citenamefont
+  {Tanaka}}]{Nakano2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Nakano}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Sago}},
+  \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Tagoshi}},\ and\ \bibinfo
+  {author} {\bibfnamefont {T.}~\bibnamefont {Tanaka}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Black hole ringdown echoes and howls}},\ }\href
+  {https://doi.org/10.1093/ptep/ptx093} {\bibfield  {journal} {\bibinfo
+  {journal} {Prog. Theor. Exp. Phys.}\ }\textbf {\bibinfo {volume} {2017}},\
+  \bibinfo {pages} {071E01} (\bibinfo {year} {2017})},\ \Eprint
+  {https://arxiv.org/abs/1704.07175} {arXiv:1704.07175 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Wang}\ and\ \citenamefont
+  {Afshordi}(2018)}]{WangAfshordi2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Wang}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\bibfield  {title} {\bibinfo {title} {{Black hole echology:
+  The observer{\textquoteright}s manual}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.97.124044} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {97}},\ \bibinfo
+  {pages} {124044} (\bibinfo {year} {2018})},\ \Eprint
+  {https://arxiv.org/abs/1803.02845} {arXiv:1803.02845 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Testa}\ and\ \citenamefont
+  {Pani}(2018)}]{TestaPani2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Testa}}\ and\ \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\
+  }\bibfield  {title} {\bibinfo {title} {{Analytical template for
+  gravitational-wave echoes: signal characterization and prospects of detection
+  with current and future interferometers}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.98.044018} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {98}},\ \bibinfo
+  {pages} {044018} (\bibinfo {year} {2018})},\ \Eprint
+  {https://arxiv.org/abs/1806.04253} {arXiv:1806.04253 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Maggio}\ \emph
+  {et~al.}(2019{\natexlab{a}})\citenamefont {Maggio}, \citenamefont {Testa},
+  \citenamefont {Bhagwat},\ and\ \citenamefont {Pani}}]{MaggioTesta2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Maggio}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Testa}},
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Bhagwat}},\ and\ \bibinfo
+  {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Analytical model for gravitational-wave echoes from
+  spinning remnants}},\ }\href {https://doi.org/10.1103/PhysRevD.100.064056}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {100}},\ \bibinfo {pages} {064056} (\bibinfo {year}
+  {2019}{\natexlab{a}})},\ \Eprint {https://arxiv.org/abs/1907.03091}
+  {arXiv:1907.03091 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Xin}\ \emph {et~al.}(2021)\citenamefont {Xin},
+  \citenamefont {Chen}, \citenamefont {Lo}, \citenamefont {Sun}, \citenamefont
+  {Han}, \citenamefont {Zhong}, \citenamefont {Srivastava}, \citenamefont {Ma},
+  \citenamefont {Wang},\ and\ \citenamefont {Chen}}]{Xin2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Xin}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Chen}}, \bibinfo
+  {author} {\bibfnamefont {R.~K.~L.}\ \bibnamefont {Lo}}, \bibinfo {author}
+  {\bibfnamefont {L.}~\bibnamefont {Sun}}, \bibinfo {author} {\bibfnamefont
+  {W.-B.}\ \bibnamefont {Han}}, \bibinfo {author} {\bibfnamefont
+  {X.}~\bibnamefont {Zhong}}, \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Srivastava}}, \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Ma}}, \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Wang}},\ and\ \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Chen}},\
+  }\bibfield  {title} {\bibinfo {title} {{Gravitational-wave echoes from
+  spinning exotic compact objects: Numerical waveforms from the Teukolsky
+  equation}},\ }\href {https://doi.org/10.1103/PhysRevD.104.104005} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {104}},\ \bibinfo {pages} {104005} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2105.12313} {arXiv:2105.12313 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Longo~Micchi}\ \emph {et~al.}(2021)\citenamefont
+  {Longo~Micchi}, \citenamefont {Afshordi},\ and\ \citenamefont
+  {Chirenti}}]{LongoMicchi2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~F.}\ \bibnamefont
+  {Longo~Micchi}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Chirenti}},\ }\bibfield  {title} {\bibinfo {title} {{How loud are echoes
+  from exotic compact objects?}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.103.044028} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {103}},\ \bibinfo
+  {pages} {044028} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2010.14578} {arXiv:2010.14578 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Rosato}\ \emph {et~al.}(2025)\citenamefont {Rosato},
+  \citenamefont {Biswas}, \citenamefont {Chakraborty},\ and\ \citenamefont
+  {Pani}}]{Rosato2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~F.}\ \bibnamefont
+  {Rosato}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Biswas}},
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Chakraborty}},\ and\
+  \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\ }\bibfield
+  {title} {\bibinfo {title} {{Greybody factors, reflectionless scattering
+  modes, and echoes of ultracompact horizonless objects}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.111.084051} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {111}},\ \bibinfo
+  {pages} {084051} (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2501.16433} {arXiv:2501.16433 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Rosato}\ \emph {et~al.}(2026)\citenamefont {Rosato},
+  \citenamefont {Biswas}, \citenamefont {Chakraborty},\ and\ \citenamefont
+  {Pani}}]{Rosato2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~F.}\ \bibnamefont
+  {Rosato}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Biswas}},
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Chakraborty}},\ and\
+  \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\ }\bibfield
+  {title} {\bibinfo {title} {{Excitation factors for horizonless compact
+  objects: Long-lived modes, echoes, and greybody factors}},\ }\href
+  {https://doi.org/10.1103/v7pv-y3qy} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {113}},\ \bibinfo
+  {pages} {084002} (\bibinfo {year} {2026})},\ \Eprint
+  {https://arxiv.org/abs/2511.08692} {arXiv:2511.08692 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Zhang}\ and\ \citenamefont
+  {Ren}(2026)}]{ZhangRen2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {X.-L.}\ \bibnamefont
+  {Zhang}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Ren}},\
+  }\bibfield  {title} {\bibinfo {title} {{Causal Green function decomposition
+  for quantum black hole seismology}},\ }\href@noop {} {\  (\bibinfo {year}
+  {2026})},\ \Eprint {https://arxiv.org/abs/2607.26010} {arXiv:2607.26010
+  [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Maggio}\ \emph
+  {et~al.}(2019{\natexlab{b}})\citenamefont {Maggio}, \citenamefont {Cardoso},
+  \citenamefont {Dolan},\ and\ \citenamefont {Pani}}]{Maggio2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Maggio}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Cardoso}},
+  \bibinfo {author} {\bibfnamefont {S.~R.}\ \bibnamefont {Dolan}},\ and\
+  \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\ }\bibfield
+  {title} {\bibinfo {title} {{Ergoregion instability of exotic compact objects:
+  electromagnetic and gravitational perturbations and the role of
+  absorption}},\ }\href {https://doi.org/10.1103/PhysRevD.99.064007} {\bibfield
+   {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {99}},\ \bibinfo {pages} {064007} (\bibinfo {year} {2019}{\natexlab{b}})},\
+  \Eprint {https://arxiv.org/abs/1807.08840} {arXiv:1807.08840 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Barausse}\ \emph {et~al.}(2018)\citenamefont
+  {Barausse}, \citenamefont {Brito}, \citenamefont {Cardoso}, \citenamefont
+  {Dvorkin},\ and\ \citenamefont {Pani}}]{Barausse2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Barausse}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Brito}},
+  \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Cardoso}}, \bibinfo
+  {author} {\bibfnamefont {I.}~\bibnamefont {Dvorkin}},\ and\ \bibinfo {author}
+  {\bibfnamefont {P.}~\bibnamefont {Pani}},\ }\bibfield  {title} {\bibinfo
+  {title} {{The stochastic gravitational-wave background in the absence of
+  horizons}},\ }\href {https://doi.org/10.1088/1361-6382/aae1de} {\bibfield
+  {journal} {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo
+  {volume} {35}},\ \bibinfo {pages} {20LT01} (\bibinfo {year} {2018})},\
+  \Eprint {https://arxiv.org/abs/1805.08229} {arXiv:1805.08229 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Oshita}\ \emph
+  {et~al.}(2020{\natexlab{a}})\citenamefont {Oshita}, \citenamefont {Wang},\
+  and\ \citenamefont {Afshordi}}]{Oshita2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Oshita}}, \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont {Wang}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield
+  {title} {\bibinfo {title} {{On Reflectivity of Quantum Black Hole
+  Horizons}},\ }\href {https://doi.org/10.1088/1475-7516/2020/04/016}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. Cosmol. Astropart. Phys.}\
+  }\textbf {\bibinfo {volume} {2020}}\bibfield  {number} {\bibinfo  {number} {
+  (04)},\ \bibinfo {pages} {016}},\ }\Eprint {https://arxiv.org/abs/1905.00464}
+  {arXiv:1905.00464 [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wang}\ \emph {et~al.}(2020)\citenamefont {Wang},
+  \citenamefont {Oshita},\ and\ \citenamefont
+  {Afshordi}}]{WangOshitaAfshordi2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Wang}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Oshita}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield
+  {title} {\bibinfo {title} {{Echoes from Quantum Black Holes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.101.024031} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {101}},\ \bibinfo
+  {pages} {024031} (\bibinfo {year} {2020})},\ \Eprint
+  {https://arxiv.org/abs/1905.00446} {arXiv:1905.00446 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ \emph {et~al.}(2023)\citenamefont {Abedi},
+  \citenamefont {Longo~Micchi},\ and\ \citenamefont
+  {Afshordi}}]{AbediGW190521}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}, \bibinfo {author} {\bibfnamefont {L.~F.}\ \bibnamefont
+  {Longo~Micchi}},\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\bibfield  {title} {\bibinfo {title} {{GW190521: Search for
+  echoes due to stimulated Hawking radiation from black holes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.108.044047} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {108}},\ \bibinfo
+  {pages} {044047} (\bibinfo {year} {2023})},\ \Eprint
+  {https://arxiv.org/abs/2201.00047} {arXiv:2201.00047 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2025)}]{Abedi2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\bibfield  {title} {\bibinfo {title} {{Search for echoes on the
+  edge of quantum black holes}},\ }\href
+  {https://doi.org/10.1088/1361-6382/ae008c} {\bibfield  {journal} {\bibinfo
+  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume} {42}},\
+  \bibinfo {pages} {205004} (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2301.00025} {arXiv:2301.00025 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Oshita}\ \emph
+  {et~al.}(2020{\natexlab{b}})\citenamefont {Oshita}, \citenamefont {Tsuna},\
+  and\ \citenamefont {Afshordi}}]{OshitaTsunaAfshordi2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Oshita}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Tsuna}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield
+  {title} {\bibinfo {title} {{Quantum Black Hole Seismology I: Echoes,
+  Ergospheres, and Spectra}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.102.024045} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {102}},\ \bibinfo
+  {pages} {024045} (\bibinfo {year} {2020}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/2001.11642} {arXiv:2001.11642 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Srivastava}\ and\ \citenamefont
+  {Chen}(2021)}]{SrivastavaChen2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Srivastava}}\ and\ \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Chen}},\ }\bibfield  {title} {\bibinfo {title} {{Gravitational radiation
+  close to a black hole horizon: Waveform regularization and the out-going
+  echo}},\ }\href {https://doi.org/10.1103/PhysRevD.104.104006} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {104}},\ \bibinfo {pages} {104006} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2108.01329} {arXiv:2108.01329 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Seoane}(2025)}]{AmaroSeoane2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~A.}\ \bibnamefont
+  {Seoane}},\ }\bibfield  {title} {\bibinfo {title} {{Listening to black
+  mirrors with gravitational radiation}},\ }\href@noop {} {\  (\bibinfo {year}
+  {2025})},\ \Eprint {https://arxiv.org/abs/2508.13272} {arXiv:2508.13272
+  [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ma}\ \emph {et~al.}(2022)\citenamefont {Ma},
+  \citenamefont {Wang}, \citenamefont {Deppe}, \citenamefont {H{\'e}bert},
+  \citenamefont {Kidder}, \citenamefont {Moxon}, \citenamefont {Throwe},
+  \citenamefont {Vu}, \citenamefont {Scheel},\ and\ \citenamefont
+  {Chen}}]{Ma2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Ma}}, \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont {Wang}}, \bibinfo
+  {author} {\bibfnamefont {N.}~\bibnamefont {Deppe}}, \bibinfo {author}
+  {\bibfnamefont {F.}~\bibnamefont {H{\'e}bert}}, \bibinfo {author}
+  {\bibfnamefont {L.~E.}\ \bibnamefont {Kidder}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Moxon}}, \bibinfo {author} {\bibfnamefont
+  {W.}~\bibnamefont {Throwe}}, \bibinfo {author} {\bibfnamefont {N.~L.}\
+  \bibnamefont {Vu}}, \bibinfo {author} {\bibfnamefont {M.~A.}\ \bibnamefont
+  {Scheel}},\ and\ \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Chen}},\
+  }\bibfield  {title} {\bibinfo {title} {{Gravitational-wave echoes from
+  numerical-relativity waveforms via spacetime construction near merging
+  compact objects}},\ }\href {https://doi.org/10.1103/PhysRevD.105.104007}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {105}},\ \bibinfo {pages} {104007} (\bibinfo {year} {2022})},\
+  \Eprint {https://arxiv.org/abs/2203.03174} {arXiv:2203.03174 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Oshita}\ \emph {et~al.}(2022)\citenamefont {Oshita},
+  \citenamefont {Motohashi},\ and\ \citenamefont
+  {Noda}}]{OshitaMotohashiNoda2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Oshita}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Motohashi}},\
+  and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Noda}},\ }\bibfield
+  {title} {\bibinfo {title} {{Evaporation of echoing black holes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.106.044044} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {106}},\ \bibinfo
+  {pages} {044044} (\bibinfo {year} {2022})},\ \Eprint
+  {https://arxiv.org/abs/2205.15342} {arXiv:2205.15342 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ \emph
+  {et~al.}(2017{\natexlab{b}})\citenamefont {Abedi}, \citenamefont {Dykaar},\
+  and\ \citenamefont {Afshordi}}]{AbediHoliday2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Dykaar}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield
+  {title} {\bibinfo {title} {{Echoes from the Abyss: The Holiday Edition!}},\
+  }\href@noop {} {\  (\bibinfo {year} {2017}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/1701.03485} {arXiv:1701.03485 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Holdom}(2020)}]{Holdom2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Holdom}},\ }\bibfield  {title} {\bibinfo {title} {{Not quite black holes at
+  LIGO}},\ }\href {https://doi.org/10.1103/PhysRevD.101.064063} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {101}},\ \bibinfo {pages} {064063} (\bibinfo {year} {2020})},\ \Eprint
+  {https://arxiv.org/abs/1909.11801} {arXiv:1909.11801 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ and\ \citenamefont
+  {Afshordi}(2019)}]{AbediAfshordi2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\bibfield  {title} {\bibinfo {title} {{Echoes from the Abyss:
+  A highly spinning black hole remnant for the binary neutron star merger
+  GW170817}},\ }\href {https://doi.org/10.1088/1475-7516/2019/11/010}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. Cosmol. Astropart. Phys.}\
+  }\textbf {\bibinfo {volume} {2019}}\bibfield  {number} {\bibinfo  {number} {
+  (11)},\ \bibinfo {pages} {010}},\ }\Eprint {https://arxiv.org/abs/1803.10454}
+  {arXiv:1803.10454 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Westerweck}\ \emph {et~al.}(2018)\citenamefont
+  {Westerweck}, \citenamefont {Nielsen}, \citenamefont {Fischer-Birnholtz},
+  \citenamefont {Cabero}, \citenamefont {Capano}, \citenamefont {Dent},
+  \citenamefont {Krishnan}, \citenamefont {Meadors},\ and\ \citenamefont
+  {Nitz}}]{Westerweck2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Westerweck}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Nielsen}},
+  \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont {Fischer-Birnholtz}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Cabero}}, \bibinfo
+  {author} {\bibfnamefont {C.}~\bibnamefont {Capano}}, \bibinfo {author}
+  {\bibfnamefont {T.}~\bibnamefont {Dent}}, \bibinfo {author} {\bibfnamefont
+  {B.}~\bibnamefont {Krishnan}}, \bibinfo {author} {\bibfnamefont
+  {G.}~\bibnamefont {Meadors}},\ and\ \bibinfo {author} {\bibfnamefont {A.~H.}\
+  \bibnamefont {Nitz}},\ }\bibfield  {title} {\bibinfo {title} {{Low
+  significance of evidence for black hole echoes in gravitational wave data}},\
+  }\href {https://doi.org/10.1103/PhysRevD.97.124037} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {97}},\
+  \bibinfo {pages} {124037} (\bibinfo {year} {2018})},\ \Eprint
+  {https://arxiv.org/abs/1712.09966} {arXiv:1712.09966 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ \emph {et~al.}(2018)\citenamefont {Abedi},
+  \citenamefont {Dykaar},\ and\ \citenamefont {Afshordi}}]{AbediComment2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Dykaar}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield
+  {title} {\bibinfo {title} {{Comment on: ''Low significance of evidence for
+  black hole echoes in gravitational wave data''}},\ }\href@noop {} {\
+  (\bibinfo {year} {2018})},\ \Eprint {https://arxiv.org/abs/1803.08565}
+  {arXiv:1803.08565 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Nielsen}\ \emph {et~al.}(2019)\citenamefont
+  {Nielsen}, \citenamefont {Capano}, \citenamefont {Birnholtz},\ and\
+  \citenamefont {Westerweck}}]{Nielsen2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~B.}\ \bibnamefont
+  {Nielsen}}, \bibinfo {author} {\bibfnamefont {C.~D.}\ \bibnamefont {Capano}},
+  \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont {Birnholtz}},\ and\
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Westerweck}},\ }\bibfield
+   {title} {\bibinfo {title} {{Parameter estimation and statistical
+  significance of echoes following black hole signals in the first Advanced
+  LIGO observing run}},\ }\href {https://doi.org/10.1103/PhysRevD.99.104012}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {99}},\ \bibinfo {pages} {104012} (\bibinfo {year} {2019})},\
+  \Eprint {https://arxiv.org/abs/1811.04904} {arXiv:1811.04904 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lo}\ \emph {et~al.}(2019)\citenamefont {Lo},
+  \citenamefont {Li},\ and\ \citenamefont {Weinstein}}]{Lo2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~K.~L.}\
+  \bibnamefont {Lo}}, \bibinfo {author} {\bibfnamefont {T.~G.~F.}\ \bibnamefont
+  {Li}},\ and\ \bibinfo {author} {\bibfnamefont {A.~J.}\ \bibnamefont
+  {Weinstein}},\ }\bibfield  {title} {\bibinfo {title} {{Template-based
+  Gravitational-Wave Echoes Search Using Bayesian Model Selection}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.99.084052} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {99}},\ \bibinfo
+  {pages} {084052} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1811.07431} {arXiv:1811.07431 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Uchikata}\ \emph {et~al.}(2019)\citenamefont
+  {Uchikata}, \citenamefont {Nakano}, \citenamefont {Narikawa}, \citenamefont
+  {Sago}, \citenamefont {Tagoshi},\ and\ \citenamefont
+  {Tanaka}}]{Uchikata2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Uchikata}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Nakano}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Narikawa}}, \bibinfo
+  {author} {\bibfnamefont {N.}~\bibnamefont {Sago}}, \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Tagoshi}},\ and\ \bibinfo {author}
+  {\bibfnamefont {T.}~\bibnamefont {Tanaka}},\ }\bibfield  {title} {\bibinfo
+  {title} {{Searching for black hole echoes from the LIGO-Virgo Catalog
+  GWTC-1}},\ }\href {https://doi.org/10.1103/PhysRevD.100.062006} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {100}},\ \bibinfo {pages} {062006} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1906.00838} {arXiv:1906.00838 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Salemi}\ \emph {et~al.}(2019)\citenamefont {Salemi},
+  \citenamefont {Milotti}, \citenamefont {Prodi}, \citenamefont {Vedovato},
+  \citenamefont {Lazzaro}, \citenamefont {Tiwari}, \citenamefont {Vinciguerra},
+  \citenamefont {Drago},\ and\ \citenamefont {Klimenko}}]{Salemi2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Salemi}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Milotti}},
+  \bibinfo {author} {\bibfnamefont {G.~A.}\ \bibnamefont {Prodi}}, \bibinfo
+  {author} {\bibfnamefont {G.}~\bibnamefont {Vedovato}}, \bibinfo {author}
+  {\bibfnamefont {C.}~\bibnamefont {Lazzaro}}, \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Tiwari}}, \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Vinciguerra}}, \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Drago}},\ and\ \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Klimenko}},\ }\bibfield  {title} {\bibinfo {title} {{Wider
+  look at the gravitational-wave transients from GWTC-1 using an unmodeled
+  reconstruction method}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.100.042003} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {100}},\ \bibinfo
+  {pages} {042003} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1905.09260} {arXiv:1905.09260 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Tsang}\ \emph {et~al.}(2018)\citenamefont {Tsang},
+  \citenamefont {Rollier}, \citenamefont {Ghosh}, \citenamefont {Samajdar},
+  \citenamefont {Agathos}, \citenamefont {Chatziioannou}, \citenamefont
+  {Cardoso}, \citenamefont {Khanna},\ and\ \citenamefont {Van
+  Den~Broeck}}]{Tsang2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~W.}\ \bibnamefont
+  {Tsang}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Rollier}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Ghosh}}, \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Samajdar}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Agathos}}, \bibinfo {author} {\bibfnamefont
+  {K.}~\bibnamefont {Chatziioannou}}, \bibinfo {author} {\bibfnamefont
+  {V.}~\bibnamefont {Cardoso}}, \bibinfo {author} {\bibfnamefont
+  {G.}~\bibnamefont {Khanna}},\ and\ \bibinfo {author} {\bibfnamefont
+  {C.}~\bibnamefont {Van Den~Broeck}},\ }\bibfield  {title} {\bibinfo {title}
+  {{A morphology-independent data analysis method for detecting and
+  characterizing gravitational wave echoes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.98.024023} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {98}},\ \bibinfo
+  {pages} {024023} (\bibinfo {year} {2018})},\ \Eprint
+  {https://arxiv.org/abs/1804.04877} {arXiv:1804.04877 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Tsang}\ \emph {et~al.}(2020)\citenamefont {Tsang},
+  \citenamefont {Ghosh}, \citenamefont {Samajdar}, \citenamefont
+  {Chatziioannou}, \citenamefont {Mastrogiovanni}, \citenamefont {Agathos},\
+  and\ \citenamefont {Van Den~Broeck}}]{Tsang2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~W.}\ \bibnamefont
+  {Tsang}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Ghosh}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Samajdar}}, \bibinfo
+  {author} {\bibfnamefont {K.}~\bibnamefont {Chatziioannou}}, \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Mastrogiovanni}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Agathos}},\ and\ \bibinfo {author}
+  {\bibfnamefont {C.}~\bibnamefont {Van Den~Broeck}},\ }\bibfield  {title}
+  {\bibinfo {title} {{A morphology-independent search for gravitational wave
+  echoes in data from the first and second observing runs of Advanced LIGO and
+  Advanced Virgo}},\ }\href {https://doi.org/10.1103/PhysRevD.101.064012}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {101}},\ \bibinfo {pages} {064012} (\bibinfo {year} {2020})},\
+  \Eprint {https://arxiv.org/abs/1906.11168} {arXiv:1906.11168 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph {et~al.}(2021)\citenamefont {Abbott}
+  \emph {et~al.}}]{LVK2021TGR}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific and Virgo
+  Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{Tests of general
+  relativity with binary black holes from the second LIGO-Virgo
+  gravitational-wave transient catalog}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.103.122002} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {103}},\ \bibinfo
+  {pages} {122002} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2010.14529} {arXiv:2010.14529 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Uchikata}\ \emph {et~al.}(2023)\citenamefont
+  {Uchikata}, \citenamefont {Narikawa}, \citenamefont {Nakano}, \citenamefont
+  {Sago}, \citenamefont {Tagoshi},\ and\ \citenamefont
+  {Tanaka}}]{Uchikata2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Uchikata}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Narikawa}},
+  \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Nakano}}, \bibinfo
+  {author} {\bibfnamefont {N.}~\bibnamefont {Sago}}, \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Tagoshi}},\ and\ \bibinfo {author}
+  {\bibfnamefont {T.}~\bibnamefont {Tanaka}},\ }\bibfield  {title} {\bibinfo
+  {title} {{Searching for gravitational wave echoes from black hole binary
+  events in the third observing run of LIGO, Virgo, and KAGRA
+  collaborations}},\ }\href {https://doi.org/10.1103/PhysRevD.108.104040}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {108}},\ \bibinfo {pages} {104040} (\bibinfo {year} {2023})},\
+  \Eprint {https://arxiv.org/abs/2309.01894} {arXiv:2309.01894 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Miani}\ \emph {et~al.}(2023)\citenamefont {Miani},
+  \citenamefont {Lazzaro}, \citenamefont {Prodi}, \citenamefont {Tiwari},
+  \citenamefont {Drago}, \citenamefont {Milotti},\ and\ \citenamefont
+  {Vedovato}}]{Miani2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Miani}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Lazzaro}},
+  \bibinfo {author} {\bibfnamefont {G.~A.}\ \bibnamefont {Prodi}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Tiwari}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Drago}}, \bibinfo {author} {\bibfnamefont
+  {E.}~\bibnamefont {Milotti}},\ and\ \bibinfo {author} {\bibfnamefont
+  {G.}~\bibnamefont {Vedovato}},\ }\bibfield  {title} {\bibinfo {title}
+  {{Constraints on the amplitude of gravitational wave echoes from black hole
+  ringdown using minimal assumptions}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.108.064018} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {108}},\ \bibinfo
+  {pages} {064018} (\bibinfo {year} {2023})},\ \Eprint
+  {https://arxiv.org/abs/2302.12158} {arXiv:2302.12158 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph {et~al.}(2025)\citenamefont {Abbott}
+  \emph {et~al.}}]{LVK2025TGR}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo,
+  and KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{Tests of
+  General Relativity with GWTC-3}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.112.084080} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {112}},\ \bibinfo
+  {pages} {084080} (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2112.06861} {arXiv:2112.06861 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Ren}\ and\ \citenamefont {Wu}(2021)}]{RenWu2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Ren}}\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Wu}},\
+  }\bibfield  {title} {\bibinfo {title} {{Gravitational wave echoes search with
+  combs}},\ }\href {https://doi.org/10.1103/PhysRevD.104.124023} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {104}},\ \bibinfo {pages} {124023} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2108.01820} {arXiv:2108.01820 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Wu}\ \emph {et~al.}(2023)\citenamefont {Wu},
+  \citenamefont {Gao}, \citenamefont {Ren},\ and\ \citenamefont
+  {Afshordi}}]{WuGaoRenAfshordi2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Wu}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Gao}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Ren}},\ and\ \bibinfo {author}
+  {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield  {title} {\bibinfo
+  {title} {{Model-independent search for the quasinormal modes of gravitational
+  wave echoes}},\ }\href {https://doi.org/10.1103/PhysRevD.108.124006}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {108}},\ \bibinfo {pages} {124006} (\bibinfo {year} {2023})},\
+  \Eprint {https://arxiv.org/abs/2308.01017} {arXiv:2308.01017 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wu}\ \emph {et~al.}(2026)\citenamefont {Wu},
+  \citenamefont {Zhang}, \citenamefont {Huang},\ and\ \citenamefont
+  {Ren}}]{WuZhangHuangRen2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Wu}}, \bibinfo {author} {\bibfnamefont {X.-L.}\ \bibnamefont {Zhang}},
+  \bibinfo {author} {\bibfnamefont {Q.-G.}\ \bibnamefont {Huang}},\ and\
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Ren}},\ }\bibfield
+  {title} {\bibinfo {title} {{Model-agnostic search of gravitational wave
+  echoes in LVK data}},\ }\href {https://doi.org/10.1103/l31p-1hfr} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {113}},\ \bibinfo {pages} {124023} (\bibinfo {year} {2026})},\ \Eprint
+  {https://arxiv.org/abs/2512.24730} {arXiv:2512.24730 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Guo}\ and\ \citenamefont
+  {Mathur}(2022)}]{GuoMathur2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Guo}}\ and\ \bibinfo {author} {\bibfnamefont {S.~D.}\ \bibnamefont
+  {Mathur}},\ }\bibfield  {title} {\bibinfo {title} {{Are there echoes of
+  gravitational waves?}},\ }\href {https://doi.org/10.1142/S0218271822420093}
+  {\bibfield  {journal} {\bibinfo  {journal} {Int. J. Mod. Phys. D}\ }\textbf
+  {\bibinfo {volume} {31}},\ \bibinfo {pages} {2242009} (\bibinfo {year}
+  {2022})},\ \Eprint {https://arxiv.org/abs/2205.10921} {arXiv:2205.10921
+  [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dailey}\ \emph {et~al.}(2023)\citenamefont {Dailey},
+  \citenamefont {Afshordi},\ and\ \citenamefont {Schnetter}}]{Dailey2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Dailey}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\
+  and\ \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Schnetter}},\
+  }\bibfield  {title} {\bibinfo {title} {{Reflecting boundary conditions in
+  numerical relativity as a model for black hole echoes}},\ }\href
+  {https://doi.org/10.1088/1361-6382/acde2f} {\bibfield  {journal} {\bibinfo
+  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume} {40}},\
+  \bibinfo {pages} {195007} (\bibinfo {year} {2023})},\ \Eprint
+  {https://arxiv.org/abs/2301.05778} {arXiv:2301.05778 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Dailey}\ \emph {et~al.}(2025)\citenamefont {Dailey},
+  \citenamefont {Schnetter},\ and\ \citenamefont {Afshordi}}]{Dailey2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Dailey}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Schnetter}},\
+  and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\
+  }\bibfield  {title} {\bibinfo {title} {{Formulating the complete initial
+  boundary value problem in numerical relativity to model black hole echoes}},\
+  }\href {https://doi.org/10.1088/1361-6382/ad9701} {\bibfield  {journal}
+  {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume}
+  {42}},\ \bibinfo {pages} {025002} (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2409.17970} {arXiv:2409.17970 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Vellucci}\ \emph {et~al.}(2023)\citenamefont
+  {Vellucci}, \citenamefont {Franzin},\ and\ \citenamefont
+  {Liberati}}]{Vellucci2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Vellucci}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Franzin}},\
+  and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Liberati}},\
+  }\bibfield  {title} {\bibinfo {title} {{Echoes from backreacting exotic
+  compact objects}},\ }\href {https://doi.org/10.1103/PhysRevD.107.044027}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {107}},\ \bibinfo {pages} {044027} (\bibinfo {year} {2023})},\
+  \Eprint {https://arxiv.org/abs/2205.14170} {arXiv:2205.14170 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2026{\natexlab{b}})}]{EchoRepo}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\href@noop {} {\bibinfo {title} {{echo-backreaction: codes and
+  data for ``The window that survives: detectability of gravitational-wave
+  echoes after horizon backreaction''}}},\ \bibinfo {howpublished} {GitHub
+  repository, \url{https://github.com/jahedabedi/echo-backreaction}} (\bibinfo
+  {year} {2026}{\natexlab{b}})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Estell{\'e}s}\ \emph {et~al.}(2021)\citenamefont
+  {Estell{\'e}s}, \citenamefont {Ramos-Buades}, \citenamefont {Husa},
+  \citenamefont {Garc{\'\i}a-Quir{\'o}s}, \citenamefont {Colleoni},
+  \citenamefont {Haegel},\ and\ \citenamefont {Jaume}}]{IMRPhenomT}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Estell{\'e}s}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Ramos-Buades}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Husa}},
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Garc{\'\i}a-Quir{\'o}s}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Colleoni}}, \bibinfo
+  {author} {\bibfnamefont {L.}~\bibnamefont {Haegel}},\ and\ \bibinfo {author}
+  {\bibfnamefont {R.}~\bibnamefont {Jaume}},\ }\bibfield  {title} {\bibinfo
+  {title} {{Phenomenological time domain model for dominant quadrupole
+  gravitational wave signal of coalescing binary black holes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.103.124060} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {103}},\ \bibinfo
+  {pages} {124060} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2004.08302} {arXiv:2004.08302 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph {et~al.}(2016)\citenamefont {Abbott}
+  \emph {et~al.}}]{GW150914}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~P.}\ \bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific and Virgo
+  Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{Observation of
+  Gravitational Waves from a Binary Black Hole Merger}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.116.061102} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {116}},\
+  \bibinfo {pages} {061102} (\bibinfo {year} {2016})},\ \Eprint
+  {https://arxiv.org/abs/1602.03837} {arXiv:1602.03837 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abac}\ \emph {et~al.}(2025)\citenamefont {Abac} \emph
+  {et~al.}}]{GW231123}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont
+  {Abac}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo, and
+  KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{GW231123: A
+  Binary Black Hole Merger with Total Mass 190{\textendash}265 $M_{\odot}$}},\
+  }\href {https://doi.org/10.3847/2041-8213/ae0c9c} {\bibfield  {journal}
+  {\bibinfo  {journal} {Astrophys. J. Lett.}\ }\textbf {\bibinfo {volume}
+  {993}},\ \bibinfo {pages} {L25} (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2507.08219} {arXiv:2507.08219 [astro-ph.HE]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sasaki}\ and\ \citenamefont
+  {Nakamura}(1982)}]{SasakiNakamura1982}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Sasaki}}\ and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Nakamura}},\ }\bibfield  {title} {\bibinfo {title} {{Gravitational Radiation
+  From a Kerr Black Hole. 1. Formulation and a Method for Numerical
+  Analysis}},\ }\href {https://doi.org/10.1143/PTP.67.1788} {\bibfield
+  {journal} {\bibinfo  {journal} {Prog. Theor. Phys.}\ }\textbf {\bibinfo
+  {volume} {67}},\ \bibinfo {pages} {1788} (\bibinfo {year}
+  {1982})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hughes}(2000)}]{Hughes2000}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~A.}\ \bibnamefont
+  {Hughes}},\ }\bibfield  {title} {\bibinfo {title} {{The Evolution of
+  circular, nonequatorial orbits of Kerr black holes due to gravitational wave
+  emission}},\ }\href {https://doi.org/10.1103/PhysRevD.61.084004} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {61}},\ \bibinfo {pages} {084004} (\bibinfo {year} {2000})},\ \Eprint
+  {https://arxiv.org/abs/gr-qc/9910091} {arXiv:gr-qc/9910091} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Teukolsky}\ and\ \citenamefont
+  {Press}(1974)}]{TeukolskyPress1974}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~A.}\ \bibnamefont
+  {Teukolsky}}\ and\ \bibinfo {author} {\bibfnamefont {W.~H.}\ \bibnamefont
+  {Press}},\ }\bibfield  {title} {\bibinfo {title} {{Perturbations of a
+  rotating black hole. III - Interaction of the hole with gravitational and
+  electromagnetic radiation}},\ }\href {https://doi.org/10.1086/153180}
+  {\bibfield  {journal} {\bibinfo  {journal} {Astrophys. J.}\ }\textbf
+  {\bibinfo {volume} {193}},\ \bibinfo {pages} {443} (\bibinfo {year}
+  {1974})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2026{\natexlab{c}})}]{Abedi:2026nonthermal}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\bibfield  {title} {\bibinfo {title} {A nonthermal frequency
+  scale for gravitational-wave reflection by kerr black holes},\ }\href@noop {}
+  {\bibfield  {journal} {\bibinfo  {journal} {in preparation}\ } (\bibinfo
+  {year} {2026}{\natexlab{c}})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ and\ \citenamefont
+  {Afshordi}(2026)}]{AbediAfshordi2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\bibfield  {title} {\bibinfo {title} {{Which black hole modes
+  ring freely? Horizon regularity, the forced ringdown transient, and
+  GW250114}},\ }\href@noop {} {\  (\bibinfo {year} {2026})},\ \Eprint
+  {https://arxiv.org/abs/2611.26591} {arXiv:2611.26591 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Thorne}(1974)}]{Thorne1974}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~S.}\ \bibnamefont
+  {Thorne}},\ }\bibfield  {title} {\bibinfo {title} {{Disk accretion onto a
+  black hole. 2. Evolution of the hole.}},\ }\href
+  {https://doi.org/10.1086/152991} {\bibfield  {journal} {\bibinfo  {journal}
+  {Astrophys. J.}\ }\textbf {\bibinfo {volume} {191}},\ \bibinfo {pages} {507}
+  (\bibinfo {year} {1974})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{LIGO Scientific, Virgo, and KAGRA
+  Collaborations}}(2022)}]{T2000012}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{LIGO Scientific,
+  Virgo, and KAGRA Collaborations}}},\ }\href
+  {https://dcc.ligo.org/LIGO-T2000012/public} {\bibinfo {title} {{Noise curves
+  used for simulations in the update of the Observing Scenarios paper}}},\
+  \bibinfo {howpublished} {LIGO Document LIGO-T2000012} (\bibinfo {year}
+  {2022})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Shoemaker}(2010)}]{Shoemaker2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Shoemaker}},\ }\href {https://dcc.ligo.org/LIGO-T0900288/public} {\bibinfo
+  {title} {{Advanced {LIGO} anticipated sensitivity curves}}},\ \bibinfo
+  {howpublished} {LIGO Document LIGO-T0900288} (\bibinfo {year}
+  {2010})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Barsotti}\ \emph
+  {et~al.}(2018{\natexlab{a}})\citenamefont {Barsotti}, \citenamefont
+  {McCuller}, \citenamefont {Evans},\ and\ \citenamefont
+  {Fritschel}}]{T1800042}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Barsotti}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {McCuller}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Evans}},\ and\ \bibinfo
+  {author} {\bibfnamefont {P.}~\bibnamefont {Fritschel}},\ }\href
+  {https://dcc.ligo.org/LIGO-T1800042/public} {\bibinfo {title} {{The {A+}
+  design curve}}},\ \bibinfo {howpublished} {LIGO Document LIGO-T1800042}
+  (\bibinfo {year} {2018}{\natexlab{a}})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph {et~al.}(2018)\citenamefont {Abbott}
+  \emph {et~al.}}]{ObsScen2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~P.}\ \bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {KAGRA, LIGO Scientific,
+  and Virgo Collaborations}),\ }\bibfield  {title} {\bibinfo {title}
+  {{Prospects for observing and localizing gravitational-wave transients with
+  Advanced LIGO, Advanced Virgo and KAGRA}},\ }\href
+  {https://doi.org/10.1007/s41114-018-0012-9} {\bibfield  {journal} {\bibinfo
+  {journal} {Living Rev. Relativ.}\ }\textbf {\bibinfo {volume} {21}},\
+  \bibinfo {pages} {3} (\bibinfo {year} {2018})},\ \bibinfo {note}
+  {{LIGO-P1200087}},\ \Eprint {https://arxiv.org/abs/1304.0670}
+  {arXiv:1304.0670 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{T16()}]{T1600593}%
+  \BibitemOpen
+  \href@noop {} {\bibinfo {title} {{{KAGRA} sensitivity scenarios (opening to
+  design)}}},\ \bibinfo {howpublished} {LIGO Document LIGO-T1600593, as
+  implemented in LALSimulation~\cite{LALSuite}}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hild}\ \emph {et~al.}(2011)\citenamefont {Hild} \emph
+  {et~al.}}]{Hild2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Hild}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{Sensitivity
+  Studies for Third-Generation Gravitational Wave Observatories}},\ }\href
+  {https://doi.org/10.1088/0264-9381/28/9/094013} {\bibfield  {journal}
+  {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume}
+  {28}},\ \bibinfo {pages} {094013} (\bibinfo {year} {2011})},\ \Eprint
+  {https://arxiv.org/abs/1012.0908} {arXiv:1012.0908 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph {et~al.}(2017)\citenamefont {Abbott}
+  \emph {et~al.}}]{P1600143}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~P.}\ \bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific
+  Collaboration}),\ }\bibfield  {title} {\bibinfo {title} {{Exploring the
+  Sensitivity of Next Generation Gravitational Wave Detectors}},\ }\href
+  {https://doi.org/10.1088/1361-6382/aa51f4} {\bibfield  {journal} {\bibinfo
+  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume} {34}},\
+  \bibinfo {pages} {044001} (\bibinfo {year} {2017})},\ \bibinfo {note}
+  {{LIGO-P1600143}},\ \Eprint {https://arxiv.org/abs/1607.08697}
+  {arXiv:1607.08697 [astro-ph.IM]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Robson}\ \emph {et~al.}(2019)\citenamefont {Robson},
+  \citenamefont {Cornish},\ and\ \citenamefont {Liu}}]{Robson2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Robson}}, \bibinfo {author} {\bibfnamefont {N.~J.}\ \bibnamefont
+  {Cornish}},\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Liu}},\
+  }\bibfield  {title} {\bibinfo {title} {{The construction and use of LISA
+  sensitivity curves}},\ }\href {https://doi.org/10.1088/1361-6382/ab1101}
+  {\bibfield  {journal} {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf
+  {\bibinfo {volume} {36}},\ \bibinfo {pages} {105011} (\bibinfo {year}
+  {2019})},\ \Eprint {https://arxiv.org/abs/1803.01944} {arXiv:1803.01944
+  [astro-ph.HE]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hu}\ and\ \citenamefont {Wu}(2017)}]{Taiji2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.-R.}\ \bibnamefont
+  {Hu}}\ and\ \bibinfo {author} {\bibfnamefont {Y.-L.}\ \bibnamefont {Wu}},\
+  }\bibfield  {title} {\bibinfo {title} {{The Taiji Program in Space for
+  gravitational wave physics and the nature of gravity}},\ }\href
+  {https://doi.org/10.1093/nsr/nwx116} {\bibfield  {journal} {\bibinfo
+  {journal} {Natl. Sci. Rev.}\ }\textbf {\bibinfo {volume} {4}},\ \bibinfo
+  {pages} {685} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ruan}\ \emph {et~al.}(2020)\citenamefont {Ruan},
+  \citenamefont {Guo}, \citenamefont {Cai},\ and\ \citenamefont
+  {Zhang}}]{Taiji2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.-H.}\ \bibnamefont
+  {Ruan}}, \bibinfo {author} {\bibfnamefont {Z.-K.}\ \bibnamefont {Guo}},
+  \bibinfo {author} {\bibfnamefont {R.-G.}\ \bibnamefont {Cai}},\ and\ \bibinfo
+  {author} {\bibfnamefont {Y.-Z.}\ \bibnamefont {Zhang}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Taiji program: Gravitational-wave sources}},\ }\href
+  {https://doi.org/10.1142/S0217751X2050075X} {\bibfield  {journal} {\bibinfo
+  {journal} {Int. J. Mod. Phys. A}\ }\textbf {\bibinfo {volume} {35}},\
+  \bibinfo {pages} {2050075} (\bibinfo {year} {2020})},\ \Eprint
+  {https://arxiv.org/abs/1807.09495} {arXiv:1807.09495 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Luo}\ \emph {et~al.}(2021)\citenamefont {Luo},
+  \citenamefont {Wang}, \citenamefont {Wu}, \citenamefont {Hu},\ and\
+  \citenamefont {Jin}}]{TaijiOverview2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Luo}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Wang}}, \bibinfo
+  {author} {\bibfnamefont {Y.}~\bibnamefont {Wu}}, \bibinfo {author}
+  {\bibfnamefont {W.}~\bibnamefont {Hu}},\ and\ \bibinfo {author}
+  {\bibfnamefont {G.}~\bibnamefont {Jin}},\ }\bibfield  {title} {\bibinfo
+  {title} {{The Taiji program: A concise overview}},\ }\href
+  {https://doi.org/10.1093/ptep/ptaa083} {\bibfield  {journal} {\bibinfo
+  {journal} {Prog. Theor. Exp. Phys.}\ }\textbf {\bibinfo {volume} {2021}},\
+  \bibinfo {pages} {05A108} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Liu}\ \emph {et~al.}(2023)\citenamefont {Liu},
+  \citenamefont {Ruan},\ and\ \citenamefont {Guo}}]{TaijiConfusion2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Liu}}, \bibinfo {author} {\bibfnamefont {W.-H.}\ \bibnamefont {Ruan}},\ and\
+  \bibinfo {author} {\bibfnamefont {Z.-K.}\ \bibnamefont {Guo}},\ }\bibfield
+  {title} {\bibinfo {title} {{Confusion noise from Galactic binaries for
+  Taiji}},\ }\href {https://doi.org/10.1103/PhysRevD.107.064021} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {107}},\ \bibinfo {pages} {064021} (\bibinfo {year} {2023})},\ \Eprint
+  {https://arxiv.org/abs/2301.02821} {arXiv:2301.02821 [astro-ph.IM]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Luo}\ \emph {et~al.}(2016)\citenamefont {Luo} \emph
+  {et~al.}}]{TianQin2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Luo}} \emph {et~al.} (\bibinfo {collaboration} {TianQin}),\ }\bibfield
+  {title} {\bibinfo {title} {{TianQin: a space-borne gravitational wave
+  detector}},\ }\href {https://doi.org/10.1088/0264-9381/33/3/035010}
+  {\bibfield  {journal} {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf
+  {\bibinfo {volume} {33}},\ \bibinfo {pages} {035010} (\bibinfo {year}
+  {2016})},\ \Eprint {https://arxiv.org/abs/1512.02076} {arXiv:1512.02076
+  [astro-ph.IM]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yagi}\ and\ \citenamefont {Seto}(2011)}]{DECIGO2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Yagi}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Seto}},\
+  }\bibfield  {title} {\bibinfo {title} {{Detector configuration of DECIGO/BBO
+  and identification of cosmological neutron-star binaries}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.83.044011} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {83}},\ \bibinfo
+  {pages} {044011} (\bibinfo {year} {2011})},\ \bibinfo {note} {[Erratum: Phys.
+  Rev. D \textbf{95}, 109901(E) (2017)]},\ \Eprint
+  {https://arxiv.org/abs/1101.3940} {arXiv:1101.3940 [astro-ph.CO]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Aghanim}\ \emph {et~al.}(2020)\citenamefont {Aghanim}
+  \emph {et~al.}}]{Planck2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Aghanim}} \emph {et~al.} (\bibinfo {collaboration} {Planck Collaboration}),\
+  }\bibfield  {title} {\bibinfo {title} {{Planck 2018 results. VI. Cosmological
+  parameters}},\ }\href {https://doi.org/10.1051/0004-6361/201833910}
+  {\bibfield  {journal} {\bibinfo  {journal} {Astron. Astrophys.}\ }\textbf
+  {\bibinfo {volume} {641}},\ \bibinfo {pages} {A6} (\bibinfo {year} {2020})},\
+  \Eprint {https://arxiv.org/abs/1807.06209} {arXiv:1807.06209 [astro-ph.CO]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Finn}\ and\ \citenamefont
+  {Chernoff}(1993)}]{FinnChernoff1993}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~S.}\ \bibnamefont
+  {Finn}}\ and\ \bibinfo {author} {\bibfnamefont {D.~F.}\ \bibnamefont
+  {Chernoff}},\ }\bibfield  {title} {\bibinfo {title} {{Observing binary
+  inspiral in gravitational radiation: One interferometer}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.47.2198} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {47}},\ \bibinfo
+  {pages} {2198} (\bibinfo {year} {1993})},\ \Eprint
+  {https://arxiv.org/abs/gr-qc/9301003} {arXiv:gr-qc/9301003} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph
+  {et~al.}(2023{\natexlab{a}})\citenamefont {Abbott} \emph
+  {et~al.}}]{GWOSC2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo,
+  and KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{Open
+  Data from the Third Observing Run of LIGO, Virgo, KAGRA, and GEO}},\ }\href
+  {https://doi.org/10.3847/1538-4365/acdc9f} {\bibfield  {journal} {\bibinfo
+  {journal} {Astrophys. J. Suppl.}\ }\textbf {\bibinfo {volume} {267}},\
+  \bibinfo {pages} {29} (\bibinfo {year} {2023}{\natexlab{a}})},\ \Eprint
+  {https://arxiv.org/abs/2302.03676} {arXiv:2302.03676 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abac}\ \emph
+  {et~al.}(2026{\natexlab{a}})\citenamefont {Abac} \emph {et~al.}}]{GWOSCO4a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont
+  {Abac}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo, and
+  KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{Open Data
+  from LIGO, Virgo, and KAGRA through the First Part of the Fourth Observing
+  Run}},\ }\href {https://doi.org/10.3847/1538-4357/ae211e} {\bibfield
+  {journal} {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume}
+  {1004}},\ \bibinfo {pages} {232} (\bibinfo {year} {2026}{\natexlab{a}})},\
+  \Eprint {https://arxiv.org/abs/2508.18079} {arXiv:2508.18079 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Klein}\ \emph {et~al.}(2016)\citenamefont {Klein}
+  \emph {et~al.}}]{Klein2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Klein}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{Science
+  with the space-based interferometer eLISA: Supermassive black hole
+  binaries}},\ }\href {https://doi.org/10.1103/PhysRevD.93.024003} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {93}},\ \bibinfo {pages} {024003} (\bibinfo {year} {2016})},\ \Eprint
+  {https://arxiv.org/abs/1511.05581} {arXiv:1511.05581 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Barausse}\ \emph {et~al.}(2023)\citenamefont
+  {Barausse}, \citenamefont {Dey}, \citenamefont {Crisostomi}, \citenamefont
+  {Panayada}, \citenamefont {Marsat},\ and\ \citenamefont
+  {Basak}}]{Barausse2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Barausse}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Dey}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Crisostomi}}, \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Panayada}}, \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Marsat}},\ and\ \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Basak}},\ }\bibfield  {title} {\bibinfo
+  {title} {{Implications of the pulsar timing array detections for massive
+  black hole mergers in the LISA band}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.108.103034} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {108}},\ \bibinfo
+  {pages} {103034} (\bibinfo {year} {2023})},\ \bibinfo {note} {catalogues at
+  \url{https://people.sissa.it/~barausse/catalogs/}},\ \Eprint
+  {https://arxiv.org/abs/2307.12245} {arXiv:2307.12245 [astro-ph.GA]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hofmann}\ \emph {et~al.}(2016)\citenamefont
+  {Hofmann}, \citenamefont {Barausse},\ and\ \citenamefont
+  {Rezzolla}}]{HBR2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Hofmann}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Barausse}},\
+  and\ \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Rezzolla}},\
+  }\bibfield  {title} {\bibinfo {title} {{The final spin from binary black
+  holes in quasi-circular orbits}},\ }\href
+  {https://doi.org/10.3847/2041-8205/825/2/L19} {\bibfield  {journal} {\bibinfo
+   {journal} {Astrophys. J. Lett.}\ }\textbf {\bibinfo {volume} {825}},\
+  \bibinfo {pages} {L19} (\bibinfo {year} {2016})},\ \Eprint
+  {https://arxiv.org/abs/1605.01938} {arXiv:1605.01938 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abac}\ \emph
+  {et~al.}(2026{\natexlab{b}})\citenamefont {Abac} \emph {et~al.}}]{GWTC5pop}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont
+  {Abac}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo, and
+  KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{GWTC-5.0:
+  Population Properties of Merging Compact Binaries}},\ }\href@noop {} {\
+  (\bibinfo {year} {2026}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/2605.27226} {arXiv:2605.27226 [astro-ph.HE]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{LIGO Scientific, Virgo, and KAGRA
+  Collaborations}}(2026)}]{GWTC5popData}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{LIGO Scientific,
+  Virgo, and KAGRA Collaborations}}},\ }\href
+  {https://doi.org/10.5281/zenodo.20292639} {\bibinfo {title} {{{GWTC-5.0}:
+  Population Properties of Merging Compact Binaries (data release)}}},\
+  \bibinfo {howpublished} {Zenodo,
+  \href{https://doi.org/10.5281/zenodo.20292639}{doi:10.5281/zenodo.20292639}}
+  (\bibinfo {year} {2026})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abac}\ \emph
+  {et~al.}(2026{\natexlab{c}})\citenamefont {Abac} \emph {et~al.}}]{GWTC4pop}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont
+  {Abac}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo, and
+  KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{GWTC-4.0:
+  Population Properties of Merging Compact Binaries}},\ }\href
+  {https://doi.org/10.3847/2041-8213/ae771e} {\bibfield  {journal} {\bibinfo
+  {journal} {Astrophys. J. Lett.}\ }\textbf {\bibinfo {volume} {1005}},\
+  \bibinfo {pages} {L51} (\bibinfo {year} {2026}{\natexlab{c}})},\ \Eprint
+  {https://arxiv.org/abs/2508.18083} {arXiv:2508.18083 [astro-ph.HE]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph
+  {et~al.}(2023{\natexlab{b}})\citenamefont {Abbott} \emph
+  {et~al.}}]{GWTC3pop}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo,
+  and KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title}
+  {{Population of Merging Compact Binaries Inferred Using Gravitational Waves
+  through GWTC-3}},\ }\href {https://doi.org/10.1103/PhysRevX.13.011048}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. X}\ }\textbf {\bibinfo
+  {volume} {13}},\ \bibinfo {pages} {011048} (\bibinfo {year}
+  {2023}{\natexlab{b}})},\ \Eprint {https://arxiv.org/abs/2111.03634}
+  {arXiv:2111.03634 [astro-ph.HE]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph
+  {et~al.}(2020{\natexlab{a}})\citenamefont {Abbott} \emph
+  {et~al.}}]{GW190521}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific and Virgo
+  Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{Properties and
+  Astrophysical Implications of the 150 M$_\odot$ Binary Black Hole Merger
+  GW190521}},\ }\href {https://doi.org/10.3847/2041-8213/aba493} {\bibfield
+  {journal} {\bibinfo  {journal} {Astrophys. J. Lett.}\ }\textbf {\bibinfo
+  {volume} {900}},\ \bibinfo {pages} {L13} (\bibinfo {year}
+  {2020}{\natexlab{a}})},\ \Eprint {https://arxiv.org/abs/2009.01190}
+  {arXiv:2009.01190 [astro-ph.HE]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Barausse}(2012)}]{Barausse2012}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Barausse}},\ }\bibfield  {title} {\bibinfo {title} {{The evolution of
+  massive black holes and their spins in their galactic hosts}},\ }\href
+  {https://doi.org/10.1111/j.1365-2966.2012.21057.x} {\bibfield  {journal}
+  {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume}
+  {423}},\ \bibinfo {pages} {2533} (\bibinfo {year} {2012})},\ \Eprint
+  {https://arxiv.org/abs/1201.5888} {arXiv:1201.5888 [astro-ph.CO]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yi}\ \emph {et~al.}(2022)\citenamefont {Yi},
+  \citenamefont {Nelemans}, \citenamefont {Brinkerink}, \citenamefont
+  {Kostrzewa-Rutkowska}, \citenamefont {Timmer}, \citenamefont {Stoppa},
+  \citenamefont {Rossi},\ and\ \citenamefont {Portegies~Zwart}}]{GWToolbox}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.-X.}\ \bibnamefont
+  {Yi}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Nelemans}},
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Brinkerink}}, \bibinfo
+  {author} {\bibfnamefont {Z.}~\bibnamefont {Kostrzewa-Rutkowska}}, \bibinfo
+  {author} {\bibfnamefont {S.~T.}\ \bibnamefont {Timmer}}, \bibinfo {author}
+  {\bibfnamefont {F.}~\bibnamefont {Stoppa}}, \bibinfo {author} {\bibfnamefont
+  {E.~M.}\ \bibnamefont {Rossi}},\ and\ \bibinfo {author} {\bibfnamefont
+  {S.~F.}\ \bibnamefont {Portegies~Zwart}},\ }\bibfield  {title} {\bibinfo
+  {title} {{The Gravitational Wave Universe Toolbox - A software package to
+  simulate observations of the gravitational wave universe with different
+  detectors,}},\ }\href {https://doi.org/10.1051/0004-6361/202141634}
+  {\bibfield  {journal} {\bibinfo  {journal} {Astron. Astrophys.}\ }\textbf
+  {\bibinfo {volume} {663}},\ \bibinfo {pages} {A155} (\bibinfo {year}
+  {2022})},\ \Eprint {https://arxiv.org/abs/2106.13662} {arXiv:2106.13662
+  [astro-ph.HE]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yi}\ and\ \citenamefont {Cao}(2025)}]{GWToolboxData}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.-X.}\ \bibnamefont
+  {Yi}}\ and\ \bibinfo {author} {\bibfnamefont {T.-Y.}\ \bibnamefont {Cao}},\
+  }\href {https://doi.org/10.5281/zenodo.17962656} {\bibinfo {title}
+  {{{GWToolbox}: Supporting Data for Gravitational-wave Analysis}}},\ \bibinfo
+  {howpublished} {Zenodo (CC-BY-4.0),
+  \href{https://doi.org/10.5281/zenodo.17962656}{doi:10.5281/zenodo.17962656}}
+  (\bibinfo {year} {2025})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Barausse}\ \emph {et~al.}(2020)\citenamefont
+  {Barausse}, \citenamefont {Dvorkin}, \citenamefont {Tremmel}, \citenamefont
+  {Volonteri},\ and\ \citenamefont {Bonetti}}]{Barausse2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Barausse}}, \bibinfo {author} {\bibfnamefont {I.}~\bibnamefont {Dvorkin}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Tremmel}}, \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Volonteri}},\ and\ \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Bonetti}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Massive Black Hole Merger Rates: The Effect of Kiloparsec
+  Separation Wandering and Supernova Feedback}},\ }\href
+  {https://doi.org/10.3847/1538-4357/abba7f} {\bibfield  {journal} {\bibinfo
+  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {904}},\ \bibinfo
+  {pages} {16} (\bibinfo {year} {2020})},\ \Eprint
+  {https://arxiv.org/abs/2006.03065} {arXiv:2006.03065 [astro-ph.GA]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Izquierdo-Villalba}\ \emph
+  {et~al.}(2026)\citenamefont {Izquierdo-Villalba} \emph
+  {et~al.}}]{IzquierdoVillalba2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Izquierdo-Villalba}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title}
+  {{The LISA Astrophysics MBHcatalogues Project: A comparison of predictions of
+  simulated massive black hole binaries}},\ }\href@noop {} {\  (\bibinfo {year}
+  {2026})},\ \Eprint {https://arxiv.org/abs/2605.00092} {arXiv:2605.00092
+  [astro-ph.GA]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph {et~al.}(2019)\citenamefont {Abbott}
+  \emph {et~al.}}]{GWTC1}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~P.}\ \bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific and Virgo
+  Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{GWTC-1: A
+  Gravitational-Wave Transient Catalog of Compact Binary Mergers Observed by
+  LIGO and Virgo during the First and Second Observing Runs}},\ }\href
+  {https://doi.org/10.1103/PhysRevX.9.031040} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. X}\ }\textbf {\bibinfo {volume} {9}},\ \bibinfo {pages}
+  {031040} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1811.12907} {arXiv:1811.12907 [astro-ph.HE]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph {et~al.}(2024)\citenamefont {Abbott}
+  \emph {et~al.}}]{GWTC21}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific and Virgo
+  Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{GWTC-2.1: Deep
+  extended catalog of compact binary coalescences observed by LIGO and Virgo
+  during the first half of the third observing run}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.109.022001} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {109}},\ \bibinfo
+  {pages} {022001} (\bibinfo {year} {2024})},\ \Eprint
+  {https://arxiv.org/abs/2108.01045} {arXiv:2108.01045 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph
+  {et~al.}(2023{\natexlab{c}})\citenamefont {Abbott} \emph {et~al.}}]{GWTC3}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo,
+  and KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{GWTC-3:
+  Compact Binary Coalescences Observed by LIGO and Virgo during the Second Part
+  of the Third Observing Run}},\ }\href
+  {https://doi.org/10.1103/PhysRevX.13.041039} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. X}\ }\textbf {\bibinfo {volume} {13}},\ \bibinfo
+  {pages} {041039} (\bibinfo {year} {2023}{\natexlab{c}})},\ \Eprint
+  {https://arxiv.org/abs/2111.03606} {arXiv:2111.03606 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abac}\ \emph
+  {et~al.}(2026{\natexlab{d}})\citenamefont {Abac} \emph {et~al.}}]{GWTC4cat}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont
+  {Abac}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo, and
+  KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{GWTC-4.0:
+  Updating the Gravitational-Wave Transient Catalog with Observations from the
+  First Part of the Fourth LIGO-Virgo-KAGRA Observing Run}},\ }\href
+  {https://doi.org/10.3847/2041-8213/ae2c74} {\bibfield  {journal} {\bibinfo
+  {journal} {Astrophys. J. Lett.}\ }\textbf {\bibinfo {volume} {1004}},\
+  \bibinfo {pages} {L22} (\bibinfo {year} {2026}{\natexlab{d}})},\ \Eprint
+  {https://arxiv.org/abs/2508.18082} {arXiv:2508.18082 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abac}\ \emph
+  {et~al.}(2026{\natexlab{e}})\citenamefont {Abac} \emph {et~al.}}]{GWTC5}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont
+  {Abac}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific, Virgo, and
+  KAGRA Collaborations}),\ }\bibfield  {title} {\bibinfo {title} {{GWTC-5.0:
+  Observations from the Second Part of the Fourth LIGO-Virgo-KAGRA Observing
+  Run and Updates to the Gravitational-Wave Transient Catalog}},\ }\href@noop
+  {} {\  (\bibinfo {year} {2026}{\natexlab{e}})},\ \Eprint
+  {https://arxiv.org/abs/2605.27225} {arXiv:2605.27225 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Varma}\ \emph {et~al.}(2019)\citenamefont {Varma},
+  \citenamefont {Field}, \citenamefont {Scheel}, \citenamefont {Blackman},
+  \citenamefont {Kidder},\ and\ \citenamefont {Pfeiffer}}]{Varma2019NRHybSur}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Varma}}, \bibinfo {author} {\bibfnamefont {S.~E.}\ \bibnamefont {Field}},
+  \bibinfo {author} {\bibfnamefont {M.~A.}\ \bibnamefont {Scheel}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Blackman}}, \bibinfo {author}
+  {\bibfnamefont {L.~E.}\ \bibnamefont {Kidder}},\ and\ \bibinfo {author}
+  {\bibfnamefont {H.~P.}\ \bibnamefont {Pfeiffer}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Surrogate model of hybridized numerical relativity binary
+  black hole waveforms}},\ }\href {https://doi.org/10.1103/PhysRevD.99.064045}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {99}},\ \bibinfo {pages} {064045} (\bibinfo {year} {2019})},\
+  \Eprint {https://arxiv.org/abs/1812.07865} {arXiv:1812.07865 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Estell{\'e}s}\ \emph {et~al.}(2022)\citenamefont
+  {Estell{\'e}s}, \citenamefont {Husa}, \citenamefont {Colleoni}, \citenamefont
+  {Keitel}, \citenamefont {Mateu-Lucena}, \citenamefont
+  {Garc{\'\i}a-Quir{\'o}s}, \citenamefont {Ramos-Buades},\ and\ \citenamefont
+  {Borchers}}]{IMRPhenomTHM}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Estell{\'e}s}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Husa}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Colleoni}}, \bibinfo
+  {author} {\bibfnamefont {D.}~\bibnamefont {Keitel}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Mateu-Lucena}}, \bibinfo {author}
+  {\bibfnamefont {C.}~\bibnamefont {Garc{\'\i}a-Quir{\'o}s}}, \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Ramos-Buades}},\ and\ \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Borchers}},\ }\bibfield  {title} {\bibinfo
+  {title} {{Time-domain phenomenological model of gravitational-wave
+  subdominant harmonics for quasicircular nonprecessing binary black hole
+  coalescences}},\ }\href {https://doi.org/10.1103/PhysRevD.105.084039}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {105}},\ \bibinfo {pages} {084039} (\bibinfo {year} {2022})},\
+  \Eprint {https://arxiv.org/abs/2012.11923} {arXiv:2012.11923 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Berti}\ and\ \citenamefont
+  {Klein}(2014)}]{BertiKlein2014}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Berti}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Klein}},\
+  }\bibfield  {title} {\bibinfo {title} {{Mixing of spherical and spheroidal
+  modes in perturbed Kerr black holes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.90.064012} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {90}},\ \bibinfo
+  {pages} {064012} (\bibinfo {year} {2014})},\ \Eprint
+  {https://arxiv.org/abs/1408.1860} {arXiv:1408.1860 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Branchesi}\ \emph {et~al.}(2023)\citenamefont
+  {Branchesi} \emph {et~al.}}]{Branchesi2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Branchesi}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{Science
+  with the Einstein Telescope: a comparison of different designs}},\ }\href
+  {https://doi.org/10.1088/1475-7516/2023/07/068} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Cosmol. Astropart. Phys.}\ }\textbf {\bibinfo
+  {volume} {2023}}\bibfield  {number} {\bibinfo  {number} { (07)},\ \bibinfo
+  {pages} {068}},\ }\Eprint {https://arxiv.org/abs/2303.15923}
+  {arXiv:2303.15923 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Stein}(2019)}]{qnmpkg}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~C.}\ \bibnamefont
+  {Stein}},\ }\bibfield  {title} {\bibinfo {title} {{qnm: A Python package for
+  calculating Kerr quasinormal modes, separation constants, and
+  spherical-spheroidal mixing coefficients}},\ }\href
+  {https://doi.org/10.21105/joss.01683} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Open Source Softw.}\ }\textbf {\bibinfo {volume} {4}},\
+  \bibinfo {pages} {1683} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1908.10377} {arXiv:1908.10377 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Moore}\ \emph {et~al.}(2015)\citenamefont {Moore},
+  \citenamefont {Cole},\ and\ \citenamefont {Berry}}]{Moore2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~J.}\ \bibnamefont
+  {Moore}}, \bibinfo {author} {\bibfnamefont {R.~H.}\ \bibnamefont {Cole}},\
+  and\ \bibinfo {author} {\bibfnamefont {C.~P.~L.}\ \bibnamefont {Berry}},\
+  }\bibfield  {title} {\bibinfo {title} {{Gravitational-wave sensitivity
+  curves}},\ }\href {https://doi.org/10.1088/0264-9381/32/1/015014} {\bibfield
+  {journal} {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo
+  {volume} {32}},\ \bibinfo {pages} {015014} (\bibinfo {year} {2015})},\
+  \Eprint {https://arxiv.org/abs/1408.0740} {arXiv:1408.0740 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abbott}\ \emph
+  {et~al.}(2020{\natexlab{b}})\citenamefont {Abbott} \emph
+  {et~al.}}]{ObsScenario}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~P.}\ \bibnamefont
+  {Abbott}} \emph {et~al.} (\bibinfo {collaboration} {KAGRA, LIGO Scientific,
+  and Virgo Collaborations}),\ }\bibfield  {title} {\bibinfo {title}
+  {{Prospects for observing and localizing gravitational-wave transients with
+  Advanced LIGO, Advanced Virgo and KAGRA}},\ }\href
+  {https://doi.org/10.1007/s41114-020-00026-9} {\bibfield  {journal} {\bibinfo
+  {journal} {Living Rev. Relativ.}\ }\textbf {\bibinfo {volume} {23}},\
+  \bibinfo {pages} {3} (\bibinfo {year} {2020}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/1304.0670} {arXiv:1304.0670 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Nitz}\ \emph {et~al.}()\citenamefont {Nitz} \emph
+  {et~al.}}]{PyCBC}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Nitz}} \emph {et~al.},\ }\href {https://doi.org/10.5281/zenodo.596388}
+  {\bibinfo {title} {{gwastro/pycbc}}},\ \bibinfo {howpublished} {Zenodo,
+  \href{https://doi.org/10.5281/zenodo.596388}{doi:10.5281/zenodo.596388}}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{LIGO Scientific Collaboration}}(2018)}]{LALSuite}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{LIGO Scientific
+  Collaboration}}},\ }\href {https://doi.org/10.7935/GT1W-FZ16} {\bibinfo
+  {title} {{{LIGO} Algorithm Library---{LALSuite}}}},\ \bibinfo {howpublished}
+  {free software (GPL),
+  \href{https://doi.org/10.7935/GT1W-FZ16}{doi:10.7935/GT1W-FZ16}} (\bibinfo
+  {year} {2018})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ashton}\ \emph {et~al.}(2019)\citenamefont {Ashton}
+  \emph {et~al.}}]{bilby}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Ashton}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{BILBY: A
+  user-friendly Bayesian inference library for gravitational-wave astronomy}},\
+  }\href {https://doi.org/10.3847/1538-4365/ab06fc} {\bibfield  {journal}
+  {\bibinfo  {journal} {Astrophys. J. Suppl. Ser.}\ }\textbf {\bibinfo {volume}
+  {241}},\ \bibinfo {pages} {27} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1811.02042} {arXiv:1811.02042 [astro-ph.IM]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Aasi}\ \emph {et~al.}(2015)\citenamefont {Aasi} \emph
+  {et~al.}}]{aLIGO2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Aasi}} \emph {et~al.} (\bibinfo {collaboration} {LIGO Scientific
+  Collaboration}),\ }\bibfield  {title} {\bibinfo {title} {{Advanced LIGO}},\
+  }\href {https://doi.org/10.1088/0264-9381/32/7/074001} {\bibfield  {journal}
+  {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume}
+  {32}},\ \bibinfo {pages} {074001} (\bibinfo {year} {2015})},\ \Eprint
+  {https://arxiv.org/abs/1411.4547} {arXiv:1411.4547 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Acernese}\ \emph {et~al.}(2015)\citenamefont
+  {Acernese} \emph {et~al.}}]{AdV2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Acernese}} \emph {et~al.} (\bibinfo {collaboration} {Virgo Collaboration}),\
+  }\bibfield  {title} {\bibinfo {title} {{Advanced Virgo: a second-generation
+  interferometric gravitational wave detector}},\ }\href
+  {https://doi.org/10.1088/0264-9381/32/2/024001} {\bibfield  {journal}
+  {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume}
+  {32}},\ \bibinfo {pages} {024001} (\bibinfo {year} {2015})},\ \Eprint
+  {https://arxiv.org/abs/1408.3978} {arXiv:1408.3978 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Aso}\ \emph {et~al.}(2013)\citenamefont {Aso},
+  \citenamefont {Michimura}, \citenamefont {Somiya}, \citenamefont {Ando},
+  \citenamefont {Miyakawa}, \citenamefont {Sekiguchi}, \citenamefont
+  {Tatsumi},\ and\ \citenamefont {Yamamoto}}]{KAGRA2013}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Aso}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Michimura}},
+  \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Somiya}}, \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Ando}}, \bibinfo {author}
+  {\bibfnamefont {O.}~\bibnamefont {Miyakawa}}, \bibinfo {author}
+  {\bibfnamefont {T.}~\bibnamefont {Sekiguchi}}, \bibinfo {author}
+  {\bibfnamefont {D.}~\bibnamefont {Tatsumi}},\ and\ \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Yamamoto}} (\bibinfo {collaboration} {KAGRA
+  Collaboration}),\ }\bibfield  {title} {\bibinfo {title} {{Interferometer
+  design of the KAGRA gravitational wave detector}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.88.043007} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {88}},\ \bibinfo
+  {pages} {043007} (\bibinfo {year} {2013})},\ \Eprint
+  {https://arxiv.org/abs/1306.6747} {arXiv:1306.6747 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Barsotti}\ \emph
+  {et~al.}(2018{\natexlab{b}})\citenamefont {Barsotti}, \citenamefont
+  {Fritschel}, \citenamefont {Evans},\ and\ \citenamefont {Gras}}]{T1800044}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Barsotti}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Fritschel}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Evans}},\ and\ \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Gras}},\ }\href
+  {https://dcc.ligo.org/LIGO-T1800044/public} {\bibinfo {title} {{Updated
+  Advanced {LIGO} sensitivity design curve}}},\ \bibinfo {howpublished} {LIGO
+  Document LIGO-T1800044} (\bibinfo {year} {2018}{\natexlab{b}})\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{LIGO Scientific, Virgo, and KAGRA
+  Collaborations}}(2018)}]{T1800545}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{LIGO Scientific,
+  Virgo, and KAGRA Collaborations}}},\ }\href@noop {} {\bibinfo {title}
+  {{Sensitivity curves for {KAGRA}, {LIGO} and {Virgo} used for localization
+  simulations ({LIGO-P1200087})}}},\ \bibinfo {howpublished} {LIGO Document
+  LIGO-T1800545} (\bibinfo {year} {2018})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Amaro-Seoane}\ \emph {et~al.}(2017)\citenamefont
+  {Amaro-Seoane} \emph {et~al.}}]{LISA2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Amaro-Seoane}} \emph {et~al.} (\bibinfo {collaboration} {LISA}),\ }\bibfield
+   {title} {\bibinfo {title} {{Laser Interferometer Space Antenna}},\
+  }\href@noop {} {\  (\bibinfo {year} {2017})},\ \Eprint
+  {https://arxiv.org/abs/1702.00786} {arXiv:1702.00786 [astro-ph.IM]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{LISA Science Study Team}}(2018)}]{LISASciRD}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{LISA Science Study
+  Team}}},\ }\href@noop {} {\bibinfo {title} {{{LISA} Science Requirements
+  Document}}},\ \bibinfo {howpublished} {ESA-L3-EST-SCI-RS-001} (\bibinfo
+  {year} {2018})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Seto}\ \emph {et~al.}(2001)\citenamefont {Seto},
+  \citenamefont {Kawamura},\ and\ \citenamefont {Nakamura}}]{Seto2001}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Seto}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Kawamura}},\
+  and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Nakamura}},\
+  }\bibfield  {title} {\bibinfo {title} {{Possibility of direct measurement of
+  the acceleration of the universe using 0.1-Hz band laser interferometer
+  gravitational wave antenna in space}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.87.221103} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {87}},\
+  \bibinfo {pages} {221103} (\bibinfo {year} {2001})},\ \Eprint
+  {https://arxiv.org/abs/astro-ph/0108011} {arXiv:astro-ph/0108011}
+  \BibitemShut {NoStop}%
+\bibitem [{psd()}]{psds}%
+  \BibitemOpen
+  \href@noop {} {}\bibinfo {note} {Analytic and tabulated noise curves as
+  distributed with LALSimulation~\cite{LALSuite} and PyCBC~\cite{PyCBC}; the
+  source of each curve is listed in Appendix~\ref{app:psd}}\BibitemShut
+  {NoStop}%
+\end{thebibliography}%

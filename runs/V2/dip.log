@@ -1,0 +1,52 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+{
+"approximant": "IMRPhenomT",
+"k_c": 0.007506565600975505,
+"L_star": 418.51264887121374,
+"f_c_Hz": 3.60890620372936,
+"f_H_Hz": 207.15529397346137,
+"u_echo_M": 900.0268609018433,
+"u_echo_s": 0.2979485609051901,
+"analytic_hump_sep_M": 529.5148201456792,
+"analytic_hump_sep_s": 0.17529274457685529,
+"analytic_x_hump": 1.9874188670561435,
+"envelope_corr_with_analytic": {
+"Boltzmann": 0.9990568104699579,
+"perfect": 0.9993906681378869
+},
+"RB_min_in_escape_band": 0.86078487164038,
+"RB_at_08kc": 0.9114947555424847,
+"tau1_abs": 0.036396824039684035,
+"survivor_peak_ratio_P_over_B": 1.087535077639258,
+"first_peak_ratio_P_over_B": 8.144180984608186
+}
+{
+"Boltzmann": {
+"node_time_minus_echo_M": -2.0000000000002274,
+"node_time_s": 0.2972864727523839,
+"hump_sep_M": 533.0,
+"hump_sep_s": 0.17644649272282745,
+"dip_depth": 0.11298309849537622,
+"hump_ratio": 0.99978633203738,
+"peak": 0.00012091212229712755,
+"lobe_energy_below_above": [
+0.3884203098834386,
+0.6115796901165614
+]
+},
+"perfect": {
+"node_time_minus_echo_M": -2.0000000000002274,
+"node_time_s": 0.2972864727523839,
+"hump_sep_M": 529.0,
+"hump_sep_s": 0.17512231641721523,
+"dip_depth": 0.11376896604434097,
+"hump_ratio": 0.9997899992012567,
+"peak": 0.00013149617430993407,
+"lobe_energy_below_above": [
+0.3869390475941865,
+0.6130609524058134
+]
+}
+}
+no reformed_cavity.json in ../runs/V2 -> Fig 3 skipped (numbers only)
+figures -> ../runs/V2/figs

@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2026 Jahed Abedi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Scope. This licence covers the software written for this project: the Python
+codes in code/ and the shell drivers in the top directory, together with the
+outputs they generate in runs/.
+
+It does not cover
+  * the manuscript in paper/ (text, figures, bibliography), which is
+    copyright of the author;
+  * data of other groups that are redistributed here so that the results can
+    be reproduced: the massive-black-hole catalogues of Klein et al. (2016)
+    and of Barausse et al. (2023), the GWTC population samples and event
+    lists of the LIGO-Virgo-KAGRA collaboration (GWOSC), and the
+    measured LIGO noise spectra (code/aLIGO_O4_high_asd.txt,
+    code/net_normalisation/psd_*_GW231123.txt). They remain under the terms of
+    their sources, which are listed under "External data" in README.md; cite
+    the original works when using them.

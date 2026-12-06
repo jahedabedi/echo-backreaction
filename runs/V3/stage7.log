@@ -1,0 +1,18 @@
+PyCBC.libutils: pkg-config call failed, setting NO_PKGCONFIG=1
+[window] ramp -4.0 to +4.0 M, end taper over the last 20 M of data
+E_RD = 1.1478 Msun = 1.861e-02 M_f ; mean M omega of ingoing packet = 0.4939
+
+Survivor SNR (eps_E=1), ground detectors @410 Mpc:
+  M=   30: aLIGO O4=0.015  aLIGO design=0.012  A+=0.026  Adv. Virgo=0.007  KAGRA=0.003  ET-D=0.095  CE=0.155
+  M=   62: aLIGO O4=0.043  aLIGO design=0.037  A+=0.078  Adv. Virgo=0.020  KAGRA=0.022  ET-D=0.305  CE=0.580
+  M=  130: aLIGO O4=0.106  aLIGO design=0.105  A+=0.194  Adv. Virgo=0.053  KAGRA=0.073  ET-D=0.769  CE=1.855
+  M=  300: aLIGO O4=0.242  aLIGO design=0.267  A+=0.416  Adv. Virgo=0.123  KAGRA=0.117  ET-D=1.574  CE=6.237
+  M=  800: aLIGO O4=0.044  aLIGO design=0.216  A+=0.369  Adv. Virgo=0.024  KAGRA=0.026  ET-D=4.204  CE=19.251
+  M= 2000: aLIGO O4=0.000  aLIGO design=0.000  A+=0.000  Adv. Virgo=0.000  KAGRA=0.000  ET-D=12.561  CE=4.752
+Survivor SNR, space detectors @3 Gpc:
+  LISA: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.00, M=1e+05:0.02, M=3e+05:0.24, M=1e+06:2.64, M=3e+06:13.64, M=1e+07:7.82, M=3e+07:4.86, M=1e+08:1.76
+  TianQin: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.00, M=1e+05:0.07, M=3e+05:0.49, M=1e+06:3.06, M=3e+06:6.33, M=1e+07:3.61, M=3e+07:1.93, M=1e+08:0.87
+  DECIGO: M=3e+01:0.00, M=1e+02:0.00, M=3e+02:0.01, M=1e+03:0.13, M=3e+03:1.21, M=1e+04:8.41, M=3e+04:43.32, M=1e+05:151.12, M=3e+05:104.88, M=1e+06:56.61
+  Taiji: M=1e+03:0.00, M=3e+03:0.00, M=1e+04:0.00, M=3e+04:0.00, M=1e+05:0.03, M=3e+05:0.45, M=1e+06:5.51, M=3e+06:24.93, M=1e+07:6.96, M=3e+07:5.72, M=1e+08:2.16
+Survivor/first-echo SNR ratio range: 0.0 0.017313742694581826
+done -> ../runs/V3/backreaction
