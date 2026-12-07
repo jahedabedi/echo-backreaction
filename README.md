@@ -20,12 +20,14 @@ A short explainer of the paper (YouTube):
 If you use these codes or data, please cite the paper and this repository:
 
 ```bibtex
-@article{Abedi:2026window,
-  author        = {Abedi, Jahed},
-  title         = {The window that survives: detectability of gravitational-wave echoes after horizon backreaction},
-  year          = {2026},
-  eprint        = {2611.41157},
-  archivePrefix = {arXiv}
+@article{Abedi:2026uom,
+    author = "Abedi, Jahed",
+    title = "{The window that survives: detectability of gravitational-wave echoes after horizon backreaction}",
+    eprint = "2611.41157",
+    archivePrefix = "arXiv",
+    primaryClass = "gr-qc",
+    month = "11",
+    year = "2026"
 }
 
 @misc{EchoRepo,
